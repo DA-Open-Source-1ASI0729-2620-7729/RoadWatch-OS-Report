@@ -23,5 +23,5 @@ img { display: block; max-width: 100% !important; max-height: 205mm !important; 
 td img, th img { max-width: 100% !important; max-height: 80mm !important; margin: 2pt auto; }
 code, pre { font-family: Consolas, monospace; font-size: 8.5pt; }
 pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #f2f5f7; padding: 8pt; }
-a { color: inherit; text-decoration: none; pointer-events: none; cursor: text; }
+a { color: #17628a; text-decoration: underline; }
 @media print { h1 { break-before: auto; } }
