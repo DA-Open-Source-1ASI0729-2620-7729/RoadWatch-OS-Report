@@ -336,15 +336,19 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Repositorio de Web Services (RESTful API) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend |
 | Repositorio del Project Report | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report |
 | Landing Page desplegada | https://da-open-source-1asi0729-2620-7729.github.io/RoadWatch-OS-LandingPage/ |
-| Frontend Web Application (QA, Sprint 2) | https://road-watch-os-frontend.vercel.app/auth/login |
+| Frontend Web Application (QA, Sprint 2) | https://road-watch-os-frontend.vercel.app/auth/login — no disponible al 29/11/2026 (HTTP 404). |
 | Frontend Web Application (validación) | https://roadwatch-os-frontend.vercel.app/monitoring |
-| Swagger UI histórico (Sprint 3) | https://roadwatch-os-backend-production.up.railway.app/swagger-ui/swagger-ui/index.html |
-| URL histórica de Railway (Sprint 3) | https://roadwatch-os-backend-production.up.railway.app/ |
+| Frontend Web Application (TB2) | https://roadwatch-os-frontend.vercel.app/auth/login |
+| Swagger UI histórico (Sprint 3) | https://roadwatch-os-backend-production.up.railway.app/swagger-ui/swagger-ui/index.html — no disponible al 29/11/2026 (la aplicación ya no se encuentra en Railway). |
+| URL histórica de Railway (Sprint 3) | https://roadwatch-os-backend-production.up.railway.app/ — no disponible al 29/11/2026 (la aplicación ya no se encuentra en Railway). |
 | Swagger UI de referencia (Sprint 4) | https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html |
 | URL pública de referencia de Railway (Sprint 4) | https://roadwatch-os-backend-production-d328ef14.up.railway.app/ |
 | Rama de mejoras del frontend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/tree/ft-ui-ux-improvements |
+| Pull Request del frontend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22 |
 | Pull Request del backend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1 |
 | Rama de documentación del Sprint 4 (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/tree/ft-cap5-sprint4-tb2 |
+
+Enlaces verificados el 29/11/2026. La Landing Page, la Frontend Web Application de validación y TB2, y el Swagger UI de referencia del Sprint 4 responden correctamente; los enlaces no disponibles se conservan como referencia histórica.
 
 ---
 
