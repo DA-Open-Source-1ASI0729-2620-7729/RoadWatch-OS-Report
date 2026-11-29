@@ -861,6 +861,30 @@ Los enlaces permiten consultar el detalle de cada cambio en GitHub.
 - Backend: [Improve backend architecture, query performance, API documentation and unit tests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1).
 - Frontend: rama [`ft-ui-ux-improvements`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/tree/ft-ui-ux-improvements); Pull Request hacia `develop` creado según el registro de trabajo.
 
+**Estado de los Pull Requests:** ambos fueron aceptados e integrados en `develop` el 29 de noviembre de 2026.
+
+| Repository | Pull Request | Branch | Estado | Integrado por | Fecha de integración |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | [#22 Improve frontend maintainability, UI structure and authentication reliability](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22) | `ft-ui-ux-improvements` → `develop` | Merged | `pancorboitalo-design` | 2026-11-29 |
+| RoadWatch-OS-Backend | [#1 Improve backend architecture, query performance, API documentation and unit tests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1) | `ft-backend-improvements` → `develop` | Merged | `pancorboitalo-design` | 2026-11-29 |
+
+**Commits adicionales en el frontend:** además de la muestra anterior, el historial de `develop` en `RoadWatch-OS-Frontend` registra nuevos commits de Diaz De La Cruz, Sebastian Gabriel (`tipaso07`), Pancorbo Amorós, Italo Raul (`pancorboitalo-design`) y Montes Chang, Piero Francisco (`PieroMchang`). Se excluyen los commits de merge.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [4809b9d](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/4809b9d) | `style(auth): normalize auth store and unit test formatting` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [72b987a](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/72b987a) | `fix(auth): restore role permissions and update backend url` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [b663b3e](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/b663b3e) | `feat(auth): persist active session` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [96acb98](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/96acb98) | `feat(operations): add project and mitigation workflows` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [5e2de4a](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/5e2de4a) | `fix(frontend): mostrar nombres de puntos de monitoreo en mediciones y alertas` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [4952a30](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/4952a30) | `fix(frontend): display monitoring point names in measurements and alerts` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [e140e5c](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/e140e5c) | `fix(audit): filter documents by project and enable review downloads` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [692c120](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/692c120) | `fix(incidents): display newly registered mitigation actions` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [fe3641d](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/fe3641d) | `fix(evidence): enable downloads from evidence library` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [93470b8](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/93470b8) | `feat(projects): add monitoring point registration` | — | 2026-11-29 |
+
+El commit `4809b9d` forma parte de la rama del Pull Request #22. Los demás se registran después de su integración en `develop` y amplían los flujos de autenticación, proyectos, incidencias, auditoría y evidencias. En el backend no se registran commits posteriores a la integración del Pull Request #1 al corte examinado.
+
 ![Pull Request del backend](../assets/images/chapter5/tb2-backend-pr.png)
 
 *Pull Request del backend hacia develop.*
