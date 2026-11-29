@@ -766,8 +766,8 @@ Las mejoras técnicas registradas comprenden la refactorización de vistas docum
 | Sprint 3 Retrospective Summary | Como oportunidades para la siguiente iteración se identifican la reducción de duplicaciones, la consistencia de las capas de presentación y servicios, la ampliación de pruebas y la comprobación de la integración funcional. |
 | **Sprint Goal & User Stories** | |
 | Sprint 4 Goal | Consolidar RoadWatch OS para la entrega final, fortaleciendo la calidad del software y la trazabilidad de los resultados mediante mejoras de mantenibilidad, contratos de servicios más claros y pruebas automatizadas. La aceptación del incremento contempla la revisión de los cambios, su integración y la verificación de los escenarios prioritarios en los entornos de operación. |
-| Velocity Reference | Por completar con los resultados acordados por el equipo. |
-| Sum of Story Points | Por completar con el Sprint Planning y el backlog acordado. |
+| Velocity Reference | 32 Story Points comprometidos en Sprint 2; no se dispone de una velocidad confirmada para Sprint 3. Se utiliza solo como referencia histórica. |
+| Sum of Story Points | **22 Story Points propuestos** para las diez tareas técnicas del Sprint 4, sujetos a validación del equipo. |
 
 ---
 
@@ -784,7 +784,7 @@ La siguiente *Leadership-and-Collaboration Matrix* (LACX) presenta la distribuci
 | Conde Huashuayo, Sebasthian Alex | `SebasthianCH` | | | | | | L | L | |
 | Diaz De La Cruz, Sebastian Gabriel | `tipaso07` | L | L | C | C | C | C | C | L |
 | Montes Chang, Piero Francisco | `PieroMchang` | C | | | L | C | C | C | C |
-| Pancorbo Amorós, Italo Raul | `pancorboitalo-design` | | | L | | | | | |
+| Pancorbo Amorós, Italo Raul | `pancorboitalo-design` |C | | L | |C | | | C|
 
 *L = Líder propuesto | C = Colaborador propuesto.*
 
@@ -797,20 +797,20 @@ El trabajo sobre autenticación, documentación, reportes e incidencias conserva
 
 El Sprint Backlog reúne las mejoras técnicas y las actividades de cierre de TB2. Las tareas se organizan por ámbito funcional y se relacionan con las *User Stories* del Product Backlog. Las estimaciones de esfuerzo y la distribución por área son propuestas para la coordinación del equipo; los estados corresponden al corte del 29 de noviembre de 2026.
 
-| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
-|:---|:---|:---|:---|:---|:---|:---|:---|
-| US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | Equipo VíaNexo — Document & Evidence | To Review |
-| — | Configuración HTTP transversal | T02 | Centralizar la URL base de la API | Incorporar `API_BASE_URL` y actualizar las referencias de los diez adaptadores o servicios HTTP. | 1 | Equipo VíaNexo — Integración transversal | To Review |
-| US45 | Reporte de Auditoría por Proyecto | T03 | Refactorización de reportes de auditoría | Retirar navegación heredada, estilos redundantes y duplicaciones de layout sin modificar los flujos existentes. | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
-| US15 / US44 / US50 | Cumplimiento y KPIs ambientales | T04 | Refactorización del resumen de cumplimiento | Simplificar la estructura y estilos conservando los indicadores, filtros y acciones. | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
-| US01 | Autenticación | T05 | Pruebas de AuthHttpAdapter | Verificar solicitudes HTTP, mapeo de usuario y token, roles y propagación de errores mediante once pruebas. | 2 | Equipo VíaNexo — Identity & Access | To Review |
-| US01 / US21 | Autenticación / Login Minimalista | T06 | Manejo de errores y pruebas de AuthStore | Diferenciar mensajes por estado HTTP y etapa del proceso de autenticación; incorporar catorce pruebas. | 3 | Equipo VíaNexo — Identity & Access | To Review |
-| US49 | Seguimiento de Indicadores por Proyecto | T07 | Optimizar consultas de mediciones | Eliminar la invocación redundante al servicio de consulta en solicitudes filtradas e incorporar seis pruebas. | 2 | Equipo VíaNexo — Environmental Monitoring | To Review |
-| US11 | Tablero Kanban de Incidencias | T08 | Extraer Command Assemblers | Delegar la transformación de recursos de estado y severidad a dos ensambladores e incorporar seis pruebas. | 2 | Equipo VíaNexo — Incident & Mitigation | To Review |
-| US25 | Swagger / Documentación | T09 | Mejorar contratos OpenAPI | Documentar cinco controladores, diecinueve endpoints y tres operaciones de descarga binaria. | 2 | Equipo VíaNexo — Document & Evidence / Reports & Compliance | To Review |
-| US27 / US28 | Endpoint de Registro de Indicador / Motor de Comparación Normativa | T10 | Pruebas del servicio de mediciones | Incorporar siete pruebas sobre límites, clasificación, alertas, eventos y fallos de persistencia. | 3 | Equipo VíaNexo — Environmental Monitoring | To Review |
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Story Points propuestos** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|:---|:---|:---|:---|:---|---:|---:|:---|:---|
+| US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | 2 | Equipo VíaNexo — Document & Evidence | To Review |
+| — | Configuración HTTP transversal | T02 | Centralizar la URL base de la API | Incorporar `API_BASE_URL` y actualizar las referencias de los diez adaptadores o servicios HTTP. | 1 | 1 | Equipo VíaNexo — Integración transversal | To Review |
+| US45 | Reporte de Auditoría por Proyecto | T03 | Refactorización de reportes de auditoría | Retirar navegación heredada, estilos redundantes y duplicaciones de layout sin modificar los flujos existentes. | 2 | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
+| US15 / US44 / US50 | Cumplimiento y KPIs ambientales | T04 | Refactorización del resumen de cumplimiento | Simplificar la estructura y estilos conservando los indicadores, filtros y acciones. | 2 | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
+| US01 | Autenticación | T05 | Pruebas de AuthHttpAdapter | Verificar solicitudes HTTP, mapeo de usuario y token, roles y propagación de errores mediante once pruebas. | 2 | 2 | Equipo VíaNexo — Identity & Access | To Review |
+| US01 / US21 | Autenticación / Login Minimalista | T06 | Manejo de errores y pruebas de AuthStore | Diferenciar mensajes por estado HTTP y etapa del proceso de autenticación; incorporar catorce pruebas. | 3 | 3 | Equipo VíaNexo — Identity & Access | To Review |
+| US49 | Seguimiento de Indicadores por Proyecto | T07 | Optimizar consultas de mediciones | Eliminar la invocación redundante al servicio de consulta en solicitudes filtradas e incorporar seis pruebas. | 2 | 2 | Equipo VíaNexo — Environmental Monitoring | To Review |
+| US11 | Tablero Kanban de Incidencias | T08 | Extraer Command Assemblers | Delegar la transformación de recursos de estado y severidad a dos ensambladores e incorporar seis pruebas. | 2 | 2 | Equipo VíaNexo — Incident & Mitigation | To Review |
+| US25 | Swagger / Documentación | T09 | Mejorar contratos OpenAPI | Documentar cinco controladores, diecinueve endpoints y tres operaciones de descarga binaria. | 3 | 2 | Equipo VíaNexo — Document & Evidence / Reports & Compliance | To Review |
+| US27 / US28 | Endpoint de Registro de Indicador / Motor de Comparación Normativa | T10 | Pruebas del servicio de mediciones | Incorporar siete pruebas sobre límites, clasificación, alertas, eventos y fallos de persistencia. | 3 | 3 | Equipo VíaNexo — Environmental Monitoring | To Review |
 
-**Esfuerzo estimado de las diez tareas técnicas: 21 horas-persona.** Las estimaciones son referenciales y no corresponden a horas trabajadas registradas. El estado *To Review* indica que los cambios se encuentran publicados mediante Pull Requests hacia `develop`.
+**Estimación propuesta del Sprint 4: 22 Story Points para diez tareas técnicas.** Los puntos reflejan el esfuerzo relativo de las mejoras incrementales de este sprint y requieren validación del equipo; no equivalen a las estimaciones originales de las User Stories vinculadas ni deben sumarse a ellas. **Esfuerzo estimado: 21 horas-persona.** Las horas son referenciales y no corresponden a horas trabajadas registradas. El estado *To Review* indica que los cambios se encuentran publicados mediante Pull Requests hacia `develop`.
 
 **Actividades de cierre propuestas para la coordinación grupal:**
 
