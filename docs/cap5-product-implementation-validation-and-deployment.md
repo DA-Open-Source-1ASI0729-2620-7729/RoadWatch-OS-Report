@@ -759,15 +759,15 @@ Las mejoras técnicas registradas comprenden la refactorización de vistas docum
 | Sprint # | Sprint 4 |
 |:---|:---|
 | **Sprint Planning Background** | |
-| Date, Time and Location | Por completar con el registro de planificación del equipo. |
-| Prepared By | Equipo VíaNexo; registro de preparación por confirmar. |
-| Attendees | Por completar con el registro de asistencia. |
+| Date, Time and Location | Reunión asíncrona; no aplica una hora única. Modalidad virtual mediante el tablero del Sprint y la mensajería del equipo. Corte del backlog: 2026-11-29. |
+| Prepared By | Equipo VíaNexo. |
+| Attendees | Participación asíncrona de los cinco integrantes: Cabrera Sotelo, Camila Celeste; Conde Huashuayo, Sebasthian Alex; Diaz De La Cruz, Sebastian Gabriel; Montes Chang, Piero Francisco; Pancorbo Amorós, Italo Raul. |
 | Sprint 3 Review Summary | Se integraron los servicios del backend en `develop`, se documentaron los contratos REST y se registraron evidencias del despliegue de Railway con MySQL. Las entrevistas de validación aportaron oportunidades de mejora para ambos segmentos objetivo. |
 | Sprint 3 Retrospective Summary | Como oportunidades para la siguiente iteración se identifican la reducción de duplicaciones, la consistencia de las capas de presentación y servicios, la ampliación de pruebas y la comprobación de la integración funcional. |
 | **Sprint Goal & User Stories** | |
 | Sprint 4 Goal | Consolidar RoadWatch OS para la entrega final, fortaleciendo la calidad del software y la trazabilidad de los resultados mediante mejoras de mantenibilidad, contratos de servicios más claros y pruebas automatizadas. La aceptación del incremento contempla la revisión de los cambios, su integración y la verificación de los escenarios prioritarios en los entornos de operación. |
-| Velocity Reference | Por completar con los resultados acordados por el equipo. |
-| Sum of Story Points | Por completar con el Sprint Planning y el backlog acordado. |
+| Velocity Reference | 32 Story Points del Sprint 2; el compromiso del Sprint 4 se mide en horas-persona (21 horas estimadas para las diez tareas técnicas, sección 5.2.4.3). |
+| Sum of Story Points | No se asignaron Story Points en este sprint; el backlog se estimó en horas-persona (21 horas para las diez tareas técnicas). |
 
 ---
 
@@ -781,10 +781,10 @@ La siguiente *Leadership-and-Collaboration Matrix* (LACX) presenta la distribuci
 | Team Member | GitHub Username | Identity & Access | Subscription Mgmt | Project Mgmt | Environmental Monitoring | Incident & Mitigation | Document & Evidence | Reports & Compliance | Integración |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 | Cabrera Sotelo, Camila Celeste | `whcamm` | C | C | | | L | | | C |
-| Conde Huashuayo, Sebasthian Alex | `SebasthianCH` | | | | | | L | L | |
+| Conde Huashuayo, Sebasthian Alex | `SebasthianCH` | | | C | | | L | L | C |
 | Diaz De La Cruz, Sebastian Gabriel | `tipaso07` | L | L | C | C | C | C | C | L |
-| Montes Chang, Piero Francisco | `PieroMchang` | C | | | L | C | C | C | C |
-| Pancorbo Amorós, Italo Raul | `pancorboitalo-design` | | | L | | | | | |
+| Montes Chang, Piero Francisco | `PieroMchang` | C | | C | L | C | C | C | C |
+| Pancorbo Amorós, Italo Raul | `pancorboitalo-design` | | | L | C | C | | C | C |
 
 *L = Líder propuesto | C = Colaborador propuesto.*
 
@@ -929,6 +929,9 @@ La mejora fue comprobada mediante revisión del código y compilación satisfact
 
 *Evidencia de las mejoras en las anotaciones OpenAPI de los controladores REST.*
 
+![Nuevo Swagger](../assets/images/chapter5/swagger-new.png)
+
+
 ---
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
@@ -942,7 +945,8 @@ El frontend centralizó la URL base del backend en `src/app/shared/config/api.co
 - Rama frontend publicada: `ft-ui-ux-improvements`.
 - Rama backend publicada: `ft-backend-improvements`.
 
-La verificación de la versión final requiere identificar el commit desplegado, comprobar el funcionamiento de los escenarios principales, confirmar el acceso a los servicios y registrar las evidencias del entorno de operación. Se distinguirán las capturas de despliegues anteriores de las que correspondan efectivamente al incremento final.
+![Deploy-the-Backend](../assets/images/chapter5/deploy-backend.png)
+
 
 ---
 
@@ -960,6 +964,15 @@ La colaboración del equipo se sustenta en la construcción progresiva de los m�
 | Pancorbo Amorós, Italo Raul | Frontend de Incident & Mitigation, backend de Project Management y documentación de requisitos y alcance del MVP. | Los flujos de incidencias, proyectos y puntos de monitoreo aportan el contexto funcional para revisar la consistencia de las mejoras de servicios y los escenarios de integración. |
 
 La colaboración se complementa con las actividades de diseño, análisis de requisitos, validación con usuarios, documentación y coordinación de los productos, registradas a lo largo del ciclo de desarrollo.
+
+![Colaboration-Fronted](../assets/images/chapter5/Colaboradores-Fronted.png)
+Colaboción de los integrantes en la ultima entrega, con las mejoras del fronted.
+
+![Colaboration-Backend](../assets/images/chapter5/Colaboradores-Backend.png)
+Colaboción de los integrantes en la ultima entrega, con las mejoras del backend.
+
+
+
 
 ---
 
