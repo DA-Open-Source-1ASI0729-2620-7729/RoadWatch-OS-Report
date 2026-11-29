@@ -917,77 +917,68 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 
 #### Decisiones arquitectónicas y evolución técnica — Sprint 4
 
-Durante el Sprint 4, el equipo VíaNexo orientó la evolución de RoadWatch OS hacia la consolidación de su arquitectura, la reducción de duplicaciones y el fortalecimiento de la calidad del software. Las decisiones adoptadas mantienen la separación de responsabilidades establecida mediante Domain-Driven Design y complementan la arquitectura definida para los siete Bounded Contexts.
+Durante el Sprint 4, la evolución de RoadWatch OS se orientó hacia la consolidación de su arquitectura, la reducción de duplicaciones y el fortalecimiento de la calidad del software. Las mejoras implementadas en las ramas de trabajo complementan la arquitectura definida mediante Domain-Driven Design (DDD) y mantienen la organización de los siete Bounded Contexts. Su integración se gestiona mediante los Pull Requests descritos en la sección 5.2.4.
 
-Las mejoras se concentran en la organización interna de los componentes, la comunicación entre la aplicación web y los servicios REST, y la verificación automatizada del comportamiento de los módulos.
+Las decisiones de diseño se complementan con mejoras de implementación relacionadas con la presentación, la comunicación entre componentes, la documentación de servicios y las pruebas automatizadas.
 
 ##### Centralización de la configuración de servicios REST
 
-La configuración de acceso a los servicios backend se centralizó mediante la constante `API_BASE_URL`, ubicada en el componente de configuración compartida del frontend.
+La configuración de acceso a los servicios backend se centralizó mediante la constante `API_BASE_URL`, ubicada en `src/app/shared/config/api.config.ts`.
 
-Esta decisión permite que los adaptadores HTTP utilicen un punto común de configuración, evitando la duplicación de direcciones de servicios y facilitando el mantenimiento ante modificaciones de los entornos de despliegue.
+Anteriormente, los adaptadores HTTP mantenían referencias independientes a la dirección del backend. La utilización de una referencia compartida en diez adaptadores permite reducir la duplicación y facilita la actualización de la dirección del servicio cuando cambia la infraestructura. Cada adaptador conserva la responsabilidad de construir las solicitudes propias de su Bounded Context.
 
-La centralización conserva la independencia de los adaptadores de cada Bounded Context y reduce el acoplamiento de sus implementaciones con direcciones específicas de infraestructura.
+Esta decisión favorece la mantenibilidad de la capa de comunicación HTTP sin introducir nuevas dependencias entre los modelos de dominio de los contextos. La centralización no sustituye la configuración ni la verificación de conectividad de cada entorno de despliegue.
 
 ##### Consistencia de la arquitectura de presentación
 
-Las vistas de documentos normativos, reportes de auditoría y resumen de cumplimiento fueron refactorizadas para aprovechar la estructura de navegación compartida de la aplicación.
+Las vistas de documentos normativos, reportes de auditoría y resumen de cumplimiento fueron refactorizadas para aprovechar la estructura de navegación compartida del App Shell. La eliminación de estilos redundantes y elementos de navegación heredados reduce la duplicación de responsabilidades de presentación entre las vistas y el contenedor común.
 
-La eliminación de componentes de navegación heredados y estilos redundantes contribuye a mantener una experiencia visual consistente con el App Shell existente.
+En las ramas revisadas, estas refactorizaciones registraron una reducción neta de 928 líneas y una disminución del tamaño conjunto de los tres chunks, de 67.13 kB a 47.22 kB, equivalente aproximadamente al 29.7 %. Los resultados y el alcance de la medición se detallan en la sección 5.2.4.5. Esta reducción no corresponde al bundle completo ni acredita una mejora del tiempo de carga en producción.
 
-Como resultado, se obtuvo una reducción neta de 928 líneas de código y una disminución del tamaño conjunto de los tres chunks refactorizados, de 67.13 kB a 47.22 kB, equivalente aproximadamente al 29.7 %.
+La decisión busca facilitar el mantenimiento de las interfaces y favorecer la consistencia de la navegación. La equivalencia visual y funcional de las vistas deberá comprobarse durante la integración.
 
 ##### Separación de responsabilidades mediante Command Assemblers
 
-En el Bounded Context de Incident & Mitigation Management se incorporaron ensambladores para transformar los recursos REST asociados a las operaciones de cambio de estado y severidad de incidencias.
+En el Bounded Context de Incident & Mitigation Management se incorporaron dos ensambladores para transformar los recursos REST asociados a las operaciones de cambio de estado y severidad de incidencias en comandos de aplicación.
 
-Los controladores delegan esta transformación a componentes especializados antes de invocar los servicios de aplicación.
+Los controladores REST delegan esta transformación a componentes especializados antes de invocar los servicios de aplicación. De este modo, la representación de los recursos de entrada permanece diferenciada de los comandos que coordinan los casos de uso.
 
-Esta decisión fortalece el principio de responsabilidad única y mantiene una separación clara entre los contratos de entrada de la Interfaces Layer y los comandos utilizados por la Application Layer.
+Esta decisión refuerza el principio de responsabilidad única y la separación entre Interfaces Layer y Application Layer. Además, permite verificar las transformaciones mediante pruebas unitarias sin trasladar reglas de negocio a los controladores.
 
-##### Optimización de consultas de dominio
+##### Eliminación de invocaciones redundantes en el controlador de mediciones
 
-En Environmental Monitoring se revisó el flujo de consulta de mediciones ambientales para evitar invocaciones redundantes al servicio de aplicación cuando se proporcionan parámetros de filtrado válidos.
+En Environmental Monitoring se revisó la selección de consultas del controlador REST de mediciones ambientales. Antes de la modificación, una solicitud con parámetros de filtrado podía invocar el servicio de consulta general y posteriormente el servicio correspondiente al filtro.
 
-La modificación permite ejecutar únicamente la consulta correspondiente al criterio solicitado, reduciendo el trabajo innecesario y conservando los contratos existentes.
+La nueva implementación selecciona la consulta pertinente y realiza una sola invocación al servicio para solicitudes filtradas válidas, sin modificar intencionalmente las rutas ni las respuestas de la API. Las pruebas con Mockito verifican las interacciones con los servicios de aplicación.
 
-La mejora fue verificada mediante pruebas automatizadas que comprueban las interacciones con los servicios de consulta.
+Esta mejora de implementación reduce trabajo redundante en la Interfaces Layer. No implica una modificación del modelo de dominio ni acredita una reducción medida de latencia o de sentencias SQL en producción.
 
 ##### Estandarización de los contratos REST mediante OpenAPI
 
-Se ampliaron las especificaciones OpenAPI de cinco controladores pertenecientes a Document & Evidence Management y Reports & Compliance Management.
+Se ampliaron las anotaciones OpenAPI de cinco controladores de Document & Evidence Management y Reports & Compliance Management, correspondientes a diecinueve endpoints. Las mejoras comprenden descripciones de operaciones, códigos de respuesta HTTP, esquemas de recursos y tipos de contenido para tres operaciones de descarga binaria.
 
-La documentación comprende diecinueve endpoints e incluye descripciones de operaciones, códigos de respuesta HTTP, esquemas de recursos y tipos de contenido para descargas binarias.
+La documentación de los contratos contribuye a comunicar las responsabilidades de los servicios y sus interfaces de consumo entre los integrantes que trabajan en frontend y backend. Esta mejora no introduce intencionalmente cambios en la lógica de negocio de las operaciones documentadas.
 
-Esta decisión facilita la comunicación entre los responsables del frontend y backend, mejora la comprensión de los contratos de integración y proporciona una referencia técnica para la evolución de los servicios.
+La correspondencia de las especificaciones con el comportamiento de los servicios y su representación en Swagger UI deberá comprobarse al integrar el incremento, conforme a la sección 5.2.4.6.
 
 ##### Estrategia de pruebas automatizadas
 
-Como parte de la consolidación de la arquitectura, se incorporaron pruebas unitarias orientadas a verificar las responsabilidades de los componentes de presentación, aplicación y comunicación HTTP.
+La estrategia de pruebas complementa la arquitectura por capas mediante verificaciones aisladas de las responsabilidades de los componentes. En el frontend se incorporaron 25 pruebas relacionadas con la autenticación, el manejo de errores y los adaptadores HTTP. En el backend se incorporaron 19 pruebas sobre consultas de mediciones, transformación de recursos en comandos, clasificación por umbrales, alertas y publicación de eventos.
 
-En el frontend se incorporaron 25 pruebas relacionadas con la autenticación, el tratamiento de errores y los adaptadores HTTP.
+Las ejecuciones locales registraron 26 pruebas superadas en el frontend y 29 en la selección del backend, incluyendo 44 pruebas nuevas. Estas verificaciones permiten evaluar comportamientos específicos y facilitar la detección de regresiones durante la evolución del código. No sustituyen las pruebas de integración ni constituyen una medición de cobertura del sistema completo.
 
-En el backend se incorporaron 19 pruebas relacionadas con consultas de mediciones, ensambladores de comandos, clasificación de valores ambientales, generación de alertas y publicación de eventos de dominio.
+##### Resumen de decisiones arquitectónicas y mejoras de implementación
 
-Las ejecuciones seleccionadas registraron un total de 55 pruebas superadas, considerando las pruebas nuevas y las previamente existentes.
+| ID | Tipo | Decisión o mejora | Componente relacionado | Atributo de calidad |
+|:---|:---|:---|:---|:---|
+| DA01 | Decisión de diseño | Centralizar la configuración de servicios REST | Shared Configuration / HTTP Adapters | Mantenibilidad |
+| DA02 | Decisión de diseño | Reutilizar la navegación compartida | App Shell / Presentation Layer | Consistencia y mantenibilidad |
+| DA03 | Decisión de diseño | Delegar la transformación de recursos a ensambladores | Interfaces Layer / Command Assemblers | Modularidad |
+| DA04 | Mejora de implementación | Eliminar invocaciones redundantes en consultas filtradas | Environmental Monitoring / REST Controller | Eficiencia |
+| DA05 | Mejora de documentación | Ampliar la especificación de contratos REST | REST Controllers / OpenAPI | Interoperabilidad |
+| DA06 | Mejora de verificación | Fortalecer las pruebas automatizadas | Frontend y Backend | Testabilidad |
 
-##### Resumen de decisiones arquitectónicas
-
-| ID | Decisión arquitectónica | Componente relacionado | Atributo de calidad |
-|:---|:---|:---|:---|
-| DA01 | Centralizar la configuración de servicios REST | Shared Configuration / HTTP Adapters | Mantenibilidad |
-| DA02 | Reutilizar la navegación compartida | App Shell / Presentation Layer | Consistencia y mantenibilidad |
-| DA03 | Delegar la transformación de recursos a ensambladores | Interfaces Layer / Command Assemblers | Modularidad |
-| DA04 | Eliminar invocaciones redundantes en consultas filtradas | Environmental Monitoring | Eficiencia |
-| DA05 | Ampliar la especificación de contratos REST | REST Controllers / OpenAPI | Interoperabilidad |
-| DA06 | Fortalecer las pruebas automatizadas | Frontend y Backend | Testabilidad y confiabilidad |
-
-Las decisiones descritas complementan la arquitectura de RoadWatch OS sin modificar los límites de los Bounded Contexts, las entidades principales del dominio ni el esquema de persistencia establecido.
-
-La aceptación del incremento requiere complementar las verificaciones aisladas con pruebas de integración, revisión funcional de las interfaces y comprobación del comportamiento de los servicios en los entornos de despliegue.
-
-Las evidencias de implementación y los resultados de las pruebas correspondientes a estas decisiones se presentan en la sección 5.2.4 del presente informe.
-
+Las modificaciones complementan la arquitectura existente sin introducir cambios intencionales en los límites de los Bounded Contexts, las entidades principales del dominio ni el esquema de persistencia. La aceptación del incremento requiere comprobar la compatibilidad funcional de los componentes y su integración en los entornos de operación. Las evidencias de implementación y verificación se presentan en la sección 5.2.4 del informe.
 
 
 ## 4.7. Software Object-Oriented Design.
