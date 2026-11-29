@@ -171,11 +171,21 @@ Proyecto<br>
 
 * La separación en siete *Bounded Contexts* permitió distribuir la implementación del backend por responsabilidades y ramas de trabajo. En el Sprint 3 se integraron esas ramas en `develop`, se documentaron rutas REST y se registró una compilación y ejecución de pruebas seleccionadas sin fallos. La evidencia técnica acredita el estado del código integrado en esas verificaciones, pero no demuestra por sí sola que todos los flujos de negocio funcionen de extremo a extremo.
 
-* Las capturas de Railway muestran el backend y MySQL en línea, así como tablas de varios contextos. Las de Swagger UI muestran la documentación interactiva publicada y esquemas de recursos visibles. Sigue pendiente registrar una operación REST exitosa sobre el despliegue, comprobar la lectura o escritura de datos persistidos y asociar la instancia a un commit específico. Por ello, la integración funcional con la base de datos no se da por cerrada en esta entrega.
+* Las capturas de Railway muestran el backend y MySQL en línea, así como tablas de varios contextos. Las de Swagger UI muestran la documentación interactiva publicada y esquemas de recursos visibles. Sigue pendiente registrar una operación REST exitosa sobre el despliegue, comprobar la lectura o escritura de datos persistidos y asociar la instancia a un commit específico. Por ello, la integración funcional con la base de datos sigue siendo un criterio de verificación de la entrega final.
 
-* Las entrevistas de validación identificaron mejoras concretas para ambos segmentos: mostrar unidades y límites junto a las mediciones, explicar el origen y los siguientes pasos de las incidencias, facilitar el acceso a evidencias y documentos, distinguir versiones vigentes y permitir buscar proyectos por nombre al preparar reportes. Estos hallazgos orientan la siguiente iteración de la interfaz y la priorización del Product Backlog.
+* Las entrevistas de validación identificaron mejoras concretas para ambos segmentos: mostrar unidades y límites junto a las mediciones, explicar el origen y los siguientes pasos de las incidencias, facilitar el acceso a evidencias y documentos, distinguir versiones vigentes y permitir buscar proyectos por nombre al preparar reportes. Estos hallazgos orientan la priorización del Product Backlog y las comprobaciones de aceptación de la interfaz.
 
-* El tablero de Trello muestra diez historias en `Done` y GitHub Insights registra actividad de los integrantes en los repositorios. Estas evidencias respaldan el seguimiento y la distribución del trabajo. La aceptación de cada historia requiere contrastar sus criterios con pruebas funcionales y resultados de revisión, ya que el estado del tablero y el número de commits no miden por sí mismos la calidad del producto.
+* El tablero de Trello del Sprint 3 muestra diez historias en `Done` y GitHub Insights registra actividad de los integrantes en los repositorios. Estas evidencias respaldan el seguimiento y la distribución del trabajo. La aceptación de cada historia requiere contrastar sus criterios con pruebas funcionales y resultados de revisión, ya que el estado del tablero y el número de commits no miden por sí mismos la calidad del producto.
+
+* En el Sprint 4, la refactorización de tres vistas del frontend redujo su tamaño conjunto de 67.13 kB a 47.22 kB (29.7 %). La centralización de la configuración HTTP y la diferenciación de errores de autenticación facilitan el mantenimiento de los adaptadores y la interpretación de fallos por parte del usuario. Estas mejoras deben complementarse con la validación visual y funcional de los flujos afectados.
+
+* La evolución del backend reforzó la separación de responsabilidades mediante ensambladores de comandos, eliminó una invocación redundante al servicio de consulta de mediciones filtradas y amplió las anotaciones OpenAPI de 19 endpoints distribuidos en cinco controladores. Los cambios preservan los contratos existentes y contribuyen a que los servicios sean más comprensibles y mantenibles.
+
+* Las verificaciones locales del Sprint 4 registraron 26 pruebas superadas en el frontend y 29 en la selección del backend, incluyendo 44 pruebas nuevas. Estos resultados respaldan la revisión de los cambios en autenticación, consultas, incidencias y reglas de evaluación ambiental, sin sustituir las pruebas de integración y aceptación en el entorno desplegado.
+
+### About the Team
+
+* La experiencia de VíaNexo a lo largo de los cuatro sprints mostró la importancia de distribuir responsabilidades por contexto de negocio, acordar contratos y mantener una comunicación técnica trazable. El uso de ramas, Pull Requests, documentación y pruebas facilita la revisión conjunta y permite que la evolución de cada módulo preserve la coherencia del producto. La consolidación de los aportes individuales y la revisión del incremento son parte del cierre de la entrega.
 
 ---
 
@@ -185,9 +195,19 @@ Proyecto<br>
 
 * Se recomienda formalizar de manera anticipada los contratos de comunicación (API RESTful / OpenAPI) entre la capa de presentación y los servicios backend de cada *Bounded Context*. Establecer estos acuerdos desde la fase de diseño y apoyarse inicialmente en adaptadores de datos simulados (*Mock Adapters*) permite validar los flujos de usuario del frontend de manera temprana y preparar una transición ordenada hacia la implementación y conexión de los servicios web en los siguientes Sprints.
 
+* Incorporar pruebas de integración y aceptación que verifiquen autenticación, permisos, persistencia de mediciones y generación de reportes. Asociar los resultados con el commit desplegado y comprobar la configuración CORS y HTTPS del entorno de operación.
+
+* Mantener una configuración HTTP centralizada, revisar los contratos OpenAPI al modificar servicios y utilizar pruebas automatizadas para proteger el comportamiento de los módulos. Complementar las métricas de compilación con comprobaciones visuales y de rendimiento cuando corresponda.
+
+* Priorizar los hallazgos de las entrevistas según su impacto en las tareas de los segmentos objetivo y comprobar las mejoras mediante nuevas sesiones de validación. Registrar los resultados en el Product Backlog y en las evidencias de aceptación.
+
 ---
 
 ## [Bibliografía](#bibliografia)
+
+Angular. (s. f.). *Testing*. https://angular.dev/guide/testing
+
+Angular. (s. f.). *Testing HTTP requests*. https://angular.dev/guide/http/testing
 
 Brown, S. (s. f.). *Structurizr - Embedding diagrams*. Structurizr. https://docs.structurizr.com/cloud/embed
 
@@ -213,6 +233,8 @@ Modern Requirements. (s. f.). *Using a Requirements Traceability Matrix to impro
 
 Nielsen Norman Group. (s. f.). *Empathy mapping: The first step in design thinking*. https://www.nngroup.com/articles/empathy-mapping/
 
+OpenAPI Initiative. (s. f.). *OpenAPI Specification*. https://spec.openapis.org/oas/
+
 Open Practice Library. (s. f.). *Ubiquitous Language: Unambiguously define the terms and concepts of a business domain*. https://openpracticelibrary.com/practice/ubiquitous-language/
 
 Organismo de Evaluación y Fiscalización Ambiental [OEFA]. (2025). *Fiscalización ambiental en el sector transportes y comunicaciones*. Plataforma Digital Única del Estado Peruano. https://www.gob.pe/oefa
@@ -220,6 +242,8 @@ Organismo de Evaluación y Fiscalización Ambiental [OEFA]. (2025). *Fiscalizaci
 Progressa Lean. (s. f.). *5W+2H - Técnica de análisis de problemas*. https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/
 
 Servicio Nacional de Certificación Ambiental para las Inversiones Sostenibles [SENACE]. (2024). *Registro Nacional de Consultoras Ambientales (RNCA)*. Plataforma Digital Única del Estado Peruano. https://www.gob.pe/senace
+
+Spring. (s. f.). *Testing*. Spring Boot Reference Documentation. https://docs.spring.io/spring-boot/reference/testing/index.html
 
 Tamim, N. (s. f.). *How to use PlantUML with Markdown*. GitHub Gist. https://gist.github.com/noamtamim/f11982b28602bd7e604c233fbe9d910f
 
