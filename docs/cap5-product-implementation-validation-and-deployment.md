@@ -1231,6 +1231,41 @@ Los hallazgos constituyen oportunidades de mejora derivadas de las entrevistas d
 
 ---
 
+#### Seguimiento de la evaluación heurística — TB2
+
+Durante el Sprint 4 se revisaron los hallazgos de las entrevistas de validación para orientar la consolidación de RoadWatch OS. Se estableció una priorización de las oportunidades de mejora considerando su impacto sobre los flujos de trabajo de ambos segmentos objetivo.
+
+| Nivel | Descripción |
+|:---:|:---|
+| 1 | Problema superficial |
+| 2 | Problema menor |
+| 3 | Problema mayor |
+| 4 | Problema muy grave |
+
+| ID | Problema identificado | Severidad propuesta | Heurística o principio | Seguimiento TB2 |
+|:---|:---|:---:|:---|:---|
+| H01 | Falta de orientación sobre las acciones posteriores a una alerta crítica. | 3 | Visibilidad del estado del sistema | Incorporar instrucciones y responsables asociados a las incidencias. |
+| H02 | Necesidad de visualizar unidades y límites de referencia en las mediciones. | 3 | Correspondencia con el mundo real | Se ampliaron las pruebas de clasificación por umbrales. Se requiere verificar su representación visual. |
+| H03 | Búsqueda de proyectos mediante identificadores en lugar de nombres. | 2 | Reconocimiento antes que recuerdo / Information Architecture: Findable | Se refactorizó la vista de reportes de auditoría. La búsqueda por nombre requiere validación específica. |
+| H04 | Dificultad para distinguir versiones vigentes y estados de las acciones. | 3 | Consistencia y estándares | Se simplificó la estructura de las vistas documentales. Se requiere comprobar la identificación visual de versiones. |
+| H05 | Dificultades en la vista previa y confirmación de reportes. | 3 | Prevención de errores | Se mejoró la mantenibilidad de los reportes y la documentación de sus servicios REST. Se requiere validar el flujo completo. |
+| H06 | Acceso indirecto a evidencias y documentos relacionados. | 2 | Information Architecture: Findable | Se refactorizaron las vistas documentales y de cumplimiento, conservando sus contratos y funcionalidades. |
+
+##### Gestión de errores de autenticación
+
+Como parte de las mejoras del Sprint 4, se incorporó un tratamiento diferenciado de errores de autenticación según el estado HTTP y la etapa del proceso de acceso. Esta mejora se relaciona con la heurística de reconocimiento, diagnóstico y recuperación de errores.
+
+La implementación fue respaldada por catorce pruebas automatizadas de AuthStore y once pruebas de AuthHttpAdapter.
+
+##### Diseño inclusivo
+
+La experiencia debe facilitar la interpretación de estados ambientales mediante etiquetas textuales, iconografía y colores complementarios. Asimismo, se considera necesario comprobar la navegación mediante teclado, el contraste visual y la comprensión de los mensajes de error.
+
+##### Resultados del seguimiento
+
+Las mejoras realizadas durante el Sprint 4 fortalecen la mantenibilidad de las interfaces, la documentación de los servicios y la confiabilidad de los componentes mediante pruebas automatizadas. La comprobación de los hallazgos de usabilidad requiere complementar estos resultados técnicos con pruebas funcionales y nuevas sesiones de validación.
+
+
 ### 5.4. Video About-the-Product
 
 Como parte de la entrega AV2, el equipo de **VíaNexo** elaboró el video *About-the-Product* de **RoadWatch OS**, cuyo propósito es presentar la propuesta de valor de la plataforma y comunicar sus principales funcionalidades a los segmentos objetivo: empresas constructoras viales y empresas supervisoras y consultoras ambientales.
