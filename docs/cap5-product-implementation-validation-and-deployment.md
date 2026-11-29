@@ -658,11 +658,18 @@ Las rutas previstas en Sprint 2 eran contratos preliminares. En la implementaci�
 
 Las siguientes capturas muestran Swagger UI abierto desde la URL pública `https://roadwatch-os-backend-production.up.railway.app/swagger-ui/swagger-ui/index.html`. En la primera se observan el título RoadWatch OS API, el enlace a `/v3/api-docs` y operaciones de Environmental Measurements y Environmental Alerts, con sus métodos y rutas. La segunda muestra esquemas de recursos, incluidos ProjectResource y MonitoringPointResource. Estas imágenes acreditan la publicación de la documentación interactiva en la instancia desplegada; no muestran respuestas reales de los endpoints ni prueban persistencia.
 
-![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-endpoints.png)
+![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-endpoints-part1.png)
+![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-endpoints-part2.png)
+![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-endpoints-part3.png)
+![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-endpoints-part4.png)
+![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-endpoints-part5.png)
+
 
 *Figura: documentación OpenAPI publicada en Railway con rutas de mediciones y alertas ambientales.*
 
-![Esquemas de recursos visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-schemas.png)
+![Esquemas de recursos visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-schemas-part1.png)
+![Esquemas de recursos visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-schemas-part2.png)
+
 
 *Figura: esquemas de recursos de Project Management y otros contextos en Swagger UI.*
 
@@ -676,17 +683,17 @@ Las capturas del 2026-11-11 documentan la preparación y el despliegue del backe
 
 *Figura: pantalla inicial para seleccionar un repositorio de GitHub en Railway.*
 
-![Backend en proceso de construcción en Railway](../assets/images/chapter5/sprint3-railway-backend-building.png)
+![Backend en proceso de construcción en Railway](../assets/images/chapter5/Sprint3-railway-backend-building.png)
 
 *Figura: servicio RoadWatch-OS-Backend en estado Online mientras Railway muestra Building.*
 
-![Servicio MySQL inicializándose en Railway](../assets/images/chapter5/sprint3-railway-mysql-initializing.png)
+![Servicio MySQL inicializándose en Railway](../assets/images/chapter5/swagger-new.png)
 
 *Figura: incorporación de MySQL y del volumen mysql-volume durante la inicialización.*
 
 En la captura final, **RoadWatch-OS-Backend y MySQL aparecen `Online`** y Railway muestra el aviso `Restart successful`. La imagen respalda que los dos servicios estaban activos en el panel en ese momento. El aviso confirma que se reinició el despliegue; por sí solo no demuestra que los endpoints respondan ni que el backend haya completado una operación de lectura o escritura en MySQL.
 
-![Backend y MySQL en línea tras reinicio en Railway](../assets/images/chapter5/sprint3-railway-services-online.png)
+![Backend y MySQL en línea tras reinicio en Railway](../assets/images/chapter5/Sprint3-railway-backend-building.png)
 
 *Figura: ambos servicios en línea en Railway después de un reinicio exitoso.*
 
