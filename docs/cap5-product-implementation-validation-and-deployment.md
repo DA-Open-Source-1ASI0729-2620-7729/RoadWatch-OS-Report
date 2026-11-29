@@ -1233,7 +1233,7 @@ Los hallazgos constituyen oportunidades de mejora derivadas de las entrevistas d
 
 #### Seguimiento de la evaluación heurística — TB2
 
-Durante el Sprint 4 se revisaron los hallazgos de las entrevistas de validación para orientar la consolidación de RoadWatch OS. Se estableció una priorización de las oportunidades de mejora considerando su impacto sobre los flujos de trabajo de ambos segmentos objetivo.
+A partir de los hallazgos de las entrevistas de validación, se propone una priorización de las mejoras considerando su impacto en las tareas de ambos segmentos objetivo. Se utiliza la escala de severidad establecida en el formato de evaluación del curso.
 
 | Nivel | Descripción |
 |:---:|:---|
@@ -1242,29 +1242,24 @@ Durante el Sprint 4 se revisaron los hallazgos de las entrevistas de validación
 | 3 | Problema mayor |
 | 4 | Problema muy grave |
 
-| ID | Problema identificado | Severidad propuesta | Heurística o principio | Seguimiento TB2 |
+| ID | Problema identificado | Severidad propuesta | Heurística o principio | Comprobación requerida |
 |:---|:---|:---:|:---|:---|
-| H01 | Falta de orientación sobre las acciones posteriores a una alerta crítica. | 3 | Visibilidad del estado del sistema | Incorporar instrucciones y responsables asociados a las incidencias. |
-| H02 | Necesidad de visualizar unidades y límites de referencia en las mediciones. | 3 | Correspondencia con el mundo real | Se ampliaron las pruebas de clasificación por umbrales. Se requiere verificar su representación visual. |
-| H03 | Búsqueda de proyectos mediante identificadores en lugar de nombres. | 2 | Reconocimiento antes que recuerdo / Information Architecture: Findable | Se refactorizó la vista de reportes de auditoría. La búsqueda por nombre requiere validación específica. |
-| H04 | Dificultad para distinguir versiones vigentes y estados de las acciones. | 3 | Consistencia y estándares | Se simplificó la estructura de las vistas documentales. Se requiere comprobar la identificación visual de versiones. |
-| H05 | Dificultades en la vista previa y confirmación de reportes. | 3 | Prevención de errores | Se mejoró la mantenibilidad de los reportes y la documentación de sus servicios REST. Se requiere validar el flujo completo. |
-| H06 | Acceso indirecto a evidencias y documentos relacionados. | 2 | Information Architecture: Findable | Se refactorizaron las vistas documentales y de cumplimiento, conservando sus contratos y funcionalidades. |
+| H01 | Falta de orientación ante una alerta crítica. | 3 | Visibilidad del estado del sistema | Mostrar las acciones siguientes y los responsables asociados. |
+| H02 | Falta de unidades y límites de referencia junto a las mediciones. | 3 | Correspondencia con el mundo real | Verificar la presentación de unidades y umbrales en la interfaz. |
+| H03 | Búsqueda de proyectos mediante identificadores. | 2 | Reconocimiento antes que recuerdo / Arquitectura de información: Findable | Permitir la búsqueda por nombre del proyecto. |
+| H04 | Dificultad para distinguir versiones vigentes y estados de acciones. | 3 | Consistencia y estándares | Identificar visualmente versiones vigentes y estados de acciones. |
+| H05 | Dificultades en la vista previa y confirmación de reportes. | 3 | Prevención de errores | Comprobar la vista previa y el resumen de confirmación. |
+| H06 | Acceso indirecto a evidencias y documentos relacionados. | 2 | Arquitectura de información: Findable | Facilitar y comprobar la navegación hacia registros de respaldo. |
 
-##### Gestión de errores de autenticación
+##### Mejoras técnicas relacionadas
 
-Como parte de las mejoras del Sprint 4, se incorporó un tratamiento diferenciado de errores de autenticación según el estado HTTP y la etapa del proceso de acceso. Esta mejora se relaciona con la heurística de reconocimiento, diagnóstico y recuperación de errores.
+La refactorización de vistas documentales y de reportes mejora su mantenibilidad, mientras que las pruebas de umbrales verifican reglas del backend. Estas actividades no acreditan la resolución de los hallazgos H01–H06.
 
-La implementación fue respaldada por catorce pruebas automatizadas de AuthStore y once pruebas de AuthHttpAdapter.
+En autenticación se implementó la diferenciación de mensajes según el estado HTTP y la etapa del acceso, relacionada con el reconocimiento, diagnóstico y recuperación de errores. Se verificó el comportamiento mediante 14 pruebas de AuthStore y 11 pruebas de AuthHttpAdapter. La comprensión de los mensajes y el acceso de extremo a extremo requieren validación funcional.
 
-##### Diseño inclusivo
+##### Diseño inclusivo y aceptación
 
-La experiencia debe facilitar la interpretación de estados ambientales mediante etiquetas textuales, iconografía y colores complementarios. Asimismo, se considera necesario comprobar la navegación mediante teclado, el contraste visual y la comprensión de los mensajes de error.
-
-##### Resultados del seguimiento
-
-Las mejoras realizadas durante el Sprint 4 fortalecen la mantenibilidad de las interfaces, la documentación de los servicios y la confiabilidad de los componentes mediante pruebas automatizadas. La comprobación de los hallazgos de usabilidad requiere complementar estos resultados técnicos con pruebas funcionales y nuevas sesiones de validación.
-
+Se propone comprobar la identificación de estados mediante texto e iconografía complementaria al color, el contraste, la navegación mediante teclado y la comprensión de mensajes de error. Las severidades propuestas y las mejoras pendientes se revisarán con el equipo y se contrastarán mediante pruebas de aceptación y nuevas sesiones de validación.
 
 ### 5.4. Video About-the-Product
 
