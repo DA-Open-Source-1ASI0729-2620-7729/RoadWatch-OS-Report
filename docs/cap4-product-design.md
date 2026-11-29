@@ -914,6 +914,82 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
   <br><sub><em>Figura 11.7. Component Diagram de Reports & Compliance Management.</em></sub>
 </div>
 
+
+#### Decisiones arquitectónicas y evolución técnica — Sprint 4
+
+Durante el Sprint 4, el equipo VíaNexo orientó la evolución de RoadWatch OS hacia la consolidación de su arquitectura, la reducción de duplicaciones y el fortalecimiento de la calidad del software. Las decisiones adoptadas mantienen la separación de responsabilidades establecida mediante Domain-Driven Design y complementan la arquitectura definida para los siete Bounded Contexts.
+
+Las mejoras se concentran en la organización interna de los componentes, la comunicación entre la aplicación web y los servicios REST, y la verificación automatizada del comportamiento de los módulos.
+
+##### Centralización de la configuración de servicios REST
+
+La configuración de acceso a los servicios backend se centralizó mediante la constante `API_BASE_URL`, ubicada en el componente de configuración compartida del frontend.
+
+Esta decisión permite que los adaptadores HTTP utilicen un punto común de configuración, evitando la duplicación de direcciones de servicios y facilitando el mantenimiento ante modificaciones de los entornos de despliegue.
+
+La centralización conserva la independencia de los adaptadores de cada Bounded Context y reduce el acoplamiento de sus implementaciones con direcciones específicas de infraestructura.
+
+##### Consistencia de la arquitectura de presentación
+
+Las vistas de documentos normativos, reportes de auditoría y resumen de cumplimiento fueron refactorizadas para aprovechar la estructura de navegación compartida de la aplicación.
+
+La eliminación de componentes de navegación heredados y estilos redundantes contribuye a mantener una experiencia visual consistente con el App Shell existente.
+
+Como resultado, se obtuvo una reducción neta de 928 líneas de código y una disminución del tamaño conjunto de los tres chunks refactorizados, de 67.13 kB a 47.22 kB, equivalente aproximadamente al 29.7 %.
+
+##### Separación de responsabilidades mediante Command Assemblers
+
+En el Bounded Context de Incident & Mitigation Management se incorporaron ensambladores para transformar los recursos REST asociados a las operaciones de cambio de estado y severidad de incidencias.
+
+Los controladores delegan esta transformación a componentes especializados antes de invocar los servicios de aplicación.
+
+Esta decisión fortalece el principio de responsabilidad única y mantiene una separación clara entre los contratos de entrada de la Interfaces Layer y los comandos utilizados por la Application Layer.
+
+##### Optimización de consultas de dominio
+
+En Environmental Monitoring se revisó el flujo de consulta de mediciones ambientales para evitar invocaciones redundantes al servicio de aplicación cuando se proporcionan parámetros de filtrado válidos.
+
+La modificación permite ejecutar únicamente la consulta correspondiente al criterio solicitado, reduciendo el trabajo innecesario y conservando los contratos existentes.
+
+La mejora fue verificada mediante pruebas automatizadas que comprueban las interacciones con los servicios de consulta.
+
+##### Estandarización de los contratos REST mediante OpenAPI
+
+Se ampliaron las especificaciones OpenAPI de cinco controladores pertenecientes a Document & Evidence Management y Reports & Compliance Management.
+
+La documentación comprende diecinueve endpoints e incluye descripciones de operaciones, códigos de respuesta HTTP, esquemas de recursos y tipos de contenido para descargas binarias.
+
+Esta decisión facilita la comunicación entre los responsables del frontend y backend, mejora la comprensión de los contratos de integración y proporciona una referencia técnica para la evolución de los servicios.
+
+##### Estrategia de pruebas automatizadas
+
+Como parte de la consolidación de la arquitectura, se incorporaron pruebas unitarias orientadas a verificar las responsabilidades de los componentes de presentación, aplicación y comunicación HTTP.
+
+En el frontend se incorporaron 25 pruebas relacionadas con la autenticación, el tratamiento de errores y los adaptadores HTTP.
+
+En el backend se incorporaron 19 pruebas relacionadas con consultas de mediciones, ensambladores de comandos, clasificación de valores ambientales, generación de alertas y publicación de eventos de dominio.
+
+Las ejecuciones seleccionadas registraron un total de 55 pruebas superadas, considerando las pruebas nuevas y las previamente existentes.
+
+##### Resumen de decisiones arquitectónicas
+
+| ID | Decisión arquitectónica | Componente relacionado | Atributo de calidad |
+|:---|:---|:---|:---|
+| DA01 | Centralizar la configuración de servicios REST | Shared Configuration / HTTP Adapters | Mantenibilidad |
+| DA02 | Reutilizar la navegación compartida | App Shell / Presentation Layer | Consistencia y mantenibilidad |
+| DA03 | Delegar la transformación de recursos a ensambladores | Interfaces Layer / Command Assemblers | Modularidad |
+| DA04 | Eliminar invocaciones redundantes en consultas filtradas | Environmental Monitoring | Eficiencia |
+| DA05 | Ampliar la especificación de contratos REST | REST Controllers / OpenAPI | Interoperabilidad |
+| DA06 | Fortalecer las pruebas automatizadas | Frontend y Backend | Testabilidad y confiabilidad |
+
+Las decisiones descritas complementan la arquitectura de RoadWatch OS sin modificar los límites de los Bounded Contexts, las entidades principales del dominio ni el esquema de persistencia establecido.
+
+La aceptación del incremento requiere complementar las verificaciones aisladas con pruebas de integración, revisión funcional de las interfaces y comprobación del comportamiento de los servicios en los entornos de despliegue.
+
+Las evidencias de implementación y los resultados de las pruebas correspondientes a estas decisiones se presentan en la sección 5.2.4 del presente informe.
+
+
+
 ## 4.7. Software Object-Oriented Design.
 <a id="4-7-software-object-oriented-design"></a>
 
