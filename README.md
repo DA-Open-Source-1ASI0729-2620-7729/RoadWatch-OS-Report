@@ -48,13 +48,17 @@ Proyecto<br>
 | **AV1** | 18/09/2026 | Pancorbo Amorós, Italo Raul<br>Cabrera Sotelo, Camila Celeste<br>Conde Huashuayo, Sebasthian Alex<br>Montes Chang, Piero Francisco<br>Diaz De La Cruz, Sebastian Gabriel | Creación inicial del archivo desde cero y elaboración de la estructura base del **Final Project Documentation Report**. Se incorporaron la carátula, registro de versiones, contenido, Student Outcome, capítulos de Introducción, Requirements Elicitation & Analysis, Requirements Specification, Product Design y Product Implementation, Validation & Deployment, incluyendo la configuración del entorno, gestión del código fuente, guía de estilos, despliegue, implementación de la Landing Page, Sprint 1, Conclusiones, Bibliografía y Anexos. |
 | **TB1** | 06/10/2026 | Pancorbo Amorós, Italo Raul<br>Cabrera Sotelo, Camila Celeste<br>Conde Huashuayo, Sebasthian Alex<br>Montes Chang, Piero Francisco<br>Diaz De La Cruz, Sebastian Gabriel | Actualización general del informe para el hito de evaluación **TB1 (Semana 7)**. Se incorporaron la revisión y corrección de artefactos previamente presentados, la actualización de las secciones de Student Outcome y Project Report Collaboration Insights, y el registro del despliegue de la versión mejorada de la Landing Page y la primera versión funcional de la Frontend Web Application. Se agregó el desarrollo completo de la sección **5.2.2 (Sprint 2)**, incluyendo Sprint Planning 2, Aspect Leaders and Collaborators, Sprint Backlog 2, evidencias de desarrollo, ejecución, documentación de servicios (API RESTful), despliegue e insights de colaboración del equipo, junto con la actualización de Conclusiones, Recomendaciones, Bibliografía y Anexos. |
 | **AV2** | 13/11/2026 | Pancorbo Amorós, Italo Raul<br>Cabrera Sotelo, Camila Celeste<br>Conde Huashuayo, Sebasthian Alex<br>Montes Chang, Piero Francisco<br>Diaz De La Cruz, Sebastian Gabriel | Actualización del informe para el hito **AV2**. Se revisó el Capítulo IV con diagramas de arquitectura, clases y base de datos de los siete Bounded Contexts. Se incorporó el Sprint 3 del backend: trabajo por ramas, integración en `develop`, compilación y pruebas seleccionadas, documentación Swagger/OpenAPI y capturas del despliegue en Railway con MySQL. Se añadieron las entrevistas de validación de los dos segmentos, su evaluación heurística, el video About-the-Product, el tablero de Trello, GitHub Insights, conclusiones y anexos. Las evidencias disponibles no confirman todavía una operación REST exitosa con datos persistidos en MySQL. |
-| **TB2** | | | |
+| **TB2** | 29/11/2026 | Equipo VíaNexo | Actualización del informe para la revisión final. Se incorpora la documentación del Sprint 4, la planificación y el backlog de mejoras, las evidencias de desarrollo y pruebas del frontend y backend, la documentación OpenAPI y la actualización del Student Outcome, conclusiones, recomendaciones, bibliografía e índice. |
 
 
 
 <div style="page-break-after: always;"></div>
 
 # Project Report Collaboration Insights
+
+Repositorio del informe: [RoadWatch-OS-Report](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report).
+
+Durante la consolidación de TB2 se documentaron las mejoras del Sprint 4 y las evidencias técnicas mediante la rama [`ft-cap5-sprint4-tb2`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/tree/ft-cap5-sprint4-tb2). El commit [`ffac3f2`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/ffac3f2) incorpora el capítulo y seis capturas de soporte. Las analíticas del repositorio se consultan en [GitHub Contributors](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/graphs/contributors).
 
 # Tabla de Contenidos
 
@@ -159,6 +163,29 @@ Proyecto<br>
     - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5-2-2-6-services-documentation-evidence-for-sprint-review)
     - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5-2-2-7-software-deployment-evidence-for-sprint-review)
     - [5.2.2.8. Team Collaboration Insights during Sprint](#5-2-2-8-team-collaboration-insights-during-sprint)
+  - [5.2.3. Sprint 3](#5-2-3-sprint-3)
+    - [5.2.3.1. Sprint Planning 3](#5-2-3-1-sprint-planning-3)
+    - [5.2.3.2. Aspect Leaders and Collaborators](#5-2-3-2-aspect-leaders-and-collaborators)
+    - [5.2.3.3. Sprint Backlog 3](#5-2-3-3-sprint-backlog-3)
+    - [5.2.3.4. Development Evidence for Sprint Review](#5-2-3-4-development-evidence-for-sprint-review)
+    - [5.2.3.5. Execution Evidence for Sprint Review](#5-2-3-5-execution-evidence-for-sprint-review)
+    - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5-2-3-6-services-documentation-evidence-for-sprint-review)
+    - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5-2-3-7-software-deployment-evidence-for-sprint-review)
+    - [5.2.3.8. Team Collaboration Insights during Sprint](#5-2-3-8-team-collaboration-insights-during-sprint)
+  - [5.2.4. Sprint 4](#5-2-4-sprint-4)
+    - [5.2.4.1. Sprint Planning 4](#5-2-4-1-sprint-planning-4)
+    - [5.2.4.2. Aspect Leaders and Collaborators](#5-2-4-2-aspect-leaders-and-collaborators)
+    - [5.2.4.3. Sprint Backlog 4](#5-2-4-3-sprint-backlog-4)
+    - [5.2.4.4. Development Evidence for Sprint Review](#5-2-4-4-development-evidence-for-sprint-review)
+    - [5.2.4.5. Execution Evidence for Sprint Review](#5-2-4-5-execution-evidence-for-sprint-review)
+    - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5-2-4-6-services-documentation-evidence-for-sprint-review)
+    - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5-2-4-7-software-deployment-evidence-for-sprint-review)
+    - [5.2.4.8. Team Collaboration Insights during Sprint](#5-2-4-8-team-collaboration-insights-during-sprint)
+- [5.3. Validation Interviews](#5-3-validation-interviews)
+  - [5.3.1. Diseño de Entrevistas](#5-3-1-diseno-de-entrevistas)
+  - [5.3.2. Registro de Entrevistas](#5-3-2-registro-de-entrevistas)
+  - [5.3.3. Evaluaciones según heurísticas](#5-3-3-evaluaciones-segun-heuristicas)
+- [5.4. Video About-the-Product](#5-4-video-about-the-product)
 
 ---
 
@@ -310,8 +337,11 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Landing Page desplegada | https://da-open-source-1asi0729-2620-7729.github.io/RoadWatch-OS-LandingPage/ |
 | Frontend Web Application (QA, Sprint 2) | https://road-watch-os-frontend.vercel.app/auth/login |
 | Frontend Web Application (validación) | https://roadwatch-os-frontend.vercel.app/monitoring |
-| Swagger UI del backend en Railway | https://roadwatch-os-backend-production.up.railway.app/swagger-ui/swagger-ui/index.html |
-| URL pública de Railway para el backend | https://roadwatch-os-backend-production.up.railway.app/ |
+| Swagger UI de referencia (Sprint 4) | https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html |
+| URL pública de referencia de Railway (Sprint 4) | https://roadwatch-os-backend-production-d328ef14.up.railway.app/ |
+| Rama de mejoras del frontend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/tree/ft-ui-ux-improvements |
+| Pull Request del backend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1 |
+| Rama de documentación del Sprint 4 (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/tree/ft-cap5-sprint4-tb2 |
 
 ---
 
