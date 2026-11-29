@@ -746,6 +746,224 @@ Las cuatro vistas utilizan el filtro `Last 3 months`, la métrica `Commits` y ex
 
 ---
 
+### 5.2.4. Sprint 4
+<a id="5-2-4-sprint-4"></a>
+
+#### 5.2.4.1. Sprint Planning 4
+<a id="5-2-4-1-sprint-planning-4"></a>
+
+La etapa de consolidación de RoadWatch OS para TB2 se sustenta en el trabajo colaborativo realizado por el equipo VíaNexo durante los sprints anteriores. Sobre la Landing Page, la aplicación web y los servicios REST desarrollados previamente, esta iteración busca fortalecer la mantenibilidad, la consistencia arquitectónica, la confiabilidad de los componentes y la preparación de la entrega final.
+
+Las mejoras técnicas registradas comprenden la refactorización de vistas documentales y de reportes, la centralización de la configuración HTTP, la diferenciación de errores de autenticación, la optimización de consultas de mediciones ambientales, la extracción de ensambladores de comandos, la documentación OpenAPI y la ampliación de las pruebas automatizadas. Estas actividades complementan el desarrollo funcional de los siete *Bounded Contexts*.
+
+| Sprint # | Sprint 4 |
+|:---|:---|
+| **Sprint Planning Background** | |
+| Date, Time and Location | Por completar con el registro de planificación del equipo. |
+| Prepared By | Equipo VíaNexo; registro de preparación por confirmar. |
+| Attendees | Por completar con el registro de asistencia. |
+| Sprint 3 Review Summary | Se integraron los servicios del backend en `develop`, se documentaron los contratos REST y se registraron evidencias del despliegue de Railway con MySQL. Las entrevistas de validación aportaron oportunidades de mejora para ambos segmentos objetivo. |
+| Sprint 3 Retrospective Summary | Como oportunidades para la siguiente iteración se identifican la reducción de duplicaciones, la consistencia de las capas de presentación y servicios, la ampliación de pruebas y la comprobación de la integración funcional. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Consolidar RoadWatch OS para la entrega final, fortaleciendo la calidad del software y la trazabilidad de los resultados mediante mejoras de mantenibilidad, contratos de servicios más claros y pruebas automatizadas. La aceptación del incremento contempla la revisión de los cambios, su integración y la verificación de los escenarios prioritarios en los entornos de operación. |
+| Velocity Reference | Por completar con los resultados acordados por el equipo. |
+| Sum of Story Points | Por completar con el Sprint Planning y el backlog acordado. |
+
+---
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+<a id="5-2-4-2-aspect-leaders-and-collaborators"></a>
+
+La consolidación de los productos se apoya en los conocimientos y responsabilidades desarrollados por los integrantes de VíaNexo. Los aspectos de trabajo se organizan por los siete *Bounded Contexts* y la integración transversal, conservando como referencia la distribución técnica registrada en el Sprint 3. El conocimiento de los componentes existentes permite orientar la revisión de las mejoras y mantener la coherencia entre sus contratos, reglas de negocio y vistas de usuario.
+
+La siguiente *Leadership-and-Collaboration Matrix* (LACX) presenta la distribución propuesta de responsabilidades para el Sprint 4, considerando la experiencia de cada integrante en los módulos desarrollados y las necesidades de integración del producto.
+
+| Team Member | GitHub Username | Identity & Access | Subscription Mgmt | Project Mgmt | Environmental Monitoring | Incident & Mitigation | Document & Evidence | Reports & Compliance | Integración |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Cabrera Sotelo, Camila Celeste | `whcamm` | C | C | | | L | | | C |
+| Conde Huashuayo, Sebasthian Alex | `SebasthianCH` | | | | | | L | L | |
+| Diaz De La Cruz, Sebastian Gabriel | `tipaso07` | L | L | C | C | C | C | C | L |
+| Montes Chang, Piero Francisco | `PieroMchang` | C | | | L | C | C | C | C |
+| Pancorbo Amorós, Italo Raul | `pancorboitalo-design` | | | L | | | | | |
+
+*L = Líder propuesto | C = Colaborador propuesto.*
+
+El trabajo sobre autenticación, documentación, reportes e incidencias conserva los contratos y la lógica de los módulos construidos por sus responsables originales. Las mejoras transversales se presentan para su revisión por los referentes de cada contexto, de modo que la evolución del producto mantenga una responsabilidad compartida y una comunicación clara entre los integrantes.
+
+---
+
+#### 5.2.4.3. Sprint Backlog 4
+<a id="5-2-4-3-sprint-backlog-4"></a>
+
+El Sprint Backlog reúne las mejoras técnicas y las actividades de cierre de TB2. Las tareas se organizan por ámbito funcional y se relacionan con las *User Stories* del Product Backlog. Las estimaciones de esfuerzo y la distribución por área son propuestas para la coordinación del equipo; los estados corresponden al corte del 29 de noviembre de 2026.
+
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|:---|:---|:---|:---|:---|:---|:---|:---|
+| US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | Equipo VíaNexo — Document & Evidence | To Review |
+| — | Configuración HTTP transversal | T02 | Centralizar la URL base de la API | Incorporar `API_BASE_URL` y actualizar las referencias de los diez adaptadores o servicios HTTP. | 1 | Equipo VíaNexo — Integración transversal | To Review |
+| US45 | Reporte de Auditoría por Proyecto | T03 | Refactorización de reportes de auditoría | Retirar navegación heredada, estilos redundantes y duplicaciones de layout sin modificar los flujos existentes. | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
+| US15 / US44 / US50 | Cumplimiento y KPIs ambientales | T04 | Refactorización del resumen de cumplimiento | Simplificar la estructura y estilos conservando los indicadores, filtros y acciones. | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
+| US01 | Autenticación | T05 | Pruebas de AuthHttpAdapter | Verificar solicitudes HTTP, mapeo de usuario y token, roles y propagación de errores mediante once pruebas. | 2 | Equipo VíaNexo — Identity & Access | To Review |
+| US01 / US21 | Autenticación / Login Minimalista | T06 | Manejo de errores y pruebas de AuthStore | Diferenciar mensajes por estado HTTP y etapa del proceso de autenticación; incorporar catorce pruebas. | 3 | Equipo VíaNexo — Identity & Access | To Review |
+| US49 | Seguimiento de Indicadores por Proyecto | T07 | Optimizar consultas de mediciones | Eliminar la invocación redundante al servicio de consulta en solicitudes filtradas e incorporar seis pruebas. | 2 | Equipo VíaNexo — Environmental Monitoring | To Review |
+| US11 | Tablero Kanban de Incidencias | T08 | Extraer Command Assemblers | Delegar la transformación de recursos de estado y severidad a dos ensambladores e incorporar seis pruebas. | 2 | Equipo VíaNexo — Incident & Mitigation | To Review |
+| US25 | Swagger / Documentación | T09 | Mejorar contratos OpenAPI | Documentar cinco controladores, diecinueve endpoints y tres operaciones de descarga binaria. | 2 | Equipo VíaNexo — Document & Evidence / Reports & Compliance | To Review |
+| US27 / US28 | Endpoint de Registro de Indicador / Motor de Comparación Normativa | T10 | Pruebas del servicio de mediciones | Incorporar siete pruebas sobre límites, clasificación, alertas, eventos y fallos de persistencia. | 3 | Equipo VíaNexo — Environmental Monitoring | To Review |
+
+**Esfuerzo estimado de las diez tareas técnicas: 21 horas-persona.** Las estimaciones son referenciales y no corresponden a horas trabajadas registradas. El estado *To Review* indica que los cambios se encuentran publicados mediante Pull Requests hacia `develop`.
+
+**Actividades de cierre propuestas para la coordinación grupal:**
+
+| Work-item | Resultado esperado | Estado de referencia |
+|:---|:---|:---|
+| Revisión de cambios y contratos por Bounded Context | Pull Requests revisados, observaciones atendidas y decisión de integración registrada. | To Do |
+| Validación de autenticación e integración de servicios | Evidencia de ejecución de los flujos principales con los entornos y datos de prueba autorizados. | To Do |
+| Seguimiento de los hallazgos de validación | Vincular las mejoras comprobadas y las oportunidades restantes con el Product Backlog. | To Do |
+| Consolidación de evidencias y documentación final | Informe, registro de versiones, Student Outcome, anexos y analíticas de colaboración coherentes. | In Process |
+| Release Review | Verificar las versiones desplegadas, registrar las evidencias funcionales y consolidar los materiales audiovisuales. | To Do |
+
+Las actividades de cierre se gestionarán mediante el tablero del Sprint.
+
+---
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+<a id="5-2-4-4-development-evidence-for-sprint-review"></a>
+
+La evolución técnica se realizó sobre los productos construidos durante los sprints anteriores, preservando las convenciones de *GitFlow*, *Conventional Commits* y la separación por *Bounded Contexts*. La muestra de desarrollo examinada para este corte comprende seis commits del frontend y cuatro del backend publicados el 29 de noviembre de 2026, agrupados en dos ramas de trabajo y presentados mediante Pull Requests hacia `develop`.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [5839522](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/5839522) | `refactor(documents): remove redundant styles and legacy navigation` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [9015fa4](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/9015fa4) | `refactor(shared): centralize and update backend API base URL` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [0ec26a7](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/0ec26a7) | `refactor(reports): remove redundant styles and legacy navigation from audit report` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [a71654f](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/a71654f) | `refactor(reports): remove redundant styles and legacy navigation from compliance summary` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [fea5513](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/fea5513) | `test(auth): add unit tests for AuthHttpAdapter` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [3a61271](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/3a61271) | `fix(auth): differentiate login error messages by HTTP status and stage` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [9ee1de0](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/9ee1de0) | `perf(monitoring): avoid redundant get-all query when filtering measurements` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [473e2bc](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/473e2bc) | `refactor(incidents): extract status and severity command assemblers` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [1c56dfb](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/1c56dfb) | `docs(api): improve OpenAPI annotations for evidence and reports controllers` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [dfbb88f](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/dfbb88f) | `test(monitoring): add unit tests for EnvironmentalMeasurementCommandServiceImpl` | — | 2026-11-29 |
+
+Los enlaces permiten consultar el detalle de cada cambio en GitHub.
+
+**Pull Requests de referencia:**
+
+- Backend: [Improve backend architecture, query performance, API documentation and unit tests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1).
+- Frontend: rama [`ft-ui-ux-improvements`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/tree/ft-ui-ux-improvements); Pull Request hacia `develop` creado según el registro de trabajo.
+
+![Pull Request del backend](../assets/images/chapter5/tb2-backend-pr.png)
+
+*Pull Request del backend hacia develop.*
+
+![Pull Request del frontend](../assets/images/chapter5/tb2-frontend-pr.png)
+
+*Pull Request del frontend hacia develop.*
+
+---
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+<a id="5-2-4-5-execution-evidence-for-sprint-review"></a>
+
+La verificación técnica de las ramas examinadas se realizó mediante compilación local y pruebas automatizadas aisladas. Los resultados complementan las evidencias de implementación y permiten identificar el alcance de las comprobaciones previas a la integración.
+
+##### Frontend Web Application
+
+| Aspecto verificado | Resultado | Alcance |
+|:---|:---|:---|
+| Compilación Angular | Exitosa, incluida la verificación posterior al formateo de los archivos de autenticación. | Verificación de plantillas, tipado y presupuestos de compilación. |
+| Pruebas automatizadas | 26 superadas: 25 nuevas y una preexistente. | Once pruebas de `AuthHttpAdapter` y catorce de `AuthStore`; no sustituyen una prueba de autenticación contra el backend real. |
+| Refactorización de vistas | Reducción neta de 928 líneas en tres vistas. | Eliminación de estructura y estilos redundantes sin incorporar nuevas funcionalidades de usuario. |
+
+| Chunk | Antes (kB) | Después (kB) |
+|:---|---:|---:|
+| Normative documents | 31.09 | 24.48 |
+| Audit report | 18.13 | 10.46 |
+| Compliance summary | 17.91 | 12.28 |
+| **Total de los tres chunks** | **67.13** | **47.22** |
+
+La reducción conjunta fue de aproximadamente **29.7 %**, calculada sobre los tres chunks indicados, no sobre el bundle completo ni sobre el tiempo de carga en producción. La validación visual de las vistas refactorizadas debe complementar estos resultados.
+
+![Pruebas automatizadas del frontend](../assets/images/chapter5/tb2-frontend-tests.png)
+
+*Ejecución de las 26 pruebas automatizadas del frontend.*
+
+![Compilación Angular del frontend](../assets/images/chapter5/tb2-frontend-build.png)
+
+*Compilación de producción y tamaños de los chunks de la aplicación web.*
+
+##### RESTful API
+
+| Aspecto verificado | Resultado | Alcance |
+|:---|:---|:---|
+| Compilación Java 17 | 325 archivos de producción compilados satisfactoriamente. | Maven Wrapper, sin iniciar el contexto completo de Spring. |
+| Pruebas seleccionadas | 29 superadas, cero fallos, errores u omitidas; 19 nuevas. | Seis de consultas de mediciones, seis de ensambladores y controlador de incidencias, siete del servicio de mediciones y diez preexistentes. |
+| Optimización de consultas | Dos a una invocación del servicio de consulta en solicitudes filtradas válidas. | Verificada mediante Mockito; no corresponde a una medición de latencia o número de sentencias SQL en producción. |
+
+En conjunto, las dos ejecuciones registraron 55 pruebas superadas, de las cuales 44 fueron incorporadas en esta muestra de mejoras. No se obtuvo una medición porcentual de cobertura ni se ejecutó la suite completa del backend. Las pruebas aisladas tampoco acreditan transacciones reales de MySQL o la integración de todos los servicios.
+
+La conexión de autenticación desde el frontend local presentó incidencias de CORS y una solicitud de acceso con credenciales de prueba recibió HTTP 401. Se mejoró la distinción entre mensajes de error, pero el acceso real de extremo a extremo continúa siendo una comprobación de integración por realizar.
+
+![Pruebas seleccionadas del backend](../assets/images/chapter5/tb2-backend-tests.png)
+
+*Ejecución de las 29 pruebas seleccionadas del backend mediante Maven.*
+
+---
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+<a id="5-2-4-6-services-documentation-evidence-for-sprint-review"></a>
+
+Como complemento a los servicios REST implementados en el Sprint 3, se ampliaron las anotaciones OpenAPI de los contextos *Document & Evidence Management* y *Reports & Compliance Management*. El commit `1c56dfb` incorpora agrupaciones de operaciones, descripciones de endpoints, respuestas HTTP y esquemas de descarga, conservando las rutas, firmas y lógica de negocio existentes.
+
+| Bounded Context | Controlador | Endpoints | Documentación incorporada |
+|:---|:---|---:|:---|
+| Document & Evidence | `EvidenceController` | 4 | Operaciones de consulta y subida; descarga binaria con tipo de contenido dinámico, representado en OpenAPI mediante `*/*`. |
+| Document & Evidence | `NormativeDocumentController` | 5 | Consulta, creación y versionado de documentos; descarga `application/octet-stream`; esquema de errores de validación. |
+| Document & Evidence | `RequiredDocumentController` | 2 | Consulta y creación de requisitos documentales; esquema de errores de validación. |
+| Reports & Compliance | `ComplianceController` | 3 | Descripciones de resumen de cumplimiento, KPIs y consulta por proyecto. |
+| Reports & Compliance | `ReportController` | 5 | Consulta, generación y emisión de reportes; descarga `application/pdf`; documentación de validación y respuestas sin cuerpo cuando corresponde. |
+| **Total** | **5 controladores** | **19** | **3 operaciones de descarga binaria** |
+
+La mejora fue comprobada mediante revisión del código y compilación satisfactoria de la rama de backend. El documento OpenAPI generado y su representación en Swagger UI deben verificarse al integrar los cambios. La documentación no modifica el comportamiento de los endpoints ni resuelve por sí misma la configuración de HTTP/HTTPS del entorno desplegado.
+
+![Documentación OpenAPI en el código fuente](../assets/images/chapter5/tb2-openapi-evidence.png)
+
+*Evidencia de las mejoras en las anotaciones OpenAPI de los controladores REST.*
+
+---
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+<a id="5-2-4-7-software-deployment-evidence-for-sprint-review"></a>
+
+RoadWatch OS cuenta con los entornos de referencia registrados en los sprints anteriores: Landing Page en GitHub Pages, aplicación web en Vercel y servicios backend en Railway. El incremento técnico descrito en esta sección se encuentra publicado en las ramas `ft-ui-ux-improvements` y `ft-backend-improvements`, con Pull Requests hacia `develop`. Al corte examinado, no se dispone de confirmación de la integración ni del despliegue de estos cambios específicos.
+
+El frontend centralizó la URL base del backend en `src/app/shared/config/api.config.ts`, utilizando el hostname de Railway comunicado al equipo. Esta modificación facilita la actualización de la configuración HTTP desde un único punto, sin acreditar por sí misma la conectividad funcional.
+
+- Swagger UI de referencia comunicado por el equipo: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html>.
+- Rama frontend publicada: `ft-ui-ux-improvements`.
+- Rama backend publicada: `ft-backend-improvements`.
+
+La verificación de la versión final requiere identificar el commit desplegado, comprobar el funcionamiento de los escenarios principales, confirmar el acceso a los servicios y registrar las evidencias del entorno de operación. Se distinguirán las capturas de despliegues anteriores de las que correspondan efectivamente al incremento final.
+
+---
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+<a id="5-2-4-8-team-collaboration-insights-during-sprint"></a>
+
+La colaboración del equipo se sustenta en la construcción progresiva de los módulos del producto y en su evolución mediante ramas de trabajo, control de versiones y revisión de cambios. Las mejoras de esta iteración se apoyan en componentes cuya implementación y diseño fueron distribuidos entre los integrantes durante los sprints anteriores.
+
+| Miembro del equipo | Base de contribución documentada en el ciclo de desarrollo | Relación con la consolidación del producto |
+|:---|:---|:---|
+| Cabrera Sotelo, Camila Celeste | Diseño UX/UI y frontend de Identity & Access y Subscription; servicios de Incident & Mitigation y documentación de componentes. | Los contratos y modelos de autenticación e incidencias constituyen la base sobre la que se incorporan las pruebas y los ensambladores. |
+| Conde Huashuayo, Sebasthian Alex | Frontend de Project Management; backend de Document & Evidence y Reports & Compliance; documentación del Event Storming. | Los servicios y contratos documentales y de reportes permiten ampliar la documentación OpenAPI sin alterar sus responsabilidades. |
+| Diaz De La Cruz, Sebastian Gabriel | Frontend de Document & Evidence y Reports & Compliance, App Shell compartido, servicios de autenticación y suscripciones e integración del backend. | La estructura compartida y los servicios existentes sustentan la refactorización de vistas, la centralización HTTP y las pruebas de autenticación. |
+| Montes Chang, Piero Francisco | Environmental Monitoring y documentación de modelos y diagramas; apoyo técnico transversal. | Las pruebas de consultas, umbrales, alertas y eventos complementan las funcionalidades de monitoreo, junto con las mejoras de mantenibilidad y documentación de otros contextos. |
+| Pancorbo Amorós, Italo Raul | Frontend de Incident & Mitigation, backend de Project Management y documentación de requisitos y alcance del MVP. | Los flujos de incidencias, proyectos y puntos de monitoreo aportan el contexto funcional para revisar la consistencia de las mejoras de servicios y los escenarios de integración. |
+
+La colaboración se complementa con las actividades de diseño, análisis de requisitos, validación con usuarios, documentación y coordinación de los productos, registradas a lo largo del ciclo de desarrollo.
+
+---
+
+
 ## 5.3. Validation Interviews
 
 En esta sección se documenta el diseño de las entrevistas de validación de RoadWatch OS y se preparan los registros para los dos segmentos objetivo. Las respuestas, observaciones y evidencias se completarán a partir de las entrevistas realizadas; las tablas siguientes no representan resultados todavía.
