@@ -797,6 +797,16 @@ El trabajo sobre autenticación, documentación, reportes e incidencias conserva
 
 El Sprint Backlog reúne las mejoras técnicas y las actividades de cierre de TB2. Las tareas se organizan por ámbito funcional y se relacionan con las *User Stories* del Product Backlog. Las estimaciones de esfuerzo y la distribución por área son propuestas para la coordinación del equipo; los estados corresponden al corte del 29 de noviembre de 2026.
 
+> **URL del Board en Trello (Sprint 4):** https://trello.com/b/0N7SVZJz
+
+La captura del tablero **Sprint Backlog - RoadWatch** muestra cuatro listas: `To do`, `In process`, `To review` y `Done`. En el momento de la captura, las tres primeras tienen 0 tarjetas y `Done` tiene 10. Se observan las historias US54 / US56, US45, US15 / US44 / US50, US01, US21, US49, US11, US25, US27 y US28, que corresponden a las *User Stories* vinculadas a las tareas T01–T10 de la tabla siguiente.
+
+![Tablero Trello del Sprint Backlog 4](../assets/images/chapter5/sprint4-trello-backlog.png)
+
+*Figura: diez historias del Sprint 4 en Done y ninguna tarjeta en las otras listas del tablero.*
+
+La captura no muestra responsables, estimaciones ni fechas de movimiento de las tarjetas; esos datos se registran en la tabla del backlog. `Done` se interpreta como el estado asignado en Trello al momento de la captura.
+
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Story Points propuestos** | **Estimation (Hours)** | **Assigned To** | **Status** |
 |:---|:---|:---|:---|:---|---:|---:|:---|:---|
 | US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | 2 | Equipo VíaNexo — Document & Evidence | To Review |
