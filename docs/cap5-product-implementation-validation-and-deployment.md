@@ -968,15 +968,16 @@ La mejora fue comprobada mediante revisión del código y compilación satisfact
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 <a id="5-2-4-7-software-deployment-evidence-for-sprint-review"></a>
 
-RoadWatch OS cuenta con los entornos de referencia registrados en los sprints anteriores: Landing Page en GitHub Pages, aplicación web en Vercel y servicios backend en Railway. El incremento técnico descrito en esta sección se encuentra publicado en las ramas `ft-ui-ux-improvements` y `ft-backend-improvements`, con Pull Requests hacia `develop`. Al corte examinado, no se dispone de confirmación de la integración ni del despliegue de estos cambios específicos.
+RoadWatch OS cuenta con Landing Page en GitHub Pages, aplicación web en Vercel y backend en Railway. Los Pull Requests [#22 del frontend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22) y [#1 del backend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1) fueron integrados en `develop` el 29/11/2026, según el registro de la sección 5.2.4.4. Los HEAD de referencia consultados en `origin/develop` el 30/11/2026 son `14667f` (frontend) y `14a05fd` (backend); estos identifican el estado de las ramas, no los commits efectivamente desplegados.
 
 El frontend centralizó la URL base del backend en `src/app/shared/config/api.config.ts`, utilizando el hostname de Railway comunicado al equipo. Esta modificación facilita la actualización de la configuración HTTP desde un único punto, sin acreditar por sí misma la conectividad funcional.
 
-- Swagger UI de referencia comunicado por el equipo: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html>.
-- Rama frontend publicada: `ft-ui-ux-improvements`.
-- Rama backend publicada: `ft-backend-improvements`.
+- Backend público: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/>.
+- Swagger UI abierto el 30/11/2026: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html>. La configuración del código declara `/swagger-ui/index.html`; en la instancia pública esa ruta redirigió a la URL anterior, que mostró «RoadWatch OS API». Por eso se conserva el destino que realmente abrió la interfaz.
+- Frontend público: <https://roadwatch-os-frontend.vercel.app/auth/login>; la página de acceso abrió el 30/11/2026.
+- Prueba REST pública del 30/11/2026: `GET https://roadwatch-os-backend-production-d328ef14.up.railway.app/api/v1/plans` respondió con un arreglo JSON de tres planes: BASE, PROFESSIONAL y ENTERPRISE. Esta lectura confirma que el endpoint responde; no identifica por sí sola el origen MySQL de esos datos.
 
-La verificación de la versión final requiere identificar el commit desplegado, comprobar el funcionamiento de los escenarios principales, confirmar el acceso a los servicios y registrar las evidencias del entorno de operación. Se distinguirán las capturas de despliegues anteriores de las que correspondan efectivamente al incremento final.
+La captura del panel de despliegue aportada por el equipo identifica `4ddf5fb` para Railway y `b5d9257` para Vercel. El segundo SHA se resolvió en el repositorio local del frontend como `b5d9257d61cf9c8bb8f4401e8716909dab130585` (`merge: release frontend to main`). El primero no se encontró en el historial local disponible del backend, por lo que se registra como identificador mostrado en Railway, sin atribuirle un commit completo ni contenido no verificado. La captura recibida muestra solo los identificadores y no permite comprobar por sí misma la correspondencia con las URL públicas. Aún faltan una captura de Swagger de esa versión y el registro reproducible de una lectura o escritura REST que se pueda contrastar con MySQL. Los HEAD de `develop`, las capturas históricas de Sprint 3 y la respuesta pública anterior no sustituyen esas pruebas.
 
 ---
 
@@ -995,12 +996,24 @@ La colaboración del equipo se sustenta en la construcción progresiva de los m�
 
 La colaboración se complementa con las actividades de diseño, análisis de requisitos, validación con usuarios, documentación y coordinación de los productos, registradas a lo largo del ciclo de desarrollo.
 
+Para TB2, el [historial de commits del informe](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commits/develop/) y las [analíticas de colaboradores](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/graphs/contributors) permiten revisar la actividad documental. La muestra de commits sin merges desde el 25/11/2026 identifica los siguientes aportes; no representa todas las tareas del equipo ni reemplaza las contribuciones de los repositorios de producto.
+
+| Integrante | Evidencia del informe en TB2 |
+|:---|:---|
+| Camila Cabrera | [Sprint 4, tablero y Pull Requests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/6b30f97); actualización de enlaces y registro de versiones. |
+| Italo Pancorbo | [Story points del Sprint 4](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/cecd912) y [Student Outcome TB2](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/0d160e0). |
+| Piero Montes | [Auditoría técnica del informe](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/14e9ddd), evaluación heurística y documentación de arquitectura. |
+| Sebastian Gabriel Diaz | [Enlaces de exposiciones en el Anexo C](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/883dc08). |
+| Sebasthian Conde | Sin commit individual identificado en esta muestra del informe; sus responsabilidades de producto se describen en la tabla anterior. |
+
+Para completar la evidencia gráfica de colaboración de TB2 se requieren capturas auténticas de GitHub Insights y del historial de commits del informe; las imágenes de Sprint 3 no se presentan como capturas de TB2.
+
 ---
 
 
 ## 5.3. Validation Interviews
 
-En esta sección se documenta el diseño de las entrevistas de validación de RoadWatch OS y se preparan los registros para los dos segmentos objetivo. Las respuestas, observaciones y evidencias se completarán a partir de las entrevistas realizadas; las tablas siguientes no representan resultados todavía.
+Esta sección reúne el diseño, las respuestas y los hallazgos de las entrevistas de validación realizadas con representantes de los dos segmentos objetivo. Las tablas y evidencias que siguen registran resultados observados en esas sesiones y permiten relacionar los hallazgos con las mejoras propuestas para RoadWatch OS.
 
 ### 5.3.1. Diseño de Entrevistas
 
@@ -1297,7 +1310,7 @@ Se propone comprobar la identificación de estados mediante texto e iconografía
 
 ### 5.4. Video About-the-Product
 
-Como parte de la entrega AV2, el equipo de **VíaNexo** elaboró el video *About-the-Product* de **RoadWatch OS**, cuyo propósito es presentar la propuesta de valor de la plataforma y comunicar sus principales funcionalidades a los segmentos objetivo: empresas constructoras viales y empresas supervisoras y consultoras ambientales.
+Para AV2, el equipo de **VíaNexo** elaboró una versión del video *About-the-Product* de **RoadWatch OS**, cuyo propósito es presentar la propuesta de valor de la plataforma y comunicar sus principales funcionalidades a los segmentos objetivo: empresas constructoras viales y empresas supervisoras y consultoras ambientales.
 
 RoadWatch OS propone una solución digital para centralizar la gestión de proyectos viales, el monitoreo ambiental, el seguimiento de alertas e incidencias, la administración de evidencias y documentos normativos, y la generación de reportes de cumplimiento.
 
@@ -1318,6 +1331,14 @@ El video está dirigido a potenciales usuarios y clientes, utilizando un lenguaj
 | **Microsoft Stream** | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJycmFsTW9kZSI6IldlYiIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=AB0p8t) |
 | **YouTube** | [Ver video en YouTube](https://youtu.be/-9enNXuyJ3s) |
 
-El material audiovisual constituye una evidencia de la comunicación de la propuesta de solución de RoadWatch OS y complementa la documentación técnica y funcional desarrollada durante el proyecto.
+Esta grabación y su captura corresponden a AV2 y se conservan como antecedente. Para presentarla como versión final de TB2 falta incorporar el enlace y la evidencia de la grabación final, comprobar su duración de 1 a 3 minutos, sus publicaciones en Microsoft Stream y YouTube y su inserción en la Landing Page. La versión AV2 de 05:00 no acredita ese requisito de TB2.
 
 ---
+
+### 5.5. Video About-the-Team
+
+El [video About-the-Team en YouTube](https://www.youtube.com/watch?v=Kr4R7j8YgkA) y la [versión en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u202410421_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410421%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0729%2D7729%2Droadwatch%2Dos%2Dabout%2Dthe%2Dteam%2Dsprint%2D3%2Emp4) son las grabaciones enlazadas para el equipo. La versión publicada en YouTube está titulada como Sprint 3 y dura 10:37. Esta sección relaciona las actividades documentadas del equipo con el desarrollo de RoadWatch OS; no presenta como testimonios frases que no se hayan contrastado con la grabación.
+
+Camila participó en UX/UI, autenticación e incidencias; Sebasthian en proyectos, documentos y reportes; Sebastian Gabriel en App Shell, autenticación e integración; Piero en monitoreo ambiental y arquitectura; e Italo en incidencias, proyectos y requisitos. La sección 5.2.4.8 documenta estas responsabilidades y su relación con el incremento del Sprint 4.
+
+La pauta con marcas `hh:mm:ss`, una captura representativa y los testimonios individuales sobre actividades, outcomes y competencias requieren contrastarse con la grabación o su transcripción antes de incorporarse como evidencia audiovisual de TB2.
