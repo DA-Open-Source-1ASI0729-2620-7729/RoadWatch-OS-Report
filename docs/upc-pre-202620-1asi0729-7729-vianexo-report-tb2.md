@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="UPC_logo_transparente.png" alt="Logo-UPC" width="150">
+<img src="../UPC_logo_transparente.png" alt="Logo-UPC" width="150">
 
 **Universidad Peruana de Ciencias Aplicadas**<br>
 **Carrera de Ingeniería de Software**
@@ -36,143 +36,158 @@ Proyecto<br>
 
 </div>
 
----
-
 <div style="page-break-after: always;"></div>
 
-# Registro de versiones del informe
+
+## Registro de Versiones del Informe
 
 | Versión | Fecha | Autores | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
 | **AV1** | 18/09/2026 | Pancorbo Amorós, Italo Raul<br>Cabrera Sotelo, Camila Celeste<br>Conde Huashuayo, Sebasthian Alex<br>Montes Chang, Piero Francisco<br>Diaz De La Cruz, Sebastian Gabriel | Creación inicial del archivo desde cero y elaboración de la estructura base del **Final Project Documentation Report**. Se incorporaron la carátula, registro de versiones, contenido, Student Outcome, capítulos de Introducción, Requirements Elicitation & Analysis, Requirements Specification, Product Design y Product Implementation, Validation & Deployment, incluyendo la configuración del entorno, gestión del código fuente, guía de estilos, despliegue, implementación de la Landing Page, Sprint 1, Conclusiones, Bibliografía y Anexos. |
 | **TB1** | 06/10/2026 | Pancorbo Amorós, Italo Raul<br>Cabrera Sotelo, Camila Celeste<br>Conde Huashuayo, Sebasthian Alex<br>Montes Chang, Piero Francisco<br>Diaz De La Cruz, Sebastian Gabriel | Actualización general del informe para el hito de evaluación **TB1 (Semana 7)**. Se incorporaron la revisión y corrección de artefactos previamente presentados, la actualización de las secciones de Student Outcome y Project Report Collaboration Insights, y el registro del despliegue de la versión mejorada de la Landing Page y la primera versión funcional de la Frontend Web Application. Se agregó el desarrollo completo de la sección **5.2.2 (Sprint 2)**, incluyendo Sprint Planning 2, Aspect Leaders and Collaborators, Sprint Backlog 2, evidencias de desarrollo, ejecución, documentación de servicios (API RESTful), despliegue e insights de colaboración del equipo, junto con la actualización de Conclusiones, Recomendaciones, Bibliografía y Anexos. |
 | **AV2** | 13/11/2026 | Pancorbo Amorós, Italo Raul<br>Cabrera Sotelo, Camila Celeste<br>Conde Huashuayo, Sebasthian Alex<br>Montes Chang, Piero Francisco<br>Diaz De La Cruz, Sebastian Gabriel | Actualización del informe para el hito **AV2**. Se revisó el Capítulo IV con diagramas de arquitectura, clases y base de datos de los siete Bounded Contexts. Se incorporó el Sprint 3 del backend: trabajo por ramas, integración en `develop`, compilación y pruebas seleccionadas, documentación Swagger/OpenAPI y capturas del despliegue en Railway con MySQL. Se añadieron las entrevistas de validación de los dos segmentos, su evaluación heurística, el video About-the-Product, el tablero de Trello, GitHub Insights, conclusiones y anexos. Las evidencias disponibles no confirman todavía una operación REST exitosa con datos persistidos en MySQL. |
-| **TB2** | | | |
+| **TB2** | 29/11/2026 | Equipo VíaNexo | Actualización del informe para la revisión final. Se incorpora la documentación del Sprint 4, la planificación y el backlog de mejoras, las evidencias de desarrollo y pruebas del frontend y backend, la documentación OpenAPI, las decisiones arquitectónicas, el seguimiento heurístico y la actualización del Student Outcome, conclusiones, recomendaciones, bibliografía e índice. Se añadió el tablero de Trello del Sprint 4 al Sprint Backlog 4 y al Anexo B, se registró la integración de los Pull Requests del frontend y backend en `develop` junto con los commits posteriores del frontend, y se verificaron los enlaces de despliegue del Anexo D. |
+
 
 
 <div style="page-break-after: always;"></div>
 
-# Tabla de contenidos
+# Project Report Collaboration Insights
 
-## Capítulo I: Introducción
+Repositorio del informe: [RoadWatch-OS-Report](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report).
 
-- 1.1. Startup Profile
-  - 1.1.1. Descripción de la Startup
-  - 1.1.2. Perfiles de integrantes del equipo
-- 1.2. Solution Profile
-  - 1.2.1. Antecedentes y problemática
-  - 1.2.2. Lean UX Process
-    - 1.2.2.1. Lean UX Problem Statements
-    - 1.2.2.2. Lean UX Assumptions
-    - 1.2.2.3. Lean UX Hypothesis Statements
-    - 1.2.2.4. Lean UX Canvas
-- 1.3. Segmentos objetivo
+Durante la consolidación de TB2 se documentaron las mejoras del Sprint 4 y las evidencias técnicas mediante la rama [`ft-cap5-sprint4-tb2`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/tree/ft-cap5-sprint4-tb2). La rama incluye el registro técnico del Sprint 4, seis capturas y el seguimiento de los hallazgos de validación. Las analíticas del repositorio se consultan en [GitHub Contributors](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/graphs/contributors).
 
----
+# Tabla de Contenidos
 
-## Capítulo II: Requirements Elicitation & Analysis
+## [Capítulo I: Introducción](#introduccion)
 
-- 2.1. Competidores
-  - 2.1.1. Análisis competitivo
-  - 2.1.2. Estrategias y tácticas frente a competidores
-- 2.2. Entrevistas
-  - 2.2.1. Diseño de entrevistas
-  - 2.2.2. Registro de entrevistas
-  - 2.2.3. Análisis de entrevistas
-- 2.3. Needfinding
-  - 2.3.1. User Personas
-  - 2.3.2. User Task Matrix
-  - 2.3.3. User Journey Mapping
-  - 2.3.4. Empathy Mapping
-- 2.4. Big Picture Event Storming
-- 2.5. Ubiquitous Language
+- [1.1. Startup Profile](#1-1-startup-profile)
+  - [1.1.1. Descripción de la Startup](#1-1-1-descripcion-de-la-startup)
+  - [1.1.2. Perfiles de integrantes del equipo](#1-1-2-perfiles-de-los-miembros-del-equipo)
+- [1.2. Solution Profile](#1-2-solution-profile)
+  - [1.2.1. Antecedentes y problemática](#1-2-1-antecedentes-y-problematica)
+  - [1.2.2. Lean UX Process](#1-2-2-lean-ux-process)
+    - [1.2.2.1. Lean UX Problem Statements](#1-2-2-1-lean-ux-problem-statements)
+    - [1.2.2.2. Lean UX Assumptions](#1-2-2-2-lean-ux-assumptions)
+    - [1.2.2.3. Lean UX Hypothesis Statements](#1-2-2-3-lean-ux-hypothesis-statements)
+    - [1.2.2.4. Lean UX Canvas](#1-2-2-4-lean-ux-canvas)
+- [1.3. Segmentos objetivo](#1-3-segmentos-objetivos)
 
 ---
 
-## Capítulo III: Requirements Specification
+## [Capítulo II: Requirements Elicitation & Analysis](#2-requirements-elicitation-analysis)
 
-- 3.1. User Stories
-- 3.2. Impact Mapping
-- 3.3. Product Backlog
-
----
-
-## Capítulo IV: Product Design
-
-- 4.1. Style Guidelines
-  - 4.1.1. General Style Guidelines
-  - 4.1.2. Web Style Guidelines
-- 4.2. Information Architecture
-  - 4.2.1. Organization Systems
-  - 4.2.2. Labeling Systems
-  - 4.2.3. SEO Tags and Meta Tags
-  - 4.2.4. Searching Systems
-  - 4.2.5. Navigation Systems
-- 4.3. Landing Page UI Design
-  - 4.3.1. Landing Page Wireframe
-  - 4.3.2. Landing Page Mock-up
-- 4.4. Web Applications UX/UI Design
-  - 4.4.1. Web Applications Wireframes
-  - 4.4.2. Web Applications Wireflow Diagrams
-  - 4.4.3. Web Applications Mock-ups
-  - 4.4.4. Web Applications User Flow Diagrams
-- 4.5. Web Applications Prototyping
-- 4.6. Domain-Driven Software Architecture
-  - 4.6.1. Design-Level Event Storming.
-  - 4.6.2. Software Architecture Context Diagram
-  - 4.6.3. Software Architecture Container Diagrams
-  - 4.6.4. Software Architecture Components Diagrams
-- 4.7. Software Object-Oriented Design
-  - 4.7.1. Class Diagrams
-- 4.8. Database Design
-  - 4.8.1. Database Diagram
+- [2.1. Competidores](#2-1-competidores)
+  - [2.1.1. Análisis competitivo](#2-1-1-analisis-competitivo)
+  - [2.1.2. Estrategias y tácticas frente a competidores](#2-1-2-estrategias-y-tacticas-frente-a-competidores)
+- [2.2. Entrevistas](#2-2-entrevistas)
+  - [2.2.1. Diseño de entrevistas](#2-2-1-diseno-de-entrevistas)
+  - [2.2.2. Registro de entrevistas](#2-2-2-registro-de-entrevistas)
+  - [2.2.3. Análisis de entrevistas](#2-2-3-analisis-de-entrevistas)
+- [2.3. Needfinding](#2-3-needfinding)
+  - [2.3.1. User Personas](#2-3-1-user-personas)
+  - [2.3.2. User Task Matrix](#2-3-2-user-task-matrix)
+  - [2.3.3. User Journey Mapping](#2-3-3-user-journey-mapping)
+  - [2.3.4. Empathy Mapping](#2-3-4-empathy-mapping)
+- [2.4. Big Picture Event Storming](#2-4-big-picture-eventstorming)
+- [2.5. Ubiquitous Language](#2-5-ubiquitous-language)
 
 ---
 
-## Capítulo V: Product Implementation, Validation & Deployment
+## [Capítulo III: Requirements Specification](#3-requirements-specification)
 
-- 5.1. Software Configuration Management
-  - 5.1.1. Software Development Environment Configuration
-  - 5.1.2. Source Code Management
-  - 5.1.3. Source Code Style Guide & Conventions
-  - 5.1.4. Software Deployment Configuration
-- 5.2. Landing Page, Services & Applications Implementation
-  - 5.2.1. Sprint 1
-    - 5.2.1.1. Sprint Planning 1
-    - 5.2.1.2. Aspect Leaders and Collaborators
-    - 5.2.1.3. Sprint Backlog 1
-    - 5.2.1.4. Development Evidence for Sprint Review
-    - 5.2.1.5. Execution Evidence for Sprint Review
-    - 5.2.1.6. Services Documentation Evidence for Sprint Review
-    - 5.2.1.7. Software Deployment Evidence for Sprint Review
-    - 5.2.1.8. Team Collaboration Insights during Sprint
-  - 5.2.2. Sprint 2
-    - 5.2.2.1. Sprint Planning 2
-    - 5.2.2.2. Aspect Leaders and Collaborators
-    - 5.2.2.3. Sprint Backlog 2
-    - 5.2.2.4. Development Evidence for Sprint Review
-    - 5.2.2.5. Execution Evidence for Sprint Review
-    - 5.2.2.6. Services Documentation Evidence for Sprint Review
-    - 5.2.2.7. Software Deployment Evidence for Sprint Review
-    - 5.2.2.8. Team Collaboration Insights during Sprint
-  - 5.2.3. Sprint 3
-    - 5.2.3.1. Sprint Planning 3
-    - 5.2.3.2. Aspect Leaders and Collaborators
-    - 5.2.3.3. Sprint Backlog 3
-    - 5.2.3.4. Development Evidence for Sprint Review
-    - 5.2.3.5. Execution Evidence for Sprint Review
-    - 5.2.3.6. Services Documentation Evidence for Sprint Review
-    - 5.2.3.7. Software Deployment Evidence for Sprint Review
-    - 5.2.3.8. Team Collaboration Insights during Sprint
-- 5.3. Validation Interviews
-  - 5.3.1. Diseño de Entrevistas
-  - 5.3.2. Registro de Entrevistas
-  - 5.3.3. Evaluaciones según heurísticas
-- 5.4. Video About-the-Product
+- [3.1. User Stories](#3-1-user-stories)
+- [3.2. Impact Mapping](#3-2-impact-mapping)
+- [3.3. Product Backlog](#3-3-product-backlog)
 
 ---
 
-## Conclusiones
+## [Capítulo IV: Product Design](#4-product-design)
+
+- [4.1. Style Guidelines](#4-1-style-guidelines)
+  - [4.1.1. General Style Guidelines](#4-1-1-general-style-guidelines)
+  - [4.1.2. Web Style Guidelines](#4-1-2-web-style-guidelines)
+- [4.2. Information Architecture](#4-2-information-architecture)
+  - [4.2.1. Organization Systems](#4-2-1-organization-systems)
+  - [4.2.2. Labeling Systems](#4-2-2-labeling-systems)
+  - [4.2.3. SEO Tags and Meta Tags](#4-2-3-seo-tags-meta-tags)
+  - [4.2.4. Searching Systems](#4-2-4-searching-systems)
+  - [4.2.5. Navigation Systems](#4-2-5-navigation-systems)
+- [4.3. Landing Page UI Design](#4-3-landing-page-ui-design)
+  - [4.3.1. Landing Page Wireframe](#4-3-1-landing-page-wireframe)
+  - [4.3.2. Landing Page Mock-up](#4-3-2-landing-page-mock-up)
+- [4.4. Web Applications UX/UI Design](#4-4-web-applications-ux-ui-design)
+  - [4.4.1. Web Applications Wireframes](#4-4-1-web-applications-wireframes)
+  - [4.4.2. Web Applications Wireflow Diagrams](#4-4-2-web-applications-wireflow-diagrams)
+  - [4.4.3. Web Applications Mock-ups](#4-4-3-web-applications-mock-ups)
+  - [4.4.4. Web Applications User Flow Diagrams](#4-4-4-web-applications-user-flow-diagrams)
+- [4.5. Web Applications Prototyping](#4-5-web-applications-prototyping)
+- [4.6. Domain-Driven Software Architecture](#4-6-domain-driven-software-architecture)
+  - [4.6.1. Design-Level Event Storming.](#4-6-1-design-level-eventstorming)
+  - [4.6.2. Software Architecture Context Diagram](#4-6-2-software-architecture-context-diagram)
+  - [4.6.3. Software Architecture Container Diagrams](#4-6-3-software-architecture-container-diagrams)
+  - [4.6.4. Software Architecture Components Diagrams](#4-6-4-software-architecture-components-diagrams)
+- [4.7. Software Object-Oriented Design](#4-7-software-object-oriented-design)
+  - [4.7.1. Class Diagrams](#4-7-1-class-diagrams)
+- [4.8. Database Design](#4-8-database-design)
+  - [4.8.1. Database Diagram](#4-8-1-database-diagrams)
+
+---
+
+## [Capítulo V: Product Implementation, Validation & Deployment](#product-implementation-validation-deployment)
+
+- [5.1. Software Configuration Management](#5-1-software-configuration-management)
+  - [5.1.1. Software Development Environment Configuration](#5-1-1-software-development-environment-configuration)
+  - [5.1.2. Source Code Management](#5-1-2-source-code-management)
+  - [5.1.3. Source Code Style Guide & Conventions](#5-1-3-source-code-style-guide-conventions)
+  - [5.1.4. Software Deployment Configuration](#5-1-4-software-deployment-configuration)
+- [5.2. Landing Page, Services & Applications Implementation](#5-2-landing-page-services-applications-implementation)
+  - [5.2.1. Sprint 1](#5-2-1-sprint-1)
+    - [5.2.1.1. Sprint Planning 1](#5-2-1-1-sprint-planning-1)
+    - [5.2.1.2. Aspect Leaders and Collaborators](#5-2-1-2-aspect-leaders-and-collaborators)
+    - [5.2.1.3. Sprint Backlog 1](#5-2-1-3-sprint-backlog-1)
+    - [5.2.1.4. Development Evidence for Sprint Review](#5-2-1-4-development-evidence-for-sprint-review)
+    - [5.2.1.5. Execution Evidence for Sprint Review](#5-2-1-5-execution-evidence-for-sprint-review)
+    - [5.2.1.6. Services Documentation Evidence for Sprint Review](#5-2-1-6-services-documentation-evidence-for-sprint-review)
+    - [5.2.1.7. Software Deployment Evidence for Sprint Review](#5-2-1-7-software-deployment-evidence-for-sprint-review)
+    - [5.2.1.8. Team Collaboration Insights during Sprint](#5-2-1-8-team-collaboration-insights-during-sprint)
+  - [5.2.2. Sprint 2](#5-2-2-sprint-2)
+    - [5.2.2.1. Sprint Planning 2](#5-2-2-1-sprint-planning-2)
+    - [5.2.2.2. Aspect Leaders and Collaborators](#5-2-2-2-aspect-leaders-and-collaborators)
+    - [5.2.2.3. Sprint Backlog 2](#5-2-2-3-sprint-backlog-2)
+    - [5.2.2.4. Development Evidence for Sprint Review](#5-2-2-4-development-evidence-for-sprint-review)
+    - [5.2.2.5. Execution Evidence for Sprint Review](#5-2-2-5-execution-evidence-for-sprint-review)
+    - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5-2-2-6-services-documentation-evidence-for-sprint-review)
+    - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5-2-2-7-software-deployment-evidence-for-sprint-review)
+    - [5.2.2.8. Team Collaboration Insights during Sprint](#5-2-2-8-team-collaboration-insights-during-sprint)
+  - [5.2.3. Sprint 3](#5-2-3-sprint-3)
+    - [5.2.3.1. Sprint Planning 3](#5-2-3-1-sprint-planning-3)
+    - [5.2.3.2. Aspect Leaders and Collaborators](#5-2-3-2-aspect-leaders-and-collaborators)
+    - [5.2.3.3. Sprint Backlog 3](#5-2-3-3-sprint-backlog-3)
+    - [5.2.3.4. Development Evidence for Sprint Review](#5-2-3-4-development-evidence-for-sprint-review)
+    - [5.2.3.5. Execution Evidence for Sprint Review](#5-2-3-5-execution-evidence-for-sprint-review)
+    - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5-2-3-6-services-documentation-evidence-for-sprint-review)
+    - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5-2-3-7-software-deployment-evidence-for-sprint-review)
+    - [5.2.3.8. Team Collaboration Insights during Sprint](#5-2-3-8-team-collaboration-insights-during-sprint)
+  - [5.2.4. Sprint 4](#5-2-4-sprint-4)
+    - [5.2.4.1. Sprint Planning 4](#5-2-4-1-sprint-planning-4)
+    - [5.2.4.2. Aspect Leaders and Collaborators](#5-2-4-2-aspect-leaders-and-collaborators)
+    - [5.2.4.3. Sprint Backlog 4](#5-2-4-3-sprint-backlog-4)
+    - [5.2.4.4. Development Evidence for Sprint Review](#5-2-4-4-development-evidence-for-sprint-review)
+    - [5.2.4.5. Execution Evidence for Sprint Review](#5-2-4-5-execution-evidence-for-sprint-review)
+    - [5.2.4.6. Services Documentation Evidence for Sprint Review](#5-2-4-6-services-documentation-evidence-for-sprint-review)
+    - [5.2.4.7. Software Deployment Evidence for Sprint Review](#5-2-4-7-software-deployment-evidence-for-sprint-review)
+    - [5.2.4.8. Team Collaboration Insights during Sprint](#5-2-4-8-team-collaboration-insights-during-sprint)
+- [5.3. Validation Interviews](#5-3-validation-interviews)
+  - [5.3.1. Diseño de Entrevistas](#5-3-1-diseno-de-entrevistas)
+  - [5.3.2. Registro de Entrevistas](#5-3-2-registro-de-entrevistas)
+  - [5.3.3. Evaluaciones según heurísticas](#5-3-3-evaluaciones-segun-heuristicas)
+- [5.4. Video About-the-Product](#5-4-video-about-the-product)
+
+---
+
+## [Conclusiones](#conclusiones)
 <a id="conclusiones"></a>
 
 ### Conclusiones
@@ -181,11 +196,21 @@ Proyecto<br>
 
 * La separación en siete *Bounded Contexts* permitió distribuir la implementación del backend por responsabilidades y ramas de trabajo. En el Sprint 3 se integraron esas ramas en `develop`, se documentaron rutas REST y se registró una compilación y ejecución de pruebas seleccionadas sin fallos. La evidencia técnica acredita el estado del código integrado en esas verificaciones, pero no demuestra por sí sola que todos los flujos de negocio funcionen de extremo a extremo.
 
-* Las capturas de Railway muestran el backend y MySQL en línea, así como tablas de varios contextos. Las de Swagger UI muestran la documentación interactiva publicada y esquemas de recursos visibles. Sigue pendiente registrar una operación REST exitosa sobre el despliegue, comprobar la lectura o escritura de datos persistidos y asociar la instancia a un commit específico. Por ello, la integración funcional con la base de datos no se da por cerrada en esta entrega.
+* Las capturas de Railway muestran el backend y MySQL en línea, así como tablas de varios contextos. Las de Swagger UI muestran la documentación interactiva publicada y esquemas de recursos visibles. Sigue pendiente registrar una operación REST exitosa sobre el despliegue, comprobar la lectura o escritura de datos persistidos y asociar la instancia a un commit específico. La integración funcional permanece pendiente. En las comprobaciones del Sprint 4, el acceso desde el frontend local presentó un rechazo CORS y una solicitud directa de autenticación recibió HTTP 401 (sección 5.2.4.5).
 
-* Las entrevistas de validación identificaron mejoras concretas para ambos segmentos: mostrar unidades y límites junto a las mediciones, explicar el origen y los siguientes pasos de las incidencias, facilitar el acceso a evidencias y documentos, distinguir versiones vigentes y permitir buscar proyectos por nombre al preparar reportes. Estos hallazgos orientan la siguiente iteración de la interfaz y la priorización del Product Backlog.
+* Las entrevistas de validación identificaron mejoras concretas para ambos segmentos: mostrar unidades y límites junto a las mediciones, explicar el origen y los siguientes pasos de las incidencias, facilitar el acceso a evidencias y documentos, distinguir versiones vigentes y permitir buscar proyectos por nombre al preparar reportes. Estos hallazgos orientan la priorización del Product Backlog y las comprobaciones de aceptación de la interfaz.
 
-* El tablero de Trello muestra diez historias en `Done` y GitHub Insights registra actividad de los integrantes en los repositorios. Estas evidencias respaldan el seguimiento y la distribución del trabajo. La aceptación de cada historia requiere contrastar sus criterios con pruebas funcionales y resultados de revisión, ya que el estado del tablero y el número de commits no miden por sí mismos la calidad del producto.
+* El tablero de Trello del Sprint 3 muestra diez historias en `Done` y GitHub Insights registra actividad de los integrantes en los repositorios. Estas evidencias respaldan el seguimiento y la distribución del trabajo. La aceptación de cada historia requiere contrastar sus criterios con pruebas funcionales y resultados de revisión, ya que el estado del tablero y el número de commits no miden por sí mismos la calidad del producto.
+
+* En el Sprint 4, la refactorización de tres vistas del frontend redujo su tamaño conjunto de 67.13 kB a 47.22 kB (29.7 %). La centralización de la configuración HTTP facilita el mantenimiento de los adaptadores y la diferenciación de mensajes de autenticación permite identificar distintos tipos de fallo en el código. Su comprensión por los usuarios requiere validación. Estas mejoras deben complementarse con la validación visual y funcional de los flujos afectados.
+
+* La evolución del backend reforzó la separación de responsabilidades mediante ensambladores de comandos, eliminó una invocación redundante al servicio de consulta de mediciones filtradas y amplió las anotaciones OpenAPI de 19 endpoints distribuidos en cinco controladores. Los cambios no modifican intencionalmente las rutas ni los contratos de entrada y salida; su compatibilidad debe comprobarse en las pruebas de integración. La documentación sigue la especificación OpenAPI (OpenAPI Initiative, s. f.).
+
+* Las verificaciones locales del Sprint 4 registraron 26 pruebas superadas en el frontend y 29 en la selección del backend, incluyendo 44 pruebas nuevas. Estos resultados respaldan la revisión de los cambios en autenticación, consultas, incidencias y reglas de evaluación ambiental, sin sustituir las pruebas de integración y aceptación en el entorno desplegado.
+
+### About the Team
+
+* La experiencia de VíaNexo a lo largo de los cuatro sprints mostró la importancia de distribuir responsabilidades por contexto de negocio, acordar contratos y mantener una comunicación técnica trazable. El uso de ramas, Pull Requests, documentación y pruebas facilita la revisión conjunta y permite que la evolución de cada módulo preserve la coherencia del producto. La consolidación de los aportes individuales y la revisión del incremento son parte del cierre de la entrega.
 
 ---
 
@@ -195,10 +220,19 @@ Proyecto<br>
 
 * Se recomienda formalizar de manera anticipada los contratos de comunicación (API RESTful / OpenAPI) entre la capa de presentación y los servicios backend de cada *Bounded Context*. Establecer estos acuerdos desde la fase de diseño y apoyarse inicialmente en adaptadores de datos simulados (*Mock Adapters*) permite validar los flujos de usuario del frontend de manera temprana y preparar una transición ordenada hacia la implementación y conexión de los servicios web en los siguientes Sprints.
 
+* Incorporar pruebas de integración y aceptación que verifiquen autenticación, permisos, persistencia de mediciones y generación de reportes. Asociar los resultados con el commit desplegado y comprobar la configuración CORS y HTTPS del entorno de operación.
+
+* Mantener una configuración HTTP centralizada, revisar los contratos OpenAPI al modificar servicios y utilizar pruebas automatizadas para proteger el comportamiento de los módulos. Complementar las métricas de compilación con comprobaciones visuales y de rendimiento cuando corresponda. Las guías de pruebas de Angular (s. f.-a, s. f.-b) y Spring (s. f.) sirven de referencia para ampliar la estrategia de verificación.
+
+* Priorizar los hallazgos de las entrevistas según su impacto en las tareas de los segmentos objetivo y comprobar las mejoras mediante nuevas sesiones de validación. Registrar los resultados en el Product Backlog y en las evidencias de aceptación.
+
 ---
 
-## Bibliografía
-<a id="bibliografia"></a>
+## [Bibliografía](#bibliografia)
+
+Angular. (s. f.-a). *Testing*. https://angular.dev/guide/testing
+
+Angular. (s. f.-b). *Testing HTTP requests*. https://angular.dev/guide/http/testing
 
 Brown, S. (s. f.). *Structurizr - Embedding diagrams*. Structurizr. https://docs.structurizr.com/cloud/embed
 
@@ -224,6 +258,8 @@ Modern Requirements. (s. f.). *Using a Requirements Traceability Matrix to impro
 
 Nielsen Norman Group. (s. f.). *Empathy mapping: The first step in design thinking*. https://www.nngroup.com/articles/empathy-mapping/
 
+OpenAPI Initiative. (s. f.). *OpenAPI Specification*. https://spec.openapis.org/oas/
+
 Open Practice Library. (s. f.). *Ubiquitous Language: Unambiguously define the terms and concepts of a business domain*. https://openpracticelibrary.com/practice/ubiquitous-language/
 
 Organismo de Evaluación y Fiscalización Ambiental [OEFA]. (2025). *Fiscalización ambiental en el sector transportes y comunicaciones*. Plataforma Digital Única del Estado Peruano. https://www.gob.pe/oefa
@@ -231,6 +267,8 @@ Organismo de Evaluación y Fiscalización Ambiental [OEFA]. (2025). *Fiscalizaci
 Progressa Lean. (s. f.). *5W+2H - Técnica de análisis de problemas*. https://www.progressalean.com/5w2h-tecnica-de-analisis-de-problemas/
 
 Servicio Nacional de Certificación Ambiental para las Inversiones Sostenibles [SENACE]. (2024). *Registro Nacional de Consultoras Ambientales (RNCA)*. Plataforma Digital Única del Estado Peruano. https://www.gob.pe/senace
+
+Spring. (s. f.). *Testing*. Spring Boot Reference Documentation. https://docs.spring.io/spring-boot/reference/testing/index.html
 
 Tamim, N. (s. f.). *How to use PlantUML with Markdown*. GitHub Gist. https://gist.github.com/noamtamim/f11982b28602bd7e604c233fbe9d910f
 
@@ -244,15 +282,7 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 
 
 
-## Anexos
-<a id="anexos"></a>
-
-- Anexo A: Prototipos y Diseño
-- Anexo B: Gestión del Proyecto
-- Anexo C: Videos de Exposiciones
-- Anexo D: Repositorios y Despliegues
-- Anexo E: Videos de Validación y Presentación del Producto
-- ABET – EAC - Student Outcome 3
+## [Anexos](#anexos)
 
 <div style="text-align: left; max-width: 900px; margin: 0 auto;">
 
@@ -276,6 +306,7 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Sprint Backlog 1 (Trello) |https://trello.com/invite/b/6aaaf893146da1803fa7c582/ATTI953be54ae0a00d9a1f783b712cdcda28CEA7DD62/roadwatch-os-sprint-1  |
 | Sprint Backlog 2 (Trello) | https://trello.com/invite/b/6ac45a47333a77ed1bb96de5/ATTIca8bddcc76ee95806b238f44a0f053fbF89A1419/sprin2-roadwatch |
 | Sprint Backlog 3 (Trello) | https://trello.com/invite/b/6af79e14bc4744f18eca99eb/ATTI2a6f590a79b636427ecbf0a061cf468bBE7268C9/sprin-backlog-roadwatch |
+| Sprint Backlog 4 (Trello) | https://trello.com/b/0N7SVZJz |
 
 
 
@@ -288,9 +319,9 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Entrega | Título | Enlace |
 |---|---|---|
 | AV1 | Exposición AV1 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQD_LnHNx-HqRqv-HFAjJ1qpAS--FQJu5dsHsXaKySKqQjY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=UE0Qfp |
-| TB1 | Exposición TB1 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQBv2exzNrqBSrXMzGM1jBgYASk-nrAZWRl3pYsNgxF8844?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=66IAzR |
-| AV2 | Exposición AV2 — RoadWatch OS |https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQCAPsJLPwHNSIhicDCn7uTPAWiXR4MqPgD5Hb1yZJUiOuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=5q0Y8a https://youtu.be/7SikAQk__qM |
-| TB2 | Exposición TB2 — RoadWatch OS | |
+| TB1 | Exposición TB1 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQBv2exzNrqBSrXMzGM1jBgYASk-nrAZWRl3pYsNgxF8844?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=66IAzR|
+| AV2 | Exposición AV2 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQCAPsJLPwHNSIhicDCn7uTPAWiXR4MqPgD5Hb1yZJUiOuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=iKAhkw |
+| TB2 | Exposición TB2 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQASnJaTCmeYRpCyn0GFF_puAVioJr2EgDBKcOX_1HkOp5k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=iLs71c |
 
 ### Anexo D: Repositorios y Despliegues
 <a id="anexo-d-repositorios-y-despliegues"></a>
@@ -303,10 +334,19 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Repositorio de Web Services (RESTful API) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend |
 | Repositorio del Project Report | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report |
 | Landing Page desplegada | https://da-open-source-1asi0729-2620-7729.github.io/RoadWatch-OS-LandingPage/ |
-| Frontend Web Application (QA, Sprint 2) | https://road-watch-os-frontend.vercel.app/auth/login |
+| Frontend Web Application (QA, Sprint 2) | https://road-watch-os-frontend.vercel.app/auth/login — no disponible al 29/11/2026 (HTTP 404). |
 | Frontend Web Application (validación) | https://roadwatch-os-frontend.vercel.app/monitoring |
-| Swagger UI del backend en Railway | https://roadwatch-os-backend-production.up.railway.app/swagger-ui/swagger-ui/index.html |
-| URL pública de Railway para el backend | https://roadwatch-os-backend-production.up.railway.app/ |
+| Frontend Web Application (TB2) | https://roadwatch-os-frontend.vercel.app/auth/login |
+| Swagger UI histórico (Sprint 3) | https://roadwatch-os-backend-production.up.railway.app/swagger-ui/swagger-ui/index.html — no disponible al 29/11/2026 (la aplicación ya no se encuentra en Railway). |
+| URL histórica de Railway (Sprint 3) | https://roadwatch-os-backend-production.up.railway.app/ — no disponible al 29/11/2026 (la aplicación ya no se encuentra en Railway). |
+| Swagger UI de referencia (Sprint 4) | https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html |
+| URL pública de referencia de Railway (Sprint 4) | https://roadwatch-os-backend-production-d328ef14.up.railway.app/ |
+| Rama de mejoras del frontend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/tree/ft-ui-ux-improvements |
+| Pull Request del frontend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22 |
+| Pull Request del backend (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1 |
+| Rama de documentación del Sprint 4 (TB2) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/tree/ft-cap5-sprint4-tb2 |
+
+Enlaces verificados el 29/11/2026. La Landing Page, la Frontend Web Application de validación y TB2, y el Swagger UI de referencia del Sprint 4 responden correctamente; los enlaces no disponibles se conservan como referencia histórica.
 
 ---
 
@@ -321,24 +361,22 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Video de validación — Segmento 2, Angie Cuya | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCNFffK_lqoTZJj9FQ2qr8gATUKWnJMGmx5yxSGesEvLCU?e=ZQPETb |
 | Video About-the-Product (YouTube) | https://youtu.be/-9enNXuyJ3s |
 | Video About-the-Product (Microsoft Stream) | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXcifX0%3D&e=AB0p8t |
-| Video About-the-Team | https://upcedupe-my.sharepoint.com/personal/u202410421_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410421%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0729%2D7729%2Droadwatch%2Dos%2Dabout%2Dthe%2Dteam%2Dsprint%2D3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0=&ga=1 |
+| Video About-the-Team (YouTube) | https://www.youtube.com/watch?v=Kr4R7j8YgkA&feature=youtu.be |
+| Video About-the-Team (Microsoft Stream) | https://upcedupe-my.sharepoint.com/personal/u202410421_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410421%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0729%2D7729%2Droadwatch%2Dos%2Dabout%2Dthe%2Dteam%2Dsprint%2D3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0=&ga=1 |
 
 </div>
 
 
 #### ABET – EAC - Student Outcome 3
-<a id="abet-eac-student-outcome-3"></a>
 
 **Criterio:** *Capacidad de comunicarse efectivamente con un rango de audiencias.*
 
-En el siguiente cuadro se describen las acciones realizadas y los enunciados de conclusiones por parte del grupo para el logro del Student Outcome 3 en las entregas **AV1 (Primer Avance)**, **TB1 (Segundo Avance)** y **AV2 (Tercer Avance)** del proyecto **RoadWatch OS**:
+En el siguiente cuadro se describen las acciones realizadas y los enunciados de conclusiones por parte del grupo para el logro del Student Outcome 3 en las entregas **AV1 (Primer Avance)**, **TB1 (Segundo Avance)**, **AV2 (Tercer Avance)** y **TB2 (Entrega Final)** del proyecto **RoadWatch OS**:
 
 | Criterio específico | Acciones realizadas | Conclusiones |
 |:---|:---|:---|
-| **Comunica oralmente con efectividad a diferentes rangos de audiencia.** | **Cabrera Sotelo, Camila Celeste**<br>*AV1:* Conducción oral de entrevistas de investigación para el levantamiento de información y análisis de necesidades.<br>*TB1:* Exposición y sustentación oral de los flujos de diseño (Wireflows, UserFlows) y prototipos de interfaz de usuario.<br>*AV2:* Preparación de contenidos para la comunicación audiovisual de las lecciones 9 y 10 del curso de Java dirigido a estudiantes de secundaria, abordando arreglos de objetos y un programa de registro de estudiantes. Organización de explicaciones y ejemplos prácticos para facilitar la comprensión de conceptos técnicos por una audiencia principiante.<br><br>**Conde Huashuayo, Sebasthian Alex**<br>*AV1:* Facilitación y comunicación en equipo durante el desarrollo del modelo del EventStorming inicial.<br>*TB1:* Realización oral de la entrevista de validación para el segmento 1 y locución/participación activa en el video de presentación técnica.<br>*AV2:* Preparación de materiales para la explicación audiovisual de las lecciones 7 y 8 del curso de Java, sobre clases, objetos, constructores y encapsulación. Organización de ejemplos progresivos que permiten comunicar conceptos de programación orientada a objetos a estudiantes sin conocimientos técnicos avanzados.<br><br>**Diaz De La Cruz, Sebastian Gabriel**<br>*AV1:* Conducción oral de 2 entrevistas a usuarios clave y locución en la edición del video explicativo del proyecto.<br>*TB1:* Exposición oral sobre la arquitectura de despliegue (Deploy) del frontend y sustentación de los módulos de Document & Evidence y Reports & Compliance.<br>*AV2:* Preparación de las lecciones audiovisuales 1 y 2 del curso de Java para estudiantes de secundaria, enfocadas en los fundamentos de programación, variables y tipos de datos. Estructuración de explicaciones sencillas y demostraciones prácticas para comunicar conceptos técnicos a una audiencia sin experiencia previa en programación.<br><br>**Montes Chang, Piero Francisco**<br>*AV1:* Ejecución oral de 2 entrevistas directas con el segmento objetivo para extraer requerimientos de dominio.<br>*TB1:* Entrevistas orales de validación y sustentación del flujo de monitoreo ambiental.<br>*AV2:* Preparación de recursos para la presentación audiovisual de las lecciones 3 y 4 del curso de Java, relacionadas con operadores, expresiones y estructuras condicionales. Organización de ejemplos demostrativos para explicar el funcionamiento de operaciones y decisiones mediante código, adaptando el lenguaje técnico a estudiantes de secundaria.<br><br>**Pancorbo Amorós, Italo Raul**<br>*AV1:* Ejecución y moderación oral de 2 entrevistas de campo con potenciales usuarios.<br>*TB1:* Presentación oral principal y locución en el video demostrativo del proyecto, detallando los avances del Sprint 2 y la interacción del módulo de incidencias.<br>*AV2:* Preparación de contenidos para la comunicación audiovisual de las lecciones 5 y 6 del curso de Java, enfocadas en estructuras repetitivas, métodos y entrada/salida de datos. Elaboración de ejemplos secuenciales y ejercicios demostrativos orientados a facilitar la explicación de conceptos de programación a una audiencia principiante. | En **AV1**, el equipo estableció una comunicación oral fluida con usuarios reales durante las entrevistas de campo para el levantamiento de información. En **TB1**, se fortaleció la comunicación hacia audiencias académicas y clientes mediante la presentación técnica de prototipos y la producción de videos demostrativos, transmitiendo con claridad el valor de la plataforma.<br><br>En **AV2**, el equipo amplió sus habilidades de comunicación oral mediante el desarrollo de contenidos educativos audiovisuales de programación Java dirigidos a estudiantes de secundaria. Esta actividad permitió trabajar en la adaptación del lenguaje técnico, la organización de explicaciones y el uso de ejemplos prácticos para una audiencia no especializada. Asimismo, la elaboración de los videos About-the-Product y About-the-Team de RoadWatch OS contribuyó a comunicar la propuesta de valor del producto, el proceso de desarrollo y los aprendizajes del equipo, fortaleciendo la comunicación hacia audiencias académicas y potenciales usuarios. |
-| **Comunica por escrito con efectividad a diferentes rangos de audiencia.** | **Cabrera Sotelo, Camila Celeste**<br>*AV1:* Redacción del Needfinding del segmento 1, análisis de entrevistas e implementación técnica de i18n (internacionalización) en la Landing Page.<br>*TB1:* Documentación escrita detallada de Mockups, Wireframes, Wireflows, UserFlows, y desarrollo de código frontend para los Bounded Contexts de *Identity & Access Management* y *Subscription Management*.<br>*AV2:* Actualización de la documentación arquitectónica del Capítulo IV mediante diagramas C4 de componentes y relaciones entre los siete Bounded Contexts. Desarrollo de servicios REST y pruebas del backend correspondientes a *Incident & Mitigation Management*, aplicando convenciones de código para comunicar las responsabilidades de los componentes. Asimismo, elaboración de guiones, ejercicios iniciales y ejemplos completos de las lecciones 9 y 10 del curso de Java, adaptando el contenido técnico a estudiantes principiantes.<br><br>**Conde Huashuayo, Sebasthian Alex**<br>*AV1:* Redacción del Sprint 1, apoyo en la edición del informe general, capturas de mockups y documentación del Capítulo 5.<br>*TB1:* Redacción técnica de correcciones del Capítulo 5, documentación del Bounded Context de *Project Management*, ajustes escritos a la Landing Page y redacción de capítulos de soporte.<br>*AV2:* Actualización y corrección de la documentación del Design-Level EventStorming del Capítulo IV, incorporando los siete Bounded Contexts de RoadWatch OS. Desarrollo de componentes del backend de *Document & Evidence Management* y *Reports & Compliance Management*, incluyendo servicios, recursos y controladores REST organizados según las convenciones arquitectónicas del proyecto. Adicionalmente, elaboración de guiones y materiales didácticos para las lecciones 7 y 8 del curso de Java, utilizando explicaciones y ejemplos de programación orientada a objetos.<br><br>**Diaz De La Cruz, Sebastian Gabriel**<br>*AV1:* Redacción del análisis de 2 entrevistas, actualización de Needfinding y documentación técnica para Landing Page y Mockups mobile.<br>*TB1:* Redacción técnica de correcciones del Capítulo 2 (análisis de entrevistas, Needfinding, diagramas de contenedores y clases), guía escrita del Deploy del frontend y desarrollo frontend de *Document & Evidence* y *Reports & Compliance*.<br>*AV2:* Desarrollo e integración de componentes del frontend Angular y servicios backend para los Bounded Contexts de *Identity & Access Management*, *Subscription Management*, *Document & Evidence Management* y *Reports & Compliance Management*. Implementación de funcionalidades de autenticación, gestión de suscripciones, documentos, evidencias y reportes, junto con ajustes de integración entre el frontend y la API REST. Contribución a la configuración del backend para su despliegue en Railway con MySQL y actualización del contenido del Landing Page para mantener consistencia con el alcance del producto. Asimismo, elaboración y actualización de guiones y recursos educativos de las lecciones 1 y 2 del curso de Java, incluyendo instrucciones y enlaces de práctica.<br><br>**Montes Chang, Piero Francisco**<br>*AV1:* Redacción de la Sección 4.6.1 del informe general, documentación del Design-Level EventStorming (Arquitectura DDD con 7 Bounded Contexts) y análisis escrito de entrevistas.<br>*TB1:* Redacción del informe del proceso de entrevistas y especificación escrita del Bounded Context de *Environmental Monitoring*.<br>*AV2:* Actualización de los diagramas de clases y base de datos de las secciones 4.7.1 y 4.8.1 del informe, mejorando la representación de entidades y sus relaciones. Implementación del backend de *Environmental Monitoring*, incluyendo modelos de dominio, repositorios de persistencia, servicios de aplicación y endpoints REST. Adicionalmente, elaboración de guiones, ejercicios iniciales y ejemplos resueltos de las lecciones 3 y 4 del curso de Java, comunicando por escrito conceptos de operadores y estructuras condicionales para estudiantes principiantes.<br><br>**Pancorbo Amorós, Italo Raul**<br>*AV1:* Desarrollo escrito del Capítulo I, análisis de competidores, Needfinding del segmento 2, Product Backlog, User Stories y diagramas de clases y ERD.<br>*TB1:* Corrección integral del Lean UX Process en el Capítulo 1, corrección escrita de entrevistas, documentación del frontend de *Incident and Mitigation Management* y reporte del Sprint 2.<br>*AV2:* Realización de correcciones y mejoras en la documentación del proyecto, incluyendo el alcance del MVP, criterios de aceptación, requisitos y aspectos de implementación. Desarrollo del backend de *Project Management*, incorporando operaciones REST para proyectos y puntos de monitoreo, búsquedas, paginación y pruebas de respuestas. Aplicación de convenciones técnicas para facilitar la comprensión y mantenimiento del código. Asimismo, elaboración de guiones, ejercicios y materiales educativos de las lecciones 5 y 6 del curso de Java, incluyendo enlaces de práctica para favorecer el aprendizaje autónomo. | La documentación escrita demostró una evolución técnico-formal consistente. En **AV1**, se redactó con precisión la fase de investigación y modelado del negocio. En **TB1**, la comunicación escrita se adaptó a estándares de ingeniería de software, detallando arquitecturas, Bounded Contexts y guías de despliegue.<br><br>En **AV2**, el equipo fortaleció sus habilidades de comunicación escrita mediante la actualización de documentación técnica, diagramas de arquitectura, modelos de dominio, especificaciones de requisitos y desarrollo estructurado de código fuente y pruebas. El uso de GitHub permitió registrar los cambios de forma organizada y trazable, facilitando la comunicación entre los integrantes durante la implementación e integración del frontend y backend de RoadWatch OS. Complementariamente, la elaboración del curso de Java permitió adaptar la comunicación escrita a una audiencia no especializada, mediante guiones, ejercicios prácticos y ejemplos resueltos. Estas actividades evidencian la capacidad del equipo para transmitir información técnica de manera clara, organizada y adecuada para desarrolladores, evaluadores académicos y estudiantes principiantes. |
-
----
+| **Comunica oralmente con efectividad a diferentes rangos de audiencia.** | **Cabrera Sotelo, Camila Celeste**<br>*AV1:* Conducción oral de entrevistas de investigación para el levantamiento de información y análisis de necesidades.<br>*TB1:* Exposición y sustentación oral de los flujos de diseño (Wireflows, UserFlows) y prototipos de interfaz de usuario.<br>*AV2:* Preparación de contenidos para la comunicación audiovisual de las lecciones 9 y 10 del curso de Java dirigido a estudiantes de secundaria, abordando arreglos de objetos y un programa de registro de estudiantes. Organización de explicaciones y ejemplos prácticos para facilitar la comprensión de conceptos técnicos por una audiencia principiante.<br><br>**Conde Huashuayo, Sebasthian Alex**<br>*AV1:* Facilitación y comunicación en equipo durante el desarrollo del modelo del EventStorming inicial.<br>*TB1:* Realización oral de la entrevista de validación para el segmento 1 y locución/participación activa en el video de presentación técnica.<br>*AV2:* Preparación de materiales para la explicación audiovisual de las lecciones 7 y 8 del curso de Java, sobre clases, objetos, constructores y encapsulación. Organización de ejemplos progresivos que permiten comunicar conceptos de programación orientada a objetos a estudiantes sin conocimientos técnicos avanzados.<br><br>**Diaz De La Cruz, Sebastian Gabriel**<br>*AV1:* Conducción oral de 2 entrevistas a usuarios clave y locución en la edición del video explicativo del proyecto.<br>*TB1:* Exposición oral sobre la arquitectura de despliegue (Deploy) del frontend y sustentación de los módulos de Document & Evidence y Reports & Compliance.<br>*AV2:* Preparación de las lecciones audiovisuales 1 y 2 del curso de Java para estudiantes de secundaria, enfocadas en los fundamentos de programación, variables y tipos de datos. Estructuración de explicaciones sencillas y demostraciones prácticas para comunicar conceptos técnicos a una audiencia sin experiencia previa en programación.<br><br>**Montes Chang, Piero Francisco**<br>*AV1:* Ejecución oral de 2 entrevistas directas con el segmento objetivo para extraer requerimientos de dominio.<br>*TB1:* Entrevistas orales de validación y sustentación del flujo de monitoreo ambiental.<br>*AV2:* Preparación de recursos para la presentación audiovisual de las lecciones 3 y 4 del curso de Java, relacionadas con operadores, expresiones y estructuras condicionales. Organización de ejemplos demostrativos para explicar el funcionamiento de operaciones y decisiones mediante código, adaptando el lenguaje técnico a estudiantes de secundaria.<br><br>**Pancorbo Amorós, Italo Raul**<br>*AV1:* Ejecución y moderación oral de 2 entrevistas de campo con potenciales usuarios.<br>*TB1:* Presentación oral principal y locución en el video demostrativo del proyecto, detallando los avances del Sprint 2 y la interacción del módulo de incidencias.<br>*AV2:* Preparación de contenidos para la comunicación audiovisual de las lecciones 5 y 6 del curso de Java, enfocadas en estructuras repetitivas, métodos y entrada/salida de datos. Elaboración de ejemplos secuenciales y ejercicios demostrativos orientados a facilitar la explicación de conceptos de programación a una audiencia principiante.<br><br>**TB2:** Las evidencias del Sprint 4 —tablero de Trello, Pull Requests integrados, resultados de pruebas y capturas técnicas— se organizaron como apoyo para comunicar el incremento a la audiencia académica. El registro de la exposición oral de TB2 aún no figura en el Anexo C. | En **AV1**, el equipo estableció una comunicación oral fluida con usuarios reales durante las entrevistas de campo para el levantamiento de información. En **TB1**, se fortaleció la comunicación hacia audiencias académicas y clientes mediante la presentación técnica de prototipos y la producción de videos demostrativos, transmitiendo con claridad el valor de la plataforma.<br><br>En **AV2**, el equipo amplió sus habilidades de comunicación oral mediante el desarrollo de contenidos educativos audiovisuales de programación Java dirigidos a estudiantes de secundaria. Esta actividad permitió trabajar en la adaptación del lenguaje técnico, la organización de explicaciones y el uso de ejemplos prácticos para una audiencia no especializada. Asimismo, la elaboración de los videos About-the-Product y About-the-Team de RoadWatch OS contribuyó a comunicar la propuesta de valor del producto, el proceso de desarrollo y los aprendizajes del equipo, fortaleciendo la comunicación hacia audiencias académicas y potenciales usuarios.<br><br>En **TB2**, la organización de evidencias técnicas ofrece una base para explicar el estado del producto y sus límites de validación; la efectividad de la exposición oral final requiere incorporar su registro antes de atribuir ese resultado al equipo. |
+| **Comunica por escrito con efectividad a diferentes rangos de audiencia.** | **Cabrera Sotelo, Camila Celeste**<br>*AV1:* Redacción del Needfinding del segmento 1, análisis de entrevistas e implementación técnica de i18n (internacionalización) en la Landing Page.<br>*TB1:* Documentación escrita detallada de Mockups, Wireframes, Wireflows, UserFlows, y desarrollo de código frontend para los Bounded Contexts de *Identity & Access Management* y *Subscription Management*.<br>*AV2:* Actualización de la documentación arquitectónica del Capítulo IV mediante diagramas C4 de componentes y relaciones entre los siete Bounded Contexts. Desarrollo de servicios REST y pruebas del backend correspondientes a *Incident & Mitigation Management*, aplicando convenciones de código para comunicar las responsabilidades de los componentes. Asimismo, elaboración de guiones, ejercicios iniciales y ejemplos completos de las lecciones 9 y 10 del curso de Java, adaptando el contenido técnico a estudiantes principiantes.<br>*TB2:* Actualización del README, verificación de enlaces y anexos, incorporación del tablero de Trello del Sprint 4 y registro de los Pull Requests integrados y los commits posteriores.<br><br>**Conde Huashuayo, Sebasthian Alex**<br>*AV1:* Redacción del Sprint 1, apoyo en la edición del informe general, capturas de mockups y documentación del Capítulo 5.<br>*TB1:* Redacción técnica de correcciones del Capítulo 5, documentación del Bounded Context de *Project Management*, ajustes escritos a la Landing Page y redacción de capítulos de soporte.<br>*AV2:* Actualización y corrección de la documentación del Design-Level EventStorming del Capítulo IV, incorporando los siete Bounded Contexts de RoadWatch OS. Desarrollo de componentes del backend de *Document & Evidence Management* y *Reports & Compliance Management*, incluyendo servicios, recursos y controladores REST organizados según las convenciones arquitectónicas del proyecto. Adicionalmente, elaboración de guiones y materiales didácticos para las lecciones 7 y 8 del curso de Java, utilizando explicaciones y ejemplos de programación orientada a objetos.<br><br>**Diaz De La Cruz, Sebastian Gabriel**<br>*AV1:* Redacción del análisis de 2 entrevistas, actualización de Needfinding y documentación técnica para Landing Page y Mockups mobile.<br>*TB1:* Redacción técnica de correcciones del Capítulo 2 (análisis de entrevistas, Needfinding, diagramas de contenedores y clases), guía escrita del Deploy del frontend y desarrollo frontend de *Document & Evidence* y *Reports & Compliance*.<br>*AV2:* Desarrollo e integración de componentes del frontend Angular y servicios backend para los Bounded Contexts de *Identity & Access Management*, *Subscription Management*, *Document & Evidence Management* y *Reports & Compliance Management*. Implementación de funcionalidades de autenticación, gestión de suscripciones, documentos, evidencias y reportes, junto con ajustes de integración entre el frontend y la API REST. Contribución a la configuración del backend para su despliegue en Railway con MySQL y actualización del contenido del Landing Page para mantener consistencia con el alcance del producto. Asimismo, elaboración y actualización de guiones y recursos educativos de las lecciones 1 y 2 del curso de Java, incluyendo instrucciones y enlaces de práctica.<br>*TB2:* Descripción trazable en commits de las mejoras del frontend para sesión activa, permisos, proyectos, mitigación y revisión de documentos de auditoría.<br><br>**Montes Chang, Piero Francisco**<br>*AV1:* Redacción de la Sección 4.6.1 del informe general, documentación del Design-Level EventStorming (Arquitectura DDD con 7 Bounded Contexts) y análisis escrito de entrevistas.<br>*TB1:* Redacción del informe del proceso de entrevistas y especificación escrita del Bounded Context de *Environmental Monitoring*.<br>*AV2:* Actualización de los diagramas de clases y base de datos de las secciones 4.7.1 y 4.8.1 del informe, mejorando la representación de entidades y sus relaciones. Implementación del backend de *Environmental Monitoring*, incluyendo modelos de dominio, repositorios de persistencia, servicios de aplicación y endpoints REST. Adicionalmente, elaboración de guiones, ejercicios iniciales y ejemplos resueltos de las lecciones 3 y 4 del curso de Java, comunicando por escrito conceptos de operadores y estructuras condicionales para estudiantes principiantes.<br>*TB2:* Documentación del Sprint 4, preparación de evidencias de compilación y pruebas, mejora de los contratos OpenAPI y descripción de cambios mediante Conventional Commits y Pull Requests. La organización de los resultados técnicos facilitó su revisión por el equipo y su presentación en el informe académico.<br><br>**Pancorbo Amorós, Italo Raul**<br>*AV1:* Desarrollo escrito del Capítulo I, análisis de competidores, Needfinding del segmento 2, Product Backlog, User Stories y diagramas de clases y ERD.<br>*TB1:* Corrección integral del Lean UX Process en el Capítulo 1, corrección escrita de entrevistas, documentación del frontend de *Incident and Mitigation Management* y reporte del Sprint 2.<br>*AV2:* Realización de correcciones y mejoras en la documentación del proyecto, incluyendo el alcance del MVP, criterios de aceptación, requisitos y aspectos de implementación. Desarrollo del backend de *Project Management*, incorporando operaciones REST para proyectos y puntos de monitoreo, búsquedas, paginación y pruebas de respuestas. Aplicación de convenciones técnicas para facilitar la comprensión y mantenimiento del código. Asimismo, elaboración de guiones, ejercicios y materiales educativos de las lecciones 5 y 6 del curso de Java, incluyendo enlaces de práctica para favorecer el aprendizaje autónomo.<br>*TB2:* Estimación propuesta de 22 Story Points para las diez tareas técnicas del Sprint 4, integración de los Pull Requests de frontend y backend y registro de correcciones de la interfaz en monitoreo, incidencias y evidencias. | La documentación escrita demostró una evolución técnico-formal consistente. En **AV1**, se redactó con precisión la fase de investigación y modelado del negocio. En **TB1**, la comunicación escrita se adaptó a estándares de ingeniería de software, detallando arquitecturas, Bounded Contexts y guías de despliegue.<br><br>En **AV2**, el equipo fortaleció sus habilidades de comunicación escrita mediante la actualización de documentación técnica, diagramas de arquitectura, modelos de dominio, especificaciones de requisitos y desarrollo estructurado de código fuente y pruebas. El uso de GitHub permitió registrar los cambios de forma organizada y trazable, facilitando la comunicación entre los integrantes durante la implementación e integración del frontend y backend de RoadWatch OS. Complementariamente, la elaboración del curso de Java permitió adaptar la comunicación escrita a una audiencia no especializada, mediante guiones, ejercicios prácticos y ejemplos resueltos. Estas actividades evidencian la capacidad del equipo para transmitir información técnica de manera clara, organizada y adecuada para desarrolladores, evaluadores académicos y estudiantes principiantes.<br><br>En **TB2**, la documentación del incremento incorporó el Sprint Planning con 22 Story Points propuestos, el tablero de Trello, las decisiones arquitectónicas, los Pull Requests integrados, los contratos OpenAPI, las pruebas automatizadas y el seguimiento de los hallazgos de validación. La comunicación escrita permitió distinguir los resultados de las comprobaciones locales de las verificaciones de integración y despliegue, favoreciendo la coordinación entre los responsables técnicos y la comprensión del alcance de la entrega por parte de los evaluadores. |
 
 # Capítulo I: Introducción
 <a id="introduccion"></a>
@@ -382,11 +420,11 @@ Consolidarse como una startup tecnológica reconocida por ofrecer soluciones dig
 
 | Foto | Apellido y Nombre | Código | Rol / Perfil |
 |:---|:---|:---|:---|
-| <img src="assets/images/chapter1/Italo.jpeg" alt="Italo" width="120" height="120" style="object-fit: cover;"> | Italo Raul Pancorbo Amorós | U202418029 | Estudiante de Ingeniería de Software. Me considero una persona responsable, aplicada y me gusta aprender nuevas tecnologías enfocadas en el desarrollo web y arquitecturas limpias. |
-| <img src="assets/images/chapter1/Sebasthian.png" alt="Sebasthian" width="120" height="120" style="object-fit: cover;"> | Sebasthian Alex Conde Huashuayo | U20241E356 | Estudiante de Ingeniería de Software. Me gusta la programación y el desarrollo de software, buscando construir soluciones mantenibles mediante buenas prácticas de ingeniería. |
-| <img src="assets/images/chapter1/Diaz.jpg" alt="Sebastian Diaz" width="120" height="120" style="object-fit: cover;"> | Sebastian Gabriel Díaz De la Cruz | U202410421 | Estudiante de Ingeniería de Software, interesado en el diseño de arquitecturas de software, el desarrollo de soluciones digitales y el trabajo colaborativo. |
-| <img src="assets/images/chapter1/perfilpiero.jpg" alt="Piero" width="120" height="120" style="object-fit: cover;"> | Piero Francisco Montes Chang | U20241G031 | Estudiante de Ingeniería de Software. Desarrollo software para proyectos académicos y personales, con interés en la lógica de negocio, modelado de dominio y estructuras de datos. |
-| <img src="assets/images/chapter1/cabrera-camila.png" alt="Camila Cabrera" width="120" height="120" style="object-fit: cover;"> | Camila Celeste Cabrera Sotelo | U202412462 | Estudiante de Ingeniería de Software, interesada en el diseño de experiencias de usuario (UX/UI), desarrollo de aplicaciones web, usabilidad y nuevas tecnologías. |
+| <img src="../assets/images/chapter1/Italo.jpeg" alt="Italo" width="120" height="120" style="object-fit: cover;"> | Italo Raul Pancorbo Amorós | U202418029 | Estudiante de Ingeniería de Software. Me considero una persona responsable, aplicada y me gusta aprender nuevas tecnologías enfocadas en el desarrollo web y arquitecturas limpias. |
+| <img src="../assets/images/chapter1/Sebasthian.png" alt="Sebasthian" width="120" height="120" style="object-fit: cover;"> | Sebasthian Alex Conde Huashuayo | U20241E356 | Estudiante de Ingeniería de Software. Me gusta la programación y el desarrollo de software, buscando construir soluciones mantenibles mediante buenas prácticas de ingeniería. |
+| <img src="../assets/images/chapter1/Diaz.jpg" alt="Sebastian Diaz" width="120" height="120" style="object-fit: cover;"> | Sebastian Gabriel Díaz De la Cruz | U202410421 | Estudiante de Ingeniería de Software, interesado en el diseño de arquitecturas de software, el desarrollo de soluciones digitales y el trabajo colaborativo. |
+| <img src="../assets/images/chapter1/perfilpiero.jpg" alt="Piero" width="120" height="120" style="object-fit: cover;"> | Piero Francisco Montes Chang | U20241G031 | Estudiante de Ingeniería de Software. Desarrollo software para proyectos académicos y personales, con interés en la lógica de negocio, modelado de dominio y estructuras de datos. |
+| <img src="../assets/images/chapter1/cabrera-camila.png" alt="Camila Cabrera" width="120" height="120" style="object-fit: cover;"> | Camila Celeste Cabrera Sotelo | U202412462 | Estudiante de Ingeniería de Software, interesada en el diseño de experiencias de usuario (UX/UI), desarrollo de aplicaciones web, usabilidad y nuevas tecnologías. |
 
 ---
 
@@ -682,9 +720,7 @@ Los usuarios de este segmento utilizarán **RoadWatch OS** para consultar el est
 
 El principal beneficio para este segmento es disponer de una visión organizada de uno o varios proyectos, facilitando la revisión de antecedentes, la identificación de situaciones relevantes y la consolidación de información necesaria para los procesos de supervisión y elaboración de reportes.
 
----
-
-# Capítulo II: Requirements Elicitation & Analysis
+# Requirements Elicitation & Analysis
 <a id="2-requirements-elicitation-analysis"></a>
 
 ## 2.1 Competidores
@@ -697,7 +733,7 @@ El principal beneficio para este segmento es disponer de una visión organizada 
 
 | **Categoría** | **RoadWatch OS (VíaNexo)** | **SiteHive** | **Sonitus Systems** | **Autodesk Construction Cloud** |
 | :--- | :---: | :---: | :---: | :---: |
-| **Cabecera** | <img src="assets/images/chapter2/RoadWatchLogo.jpeg" alt="Logo de RoadWatch OS" width="110"/> | <img src="assets/images/chapter2/SiteHiveLogo.png" alt="Logo de SiteHive" width="110"/> | <img src="assets/images/chapter2/SonitusSystemsLogo.png" alt="Logo de Sonitus Systems" width="110"/> | <img src="assets/images/chapter2/AutodeskCCLogo.png" alt="Logo de Autodesk Construction Cloud" width="110"/> |
+| **Cabecera** | <img src="../assets/images/chapter2/RoadWatchLogo.jpeg" alt="Logo de RoadWatch OS" width="110"/> | <img src="../assets/images/chapter2/SiteHiveLogo.png" alt="Logo de SiteHive" width="110"/> | <img src="../assets/images/chapter2/SonitusSystemsLogo.png" alt="Logo de Sonitus Systems" width="110"/> | <img src="../assets/images/chapter2/AutodeskCCLogo.png" alt="Logo de Autodesk Construction Cloud" width="110"/> |
 | **Perfil** | | | | |
 | **Overview** | Plataforma web orientada a la gestión y supervisión ambiental de proyectos viales. Centraliza proyectos, puntos de monitoreo, mediciones, alertas, incidencias, acciones de mitigación, evidencias y reportes dentro de un mismo entorno digital. | Plataforma SaaS australiana especializada en monitoreo ambiental continuo de ruido, polvo y vibración para proyectos de construcción y minería. | Proveedor especializado en instrumentación y monitoreo ambiental mediante dispositivos para ruido y calidad del aire integrados con servicios en la nube. | Suite integral basada en la nube para la gestión de proyectos de construcción, coordinación, documentación y seguimiento de incidencias. |
 | **Ventaja competitiva (valor al cliente)** | Integración de la gestión ambiental con el seguimiento de incidencias, acciones de mitigación, evidencias e información histórica dentro de una plataforma orientada específicamente a proyectos viales. La propuesta busca reducir la dispersión de información y facilitar una gestión preventiva y trazable. | Automatización del procesamiento de datos ambientales de campo y capacidades especializadas para monitoreo continuo en proyectos de construcción. | Especialización en equipos de medición ambiental y monitoreo remoto mediante instrumentación orientada al control de ruido y calidad ambiental. | Integración con herramientas de diseño y construcción del ecosistema Autodesk, permitiendo centralizar documentación, coordinación y seguimiento de proyectos. |
@@ -942,8 +978,8 @@ Los participantes de este segmento corresponden a profesionales involucrados en 
 | Distrito | Magdalena |
 | Cargo | Lider de gestión de proyectos viales |
 | Años de experiencia | 10 |
-| Evidencia |<img src="assets/images/chapter2/EnvidenciaAlfonso.jpeg" alt="Evidencia entrevista Luis Alfonso" width="400">  |
-| Enlace de video | Ver Grabación del Video (SharePoint/OneDrive) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQC5hE5D4yYbSoeDSpUqJJhtAVSoS5G6YbZyQICU7nfboMs?e=oIDYf7 |
+| Evidencia |<img src="../assets/images/chapter2/EnvidenciaAlfonso.jpeg" alt="Evidencia entrevista Luis Alfonso" width="400">  |
+| Enlace de video | [Ver Grabación del Video (SharePoint/OneDrive)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQC5hE5D4yYbSoeDSpUqJJhtAVSoS5G6YbZyQICU7nfboMs?e=oIDYf7) |
 | Inicio de entrevista | 0:00|
 | Duración | 17:54 |
 | Resumen | Alfonso es un ingeniero industrial que lleva trabajando 10 años en el puesto de Líder de gestión de proyectos viales. Esto comprende la construcción de proyectos viales tanto terrestres como de vía férrea, donde su principal función es asegurarse con su equipo de que los proyectos en ejecución cumplan con las normativas y compromisos aplicables. Comenta que lo máximo que suele administrar simultáneamente son poco más de 3 proyectos, de los cuales la prioridad se enfoca en aquel que se encuentre en un momento crítico o requiera atención inmediata. En cuanto a la comunicación, utiliza el correo electrónico para gestiones formales y WhatsApp para consultas rápidas de información. Para su trabajo emplea principalmente dispositivos portátiles (celular y laptop) para mantenerse al tanto de las situaciones en los distintos proyectos. Nos comenta que mantener organizado el proyecto en general —tomando en cuenta fotografías, mediciones e información— demanda tiempo adicional al emplear herramientas separadas como MS Project y Primavera. Lo que más tiempo le consume en la realización de estos proyectos es la planificación y consolidación de información previa para prevenir problemas de gestión o ambientales, ya que cualquier incumplimiento implicaría pérdidas de presupuesto, tiempo y reputación. |
@@ -958,8 +994,8 @@ Los participantes de este segmento corresponden a profesionales involucrados en 
 | Distrito | San Juan de Lurigancho |
 | Cargo | Jefe de SSOMA |
 | Años de experiencia | 12 años |
-| Evidencia |![Entrevista Alex Quintanilla](assets/images/chapter2/EntrevistaAlexQuintanilla.png)  |
-| Enlace de video | Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e356_upc_edu_pe/IQDOHhvGbnQpQYQcNzJf3safAW7v3ItfV2NOiFdIGRSiGZc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7eKvFx |
+| Evidencia |![Entrevista Alex Quintanilla](../assets/images/chapter2/EntrevistaAlexQuintanilla.png)  |
+| Enlace de video | [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e356_upc_edu_pe/IQDOHhvGbnQpQYQcNzJf3safAW7v3ItfV2NOiFdIGRSiGZc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7eKvFx) |
 | Duración | 0:00 - 3:16 |
 | Resumen | Alex Dante Quintanilla Pérez es Jefe de SSOMA con 12 años de experiencia en construcción vial. Actualmente gestiona 3 proyectos simultáneos con múltiples frentes de obra, lo que le obliga a delegar constantemente en supervisores de campo al no poder estar presente en todos los puntos a la vez. El registro de mediciones ambientales se realiza de forma manual mediante formatos físicos que luego se trasladan a hojas de cálculo Excel, y las evidencias fotográficas se comparten por WhatsApp o Messenger, reconociendo que no es el método ideal pero es el disponible actualmente. Ante una incidencia reciente de niveles de ruido elevados cerca de una zona residencial, la coordinación se realizó por llamadas telefónicas y la documentación se gestionó en un archivo Word, sin un sistema centralizado de seguimiento formal. Su mayor dificultad es la pérdida de tiempo al buscar registros históricos dispersos en múltiples archivos y grupos de WhatsApp, pudiendo tomar hasta media hora localizar información de un mes específico. Señala además que toda notificación depende de que alguien recuerde avisar manualmente, sin ningún tipo de alerta automática. Las consecuencias de no detectar un incumplimiento a tiempo incluyen multas, paralización de obra y pérdida del contrato en proyectos públicos. Como mejora principal, identifica la necesidad de un panel centralizado con visibilidad en tiempo real del estado de todos sus puntos de monitoreo y alertas automáticas ante sobrepasos de límites normativos, sin depender de terceros para enterarse de una desviación.|
 
@@ -998,11 +1034,11 @@ Los participantes de este segmento corresponden a profesionales involucrados en 
   </tr>
   <tr>
     <td>Evidencia</td>
-    <td><img src="assets/images/chapter2/evidenciaentrevistapieromontes.png" alt="Evidencia entrevista José Luis" width="400"></td>
+    <td><img src="../assets/images/chapter2/evidenciaentrevistapieromontes.png" alt="Evidencia entrevista José Luis" width="400"></td>
   </tr>
   <tr>
     <td>Link</td>
-    <td>Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCMhQ7MolsyRKtp8PIvyZf8AYI-jf1wqdwDhOm84XWl-X8</td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCMhQ7MolsyRKtp8PIvyZf8AYI-jf1wqdwDhOm84XWl-X8" target="_blank">Ver video</a></td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1054,11 +1090,11 @@ Los participantes de este segmento corresponden a profesionales responsables de 
   </tr>
   <tr>
     <td>Evidencia</td>
-    <td><img src="assets/images/chapter2/EvidenciaAngiela.jpeg" alt="Evidencia entrevista Angiela" width="400"></td>
+    <td><img src="../assets/images/chapter2/EvidenciaAngiela.jpeg" alt="Evidencia entrevista Angiela" width="400"></td>
   </tr>
   <tr>
     <td>Link</td>
-    <td>Ver video — https://1drv.ms/v/c/113B281D1AF386CE/IQDGziSKN-XBRKO401eqvDWJARuiheeZ5hj3WNWlq3t0GE8?e=MV9WvJ</td>
+    <td><a href="https://1drv.ms/v/c/113B281D1AF386CE/IQDGziSKN-XBRKO401eqvDWJARuiheeZ5hj3WNWlq3t0GE8?e=MV9WvJ" target="_blank">Ver video</a></td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1107,11 +1143,11 @@ Los participantes de este segmento corresponden a profesionales responsables de 
   </tr>
   <tr>
     <td>Evidencia</td>
-    <td><img src="assets/images/chapter2/EvidenciaChang.jpg" alt="Evidencia entrevista Guadalupe" width="400"></td>
+    <td><img src="../assets/images/chapter2/EvidenciaChang.jpg" alt="Evidencia entrevista Guadalupe" width="400"></td>
   </tr>
   <tr>
     <td>Link</td>
-    <td>Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQAzGWBr_180TaX5r2Ce2iHmAa0uzBUXWMWKYnJheWzFmdM?e=lzPTKe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJWaWV3IiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQAzGWBr_180TaX5r2Ce2iHmAa0uzBUXWMWKYnJheWzFmdM?e=lzPTKe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJWaWV3IiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank">Ver video</a></td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1159,11 +1195,11 @@ Los participantes de este segmento corresponden a profesionales responsables de 
   </tr>
   <tr>
     <td>Evidencia</td>
-    <td><img src="assets/images/chapter2/evidenciaentrevistapieromontes2.png" alt="Evidencia entrevista Rosa Mariel" width="400"></td>
+    <td><img src="../assets/images/chapter2/evidenciaentrevistapieromontes2.png" alt="Evidencia entrevista Rosa Mariel" width="400"></td>
   </tr>
   <tr>
     <td>Link</td>
-    <td>Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQDGfGytNgvfQ4rcVobTw5pWAZyAVgsiLJHVdPOQr6odWDw</td>
+    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQDGfGytNgvfQ4rcVobTw5pWAZyAVgsiLJHVdPOQr6odWDw" target="_blank">Ver video</a></td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1274,7 +1310,7 @@ Asimismo, se tomó en cuenta su necesidad de contar con una plataforma web centr
 
 Todo ello está orientado a reducir el tiempo dedicado a tareas administrativas, mejorar la trazabilidad de la información y disminuir los riesgos asociados al incumplimiento ambiental.
 
-![User Persona - Carlos Mendoza](assets/images/chapter2/CarlosUserPerson.jpeg)
+![User Persona - Carlos Mendoza](../assets/images/chapter2/CarlosUserPerson.jpeg)
 
 **Segmento 2**
 
@@ -1288,7 +1324,7 @@ Asimismo, se tomó en cuenta su necesidad de contar con una plataforma web que c
 
 Todo ello está orientado a facilitar la supervisión de varios proyectos, mejorar la disponibilidad de la información y reducir el esfuerzo manual asociado a la validación y consolidación de documentos.
 
-![User Persona - Gisela Chavez](assets/images/chapter2/GiselaUserPerson.jpeg)
+![User Persona - Gisela Chavez](../assets/images/chapter2/GiselaUserPerson.jpeg)
 ### 2.3.2. User Task Matrix
 <a id="2-3-2-user-task-matrix"></a>
 
@@ -1350,7 +1386,7 @@ Esta dispersión obliga a Carlos y a su equipo a revisar manualmente distintas f
 
 Durante la preparación de reportes, supervisiones o auditorías también es necesario localizar y organizar evidencias provenientes de diferentes responsables y momentos del proyecto, incrementando el tiempo dedicado a tareas administrativas y dificultando la trazabilidad de las acciones realizadas.
 
-![User Journey Map - Carlos Mendoza](assets/images/chapter2/CarlosJourneyMap.jpeg)
+![User Journey Map - Carlos Mendoza](../assets/images/chapter2/CarlosJourneyMap.jpeg)
 
 **Segmento 2**
 
@@ -1364,7 +1400,7 @@ Actualmente, Gisela debe consultar correos electrónicos, documentos, hojas de c
 
 Además, durante la elaboración de reportes o procesos de fiscalización, debe consolidar manualmente mediciones, documentos y evidencias generadas en distintos momentos, lo que incrementa el tiempo requerido para validar la información y mantener la trazabilidad de las observaciones realizadas.
 
-![User Journey Map - Gisela Chavez](assets/images/chapter2/GiselaJourneyMap.jpeg)
+![User Journey Map - Gisela Chavez](../assets/images/chapter2/GiselaJourneyMap.jpeg)
 
 ### 2.3.4. Empathy Mapping
 <a id="2-3-4-empathy-mapping"></a>
@@ -1385,7 +1421,7 @@ Entre sus principales dificultades se encuentran la información dispersa, el se
 
 Carlos espera poder trabajar con información más organizada, reducir el tiempo que dedica a buscar documentos y tener mayor claridad sobre el estado de los diferentes frentes y las acciones que todavía están pendientes.
 
-![Empathy Map - Carlos Mendoza](assets/images/chapter2/CarlosEmpathyMap.jpeg)
+![Empathy Map - Carlos Mendoza](../assets/images/chapter2/CarlosEmpathyMap.jpeg)
 
 **Segmento 2**
 
@@ -1403,7 +1439,7 @@ Entre sus principales dificultades se encuentran la dispersión de la informaci�
 
 Gisela espera poder tener la información mejor organizada, revisar con mayor facilidad el estado de cada proyecto y reducir el tiempo que dedica a buscar, validar y consolidar documentos para reportes, auditorías o fiscalizaciones.
 
-![Empathy Map - Gisela Chavez](assets/images/chapter2/GiselaEmpathyMap.jpeg)
+![Empathy Map - Gisela Chavez](../assets/images/chapter2/GiselaEmpathyMap.jpeg)
 
 ## 2.4. Big Picture EventStorming
 <a id="2-4-big-picture-eventstorming"></a>
@@ -1420,7 +1456,7 @@ También se reconocieron situaciones problemáticas dentro del proceso actual, c
 
 Los eventos identificados en esta primera etapa se colocaron sin seguir inicialmente un orden cronológico, con la finalidad de obtener una visión amplia de las situaciones que forman parte del dominio.
 
-![Paso 1 - Exploración no estructurada](assets/images/chapter2/Step1RoadWatch.jpeg)
+![Paso 1 - Exploración no estructurada](../assets/images/chapter2/Step1RoadWatch.jpeg)
 
 ### Paso 2 – Línea de tiempo
 
@@ -1477,7 +1513,7 @@ Eventos principales:
 
 La organización cronológica de los eventos permitió identificar que varias de las dificultades del proceso se relacionan con la disponibilidad de información, la coordinación entre responsables, la existencia de registros distribuidos y el tiempo necesario para consolidar evidencias antes de una supervisión o fiscalización.
 
-![Paso 2 - Línea de tiempo](assets/images/chapter2/Step2RoadWatch.jpeg)
+![Paso 2 - Línea de tiempo](../assets/images/chapter2/Step2RoadWatch.jpeg)
 
 ## 2.5. Ubiquitous Language
 <a id="2-5-ubiquitous-language"></a>
@@ -1514,9 +1550,7 @@ Los términos se presentan en inglés, acompañados por su equivalente en españ
 
 * **Regulatory Audit (Fiscalización / Auditoría Regulatoria):** Proceso de revisión realizado por una entidad competente o responsable de supervisión para verificar el cumplimiento de los compromisos y obligaciones ambientales de un proyecto.
 
----
-
-# Capítulo III: Requirements Specification
+# Requirements Specification
 <a id="3-requirements-specification"></a>
 
 ## 3.1. User Stories
@@ -1636,13 +1670,13 @@ Cada User Story incluye una descripción expresada desde la perspectiva del acto
 
 El Impact Mapping correspondiente al segmento de empresas constructoras viales permite visualizar la relación entre el objetivo de negocio, la persona representativa, los impactos esperados, los entregables y las historias de usuario asociadas. El objetivo se orienta a reducir el tiempo promedio de respuesta ante desviaciones de parámetros ambientales, mediante la detección oportuna de riesgos, el seguimiento oportuno de las mediciones ambientales, la generación de alertas tempranas, el seguimiento de acciones correctivas y la centralización de evidencias ambientales trazables.
 
-![Impact Mapping - Segmento 1](<assets/images/chapter3/Impact map Empresas Constructoras Viales.png>)
+![Impact Mapping - Segmento 1](<../assets/images/chapter3/Impact map Empresas Constructoras Viales.png>)
 
 ## IMPACT MAPPING 2
 
 El Impact Mapping correspondiente al segmento de empresas supervisoras ambientales y consultoras permite relacionar el objetivo de negocio con las necesidades de fiscalización y auditoría. El objetivo se orienta a disminuir el tiempo requerido para estructurar y validar expedientes de auditoría ambiental, mediante la supervisión centralizada de múltiples proyectos, la identificación de riesgos críticos, la consulta de información histórica inalterable y trazable, la generación automatizada de reportes y la organización de documentación normativa.
 
-![Impact Mapping - Segmento 2](<assets/images/chapter3/Impact map Empresas Supervisoras Ambientales _ Consultoras.png>)
+![Impact Mapping - Segmento 2](<../assets/images/chapter3/Impact map Empresas Supervisoras Ambientales _ Consultoras.png>)
 
 ## 3.3. Product Backlog
 <a id="3-3-product-backlog"></a>
@@ -1709,10 +1743,7 @@ A continuación, se presenta el **Product Backlog** priorizado de **RoadWatch OS
 | 56 | US31 | EP11: API | Cross-Cutting / RESTful API | Paginación de Resultados | Como Developer, deseo que los endpoints de listados soporten parámetros de paginación para optimizar el consumo de red y memoria. | 3 |
 | 57 | US37 | EP11: API | Cross-Cutting / RESTful API | Limitación de Peticiones (Rate Limiting) | Como Developer, deseo implementar un control de frecuencia de peticiones para proteger la estabilidad de los servicios web. | 5 |
 
----
-
-# Capítulo IV: Product Design
-<a id="4-product-design"></a>
+# Product Design
 
 ## 4.1. Style Guidelines.
 <a id="4-1-style-guidelines"></a>
@@ -1730,7 +1761,7 @@ Las decisiones de diseño buscan transmitir orden, confianza y relación con el 
 
 ### Colores
 
-![Colores - RoadWatch OS](assets/images/Colours.png)
+![Colores - RoadWatch OS](../assets/images/Colours.png)
 
 La paleta de colores de RoadWatch OS combina tonos relacionados con el ambiente y la infraestructura vial:
 
@@ -2043,25 +2074,25 @@ Los wireframes permiten definir la estructura, jerarquía y distribución de los
 
 La versión Desktop organiza la información en bloques claramente diferenciados para facilitar un recorrido progresivo desde la presentación del producto hasta las opciones de contacto.
 
-![Wireframe Hero Desktop](assets/images/heroDesktop.png)
+![Wireframe Hero Desktop](../assets/images/heroDesktop.png)
 
 **Wireframe del Hero Section – Desktop Web Browser.**
 
 La primera sección presenta el nombre del producto, su propuesta general y los principales llamados a la acción.
 
-![Wireframe Funcionalidades Desktop](assets/images/funcionalidadesDesktop.png)
+![Wireframe Funcionalidades Desktop](../assets/images/funcionalidadesDesktop.png)
 
 **Wireframe de funcionalidades – Desktop Web Browser.**
 
 Las funcionalidades se presentan en bloques independientes para facilitar la comprensión de los principales componentes de RoadWatch OS.
 
-![Wireframe Planes Desktop](assets/images/planesDesktop.png)
+![Wireframe Planes Desktop](../assets/images/planesDesktop.png)
 
 **Wireframe de opciones comerciales – Desktop Web Browser.**
 
 Esta sección presenta las opciones comerciales consideradas en el diseño de la Landing Page. Su contenido podrá ajustarse de acuerdo con el modelo de negocio finalmente validado por el equipo.
 
-![Wireframe Equipo Desktop](assets/images/equipo.png)
+![Wireframe Equipo Desktop](../assets/images/equipo.png)
 
 **Wireframe de equipo – Desktop Web Browser.**
 
@@ -2071,27 +2102,27 @@ La sección de equipo presenta a los integrantes de VíaNexo y permite reforzar 
 
 La versión Mobile mantiene la misma arquitectura general y reorganiza los componentes principalmente en sentido vertical.
 
-![Wireframe Hero Mobile](assets/images/hero.png)
+![Wireframe Hero Mobile](../assets/images/hero.png)
 
 **Wireframe del Hero Section – Mobile Web Browser.**
 
-![Wireframe Acerca del Proyecto](assets/images/AcercaDelProyecto.png)
+![Wireframe Acerca del Proyecto](../assets/images/AcercaDelProyecto.png)
 
 **Wireframe de Acerca del Proyecto – Mobile Web Browser.**
 
-![Wireframe Beneficios Mobile](assets/images/beneficios.png)
+![Wireframe Beneficios Mobile](../assets/images/beneficios.png)
 
 **Wireframe de beneficios – Mobile Web Browser.**
 
-![Wireframe Funcionalidades Mobile](assets/images/funcionalidades.png)
+![Wireframe Funcionalidades Mobile](../assets/images/funcionalidades.png)
 
 **Wireframe de funcionalidades – Mobile Web Browser.**
 
-![Wireframe Cómo Funciona Mobile](assets/images/ComoFunciona.png)
+![Wireframe Cómo Funciona Mobile](../assets/images/ComoFunciona.png)
 
 **Wireframe de Cómo Funciona – Mobile Web Browser.**
 
-![Wireframe Equipo y Planes Mobile](assets/images/equipo%20y%20planes.png)
+![Wireframe Equipo y Planes Mobile](../assets/images/equipo%20y%20planes.png)
 
 **Wireframe de Equipo y opciones comerciales – Mobile Web Browser.**
 
@@ -2104,7 +2135,7 @@ Los mock-ups representan la propuesta visual de alta fidelidad de la Landing Pag
 
 #### Landing Page Mock-up Web
 
-![Landing Page Mock-up Web](assets/images/chapter4/landing/landing-web.png)
+![Landing Page Mock-up Web](../assets/images/chapter4/landing/landing-web.png)
 
 **Mock-up de la Landing Page – Desktop Web Browser.**
 
@@ -2114,7 +2145,7 @@ La comunicación se orienta a los dos segmentos objetivo del proyecto: empresas 
 
 #### Landing Page Mock-up Mobile
 
-![Landing Page Mock-up Mobile](assets/images/chapter4/landing/landing-mobile.png)
+![Landing Page Mock-up Mobile](../assets/images/chapter4/landing/landing-mobile.png)
 
 **Mock-up de la Landing Page – Mobile Web Browser.**
 
@@ -2139,45 +2170,45 @@ Los wireframes definen la estructura y jerarquía de cada pantalla antes de apli
 
 #### Empresas Constructoras Viales – Desktop
 
-![Wireframe - Login Desktop](assets/images/chapter4/webapp/wireframes/login.png)
+![Wireframe - Login Desktop](../assets/images/chapter4/webapp/wireframes/login.png)
 
-![Wireframe - Dashboard Operativo Desktop](assets/images/chapter4/webapp/wireframes/c-dashboard.png)
+![Wireframe - Dashboard Operativo Desktop](../assets/images/chapter4/webapp/wireframes/c-dashboard.png)
 
-![Wireframe - Centro de Alertas Desktop](assets/images/chapter4/webapp/wireframes/c-alertas.png)
+![Wireframe - Centro de Alertas Desktop](../assets/images/chapter4/webapp/wireframes/c-alertas.png)
 
-![Wireframe - Kanban de Incidencias Desktop](assets/images/chapter4/webapp/wireframes/c-incidencias.png)
+![Wireframe - Kanban de Incidencias Desktop](../assets/images/chapter4/webapp/wireframes/c-incidencias.png)
 
-![Wireframe - Detalle de Incidencia Desktop](assets/images/chapter4/webapp/wireframes/c-incidencia-detalle.png)
+![Wireframe - Detalle de Incidencia Desktop](../assets/images/chapter4/webapp/wireframes/c-incidencia-detalle.png)
 
-![Wireframe - Registrar Medición Desktop](assets/images/chapter4/webapp/wireframes/c-registrar-medicion.png)
+![Wireframe - Registrar Medición Desktop](../assets/images/chapter4/webapp/wireframes/c-registrar-medicion.png)
 
-![Wireframe - Puntos de Monitoreo Desktop](assets/images/chapter4/webapp/wireframes/c-puntos.png)
+![Wireframe - Puntos de Monitoreo Desktop](../assets/images/chapter4/webapp/wireframes/c-puntos.png)
 
 #### Empresas Supervisoras y Consultoras Ambientales – Desktop
 
-![Wireframe - Portafolio Tarjetas Desktop](assets/images/chapter4/webapp/wireframes/s-portafolio.png)
+![Wireframe - Portafolio Tarjetas Desktop](../assets/images/chapter4/webapp/wireframes/s-portafolio.png)
 
-![Wireframe - Portafolio Lista Desktop](assets/images/chapter4/webapp/wireframes/s-portafolio-lista.png)
+![Wireframe - Portafolio Lista Desktop](../assets/images/chapter4/webapp/wireframes/s-portafolio-lista.png)
 
-![Wireframe - Incidencias Críticas Desktop](assets/images/chapter4/webapp/wireframes/s-criticas.png)
+![Wireframe - Incidencias Críticas Desktop](../assets/images/chapter4/webapp/wireframes/s-criticas.png)
 
-![Wireframe - Historial de Mediciones Desktop](assets/images/chapter4/webapp/wireframes/s-historial.png)
+![Wireframe - Historial de Mediciones Desktop](../assets/images/chapter4/webapp/wireframes/s-historial.png)
 
-![Wireframe - Reporte de Auditoría Desktop](assets/images/chapter4/webapp/wireframes/s-reporte.png)
+![Wireframe - Reporte de Auditoría Desktop](../assets/images/chapter4/webapp/wireframes/s-reporte.png)
 
-![Wireframe - Documentos Normativos Desktop](assets/images/chapter4/webapp/wireframes/s-documentos.png)
+![Wireframe - Documentos Normativos Desktop](../assets/images/chapter4/webapp/wireframes/s-documentos.png)
 
-![Wireframe - Configuración Desktop](assets/images/chapter4/webapp/wireframes/s-configuracion.png)
+![Wireframe - Configuración Desktop](../assets/images/chapter4/webapp/wireframes/s-configuracion.png)
 
 #### Web Applications Mobile
 
 | Login | Dashboard | Alertas | Evidencia |
 | :---: | :---: | :---: | :---: |
-| ![Wireframe - Login Mobile](assets/images/chapter4/webapp/wireframes/m-login.png) | ![Wireframe - Dashboard Mobile](assets/images/chapter4/webapp/wireframes/m-c-dashboard.png) | ![Wireframe - Alertas Mobile](assets/images/chapter4/webapp/wireframes/m-c-alertas.png) | ![Wireframe - Evidencia Mobile](assets/images/chapter4/webapp/wireframes/m-c-evidencia.png) |
+| ![Wireframe - Login Mobile](../assets/images/chapter4/webapp/wireframes/m-login.png) | ![Wireframe - Dashboard Mobile](../assets/images/chapter4/webapp/wireframes/m-c-dashboard.png) | ![Wireframe - Alertas Mobile](../assets/images/chapter4/webapp/wireframes/m-c-alertas.png) | ![Wireframe - Evidencia Mobile](../assets/images/chapter4/webapp/wireframes/m-c-evidencia.png) |
 
 | Medición | Portafolio | Historial | Reporte |
 | :---: | :---: | :---: | :---: |
-| ![Wireframe - Medición Mobile](assets/images/chapter4/webapp/wireframes/m-c-medicion.png) | ![Wireframe - Portafolio Mobile](assets/images/chapter4/webapp/wireframes/m-s-portafolio.png) | ![Wireframe - Mediciones Mobile](assets/images/chapter4/webapp/wireframes/m-s-historial.png) | ![Wireframe - Reporte Mobile](assets/images/chapter4/webapp/wireframes/m-s-reporte.png) |
+| ![Wireframe - Medición Mobile](../assets/images/chapter4/webapp/wireframes/m-c-medicion.png) | ![Wireframe - Portafolio Mobile](../assets/images/chapter4/webapp/wireframes/m-s-portafolio.png) | ![Wireframe - Mediciones Mobile](../assets/images/chapter4/webapp/wireframes/m-s-historial.png) | ![Wireframe - Reporte Mobile](../assets/images/chapter4/webapp/wireframes/m-s-reporte.png) |
 
 ### 4.4.2. Web Applications Wireflow Diagrams.
 <a id="4-4-2-web-applications-wireflow-diagrams"></a>
@@ -2188,7 +2219,7 @@ Los Wireflow Diagrams relacionan los wireframes con las acciones realizadas por 
 
 **User goal:** revisar una alerta ambiental y realizar su seguimiento.
 
-![Wireflow - Constructora Web](assets/images/chapter4/webapp/wireflows/wireflow-constructora-web.png)
+![Wireflow - Constructora Web](../assets/images/chapter4/webapp/wireflows/wireflow-constructora-web.png)
 
 El flujo representa el ingreso del usuario, la consulta del panel principal, la revisión de una alerta o incidencia y las acciones necesarias para continuar su seguimiento.
 
@@ -2196,7 +2227,7 @@ El flujo representa el ingreso del usuario, la consulta del panel principal, la 
 
 **User goal:** registrar información ambiental y evidencias desde campo.
 
-![Wireflow - Constructora Mobile](assets/images/chapter4/webapp/wireflows/wireflow-constructora-mobile.png)
+![Wireflow - Constructora Mobile](../assets/images/chapter4/webapp/wireflows/wireflow-constructora-mobile.png)
 
 La versión móvil prioriza tareas que pueden realizarse durante el trabajo de campo, como revisar alertas, registrar mediciones y adjuntar evidencia.
 
@@ -2204,7 +2235,7 @@ La versión móvil prioriza tareas que pueden realizarse durante el trabajo de c
 
 **User goal:** revisar el estado de un proyecto y consultar la información necesaria para su supervisión.
 
-![Wireflow - Supervisora Web](assets/images/chapter4/webapp/wireflows/wireflow-supervisora-web.png)
+![Wireflow - Supervisora Web](../assets/images/chapter4/webapp/wireflows/wireflow-supervisora-web.png)
 
 El flujo permite revisar el portafolio, consultar incidencias y mediciones y acceder a la información necesaria para elaborar o consultar reportes.
 
@@ -2212,7 +2243,7 @@ El flujo permite revisar el portafolio, consultar incidencias y mediciones y acc
 
 **User goal:** consultar rápidamente el estado de los proyectos supervisados.
 
-![Wireflow - Supervisora Mobile](assets/images/chapter4/webapp/wireflows/wireflow-supervisora-mobile.png)
+![Wireflow - Supervisora Mobile](../assets/images/chapter4/webapp/wireflows/wireflow-supervisora-mobile.png)
 
 El flujo móvil facilita la consulta del portafolio, las mediciones recientes y los reportes disponibles.
 
@@ -2223,37 +2254,37 @@ Los mock-ups representan la versión de alta fidelidad de las pantallas y aplica
 
 #### Empresas Constructoras Viales – Desktop
 
-![Mockup - Login Desktop](assets/images/chapter4/webapp/mockups/login.png)
+![Mockup - Login Desktop](../assets/images/chapter4/webapp/mockups/login.png)
 
-![Mockup - Dashboard Operativo Desktop](assets/images/chapter4/webapp/mockups/c-dashboard.png)
+![Mockup - Dashboard Operativo Desktop](../assets/images/chapter4/webapp/mockups/c-dashboard.png)
 
-![Mockup - Centro de Alertas Desktop](assets/images/chapter4/webapp/mockups/c-alertas.png)
+![Mockup - Centro de Alertas Desktop](../assets/images/chapter4/webapp/mockups/c-alertas.png)
 
-![Mockup - Detalle de Incidencia Desktop](assets/images/chapter4/webapp/mockups/c-incidencia-detalle.png)
+![Mockup - Detalle de Incidencia Desktop](../assets/images/chapter4/webapp/mockups/c-incidencia-detalle.png)
 
-![Mockup - Kanban de Incidencias Desktop](assets/images/chapter4/webapp/mockups/c-incidencias.png)
+![Mockup - Kanban de Incidencias Desktop](../assets/images/chapter4/webapp/mockups/c-incidencias.png)
 
-![Mockup - Registrar Medición Desktop](assets/images/chapter4/webapp/mockups/c-registrar-medicion.png)
+![Mockup - Registrar Medición Desktop](../assets/images/chapter4/webapp/mockups/c-registrar-medicion.png)
 
-![Mockup - Puntos de Monitoreo Desktop](assets/images/chapter4/webapp/mockups/c-puntos.png)
+![Mockup - Puntos de Monitoreo Desktop](../assets/images/chapter4/webapp/mockups/c-puntos.png)
 
 Estas vistas permiten al usuario consultar el estado de sus proyectos, revisar alertas e incidencias, registrar información ambiental y mantener evidencias relacionadas con el seguimiento realizado.
 
 #### Empresas Supervisoras y Consultoras Ambientales – Desktop
 
-![Mockup - Portafolio Tarjetas Desktop](assets/images/chapter4/webapp/mockups/s-portafolio.png)
+![Mockup - Portafolio Tarjetas Desktop](../assets/images/chapter4/webapp/mockups/s-portafolio.png)
 
-![Mockup - Portafolio Lista Desktop](assets/images/chapter4/webapp/mockups/s-portafolio-lista.png)
+![Mockup - Portafolio Lista Desktop](../assets/images/chapter4/webapp/mockups/s-portafolio-lista.png)
 
-![Mockup - Incidencias Críticas Desktop](assets/images/chapter4/webapp/mockups/s-criticas.png)
+![Mockup - Incidencias Críticas Desktop](../assets/images/chapter4/webapp/mockups/s-criticas.png)
 
-![Mockup - Historial de Mediciones Desktop](assets/images/chapter4/webapp/mockups/s-historial.png)
+![Mockup - Historial de Mediciones Desktop](../assets/images/chapter4/webapp/mockups/s-historial.png)
 
-![Mockup - Reporte Desktop](assets/images/chapter4/webapp/mockups/s-reporte.png)
+![Mockup - Reporte Desktop](../assets/images/chapter4/webapp/mockups/s-reporte.png)
 
-![Mockup - Documentos Desktop](assets/images/chapter4/webapp/mockups/s-documentos.png)
+![Mockup - Documentos Desktop](../assets/images/chapter4/webapp/mockups/s-documentos.png)
 
-![Mockup - Configuración Desktop](assets/images/chapter4/webapp/mockups/s-configuracion.png)
+![Mockup - Configuración Desktop](../assets/images/chapter4/webapp/mockups/s-configuracion.png)
 
 Estas vistas permiten revisar el estado de los proyectos supervisados, consultar mediciones e incidencias, revisar evidencias y acceder a información de seguimiento y reportes.
 
@@ -2261,13 +2292,13 @@ Estas vistas permiten revisar el estado de los proyectos supervisados, consultar
 
 | Login | Dashboard | Alertas | Evidencia | Medición |
 | :---: | :---: | :---: | :---: | :---: |
-| ![Mockup - Login Mobile](assets/images/chapter4/webapp/mockups/m-login.png) | ![Mockup - Dashboard Mobile](assets/images/chapter4/webapp/mockups/m-c-dashboard.png) | ![Mockup - Alertas Mobile](assets/images/chapter4/webapp/mockups/m-c-alertas.png) | ![Mockup - Evidencia Mobile](assets/images/chapter4/webapp/mockups/m-c-evidencia.png) | ![Mockup - Medición Mobile](assets/images/chapter4/webapp/mockups/m-c-medicion.png) |
+| ![Mockup - Login Mobile](../assets/images/chapter4/webapp/mockups/m-login.png) | ![Mockup - Dashboard Mobile](../assets/images/chapter4/webapp/mockups/m-c-dashboard.png) | ![Mockup - Alertas Mobile](../assets/images/chapter4/webapp/mockups/m-c-alertas.png) | ![Mockup - Evidencia Mobile](../assets/images/chapter4/webapp/mockups/m-c-evidencia.png) | ![Mockup - Medición Mobile](../assets/images/chapter4/webapp/mockups/m-c-medicion.png) |
 
 #### Mobile – Empresas Supervisoras y Consultoras Ambientales
 
 | Portafolio | Mediciones | Reporte |
 | :---: | :---: | :---: |
-| ![Mockup - Portafolio Mobile](assets/images/chapter4/webapp/mockups/m-s-portafolio.png) | ![Mockup - Mediciones Mobile](assets/images/chapter4/webapp/mockups/m-s-historial.png) | ![Mockup - Reporte Mobile](assets/images/chapter4/webapp/mockups/m-s-reporte.png) |
+| ![Mockup - Portafolio Mobile](../assets/images/chapter4/webapp/mockups/m-s-portafolio.png) | ![Mockup - Mediciones Mobile](../assets/images/chapter4/webapp/mockups/m-s-historial.png) | ![Mockup - Reporte Mobile](../assets/images/chapter4/webapp/mockups/m-s-reporte.png) |
 
 ### 4.4.4. Web Applications User Flow Diagrams.
 <a id="4-4-4-web-applications-user-flow-diagrams"></a>
@@ -2278,21 +2309,21 @@ Los User Flow Diagrams representan los recorridos que siguen los usuarios para a
 
 **User goal Web:** revisar una alerta o incidencia y realizar el seguimiento correspondiente.
 
-![User Flow - Constructora Web](assets/images/chapter4/webapp/userflows/userflow-constructora-web.png)
+![User Flow - Constructora Web](../assets/images/chapter4/webapp/userflows/userflow-constructora-web.png)
 
 **User goal Mobile:** registrar una medición o evidencia desde campo y comprobar que la información fue registrada.
 
-![User Flow - Constructora Mobile](assets/images/chapter4/webapp/userflows/userflow-constructora-mobile.png)
+![User Flow - Constructora Mobile](../assets/images/chapter4/webapp/userflows/userflow-constructora-mobile.png)
 
 #### Empresas Supervisoras y Consultoras Ambientales
 
 **User goal Web:** revisar un proyecto supervisado, consultar sus incidencias y mediciones y acceder al reporte correspondiente.
 
-![User Flow - Supervisora Web](assets/images/chapter4/webapp/userflows/userflow-supervisora-web.png)
+![User Flow - Supervisora Web](../assets/images/chapter4/webapp/userflows/userflow-supervisora-web.png)
 
 **User goal Mobile:** consultar los proyectos que requieren atención y acceder rápidamente a sus mediciones y reportes.
 
-![User Flow - Supervisora Mobile](assets/images/chapter4/webapp/userflows/userflow-supervisora-mobile.png)
+![User Flow - Supervisora Mobile](../assets/images/chapter4/webapp/userflows/userflow-supervisora-mobile.png)
 
 Los User Flows deben mantenerse consistentes con los Wireflows y con las pantallas incluidas en los mock-ups.
 
@@ -2317,15 +2348,15 @@ https://www.figma.com/design/eGXyMXIHk0qbEQibxcmCCk/roadwatch?node-id=0-1&p=f&t=
 
 **Prototipo · Empresas Constructoras Viales (Web)**
 
-![Prototipo - Constructora Web](assets/images/chapter4/webapp/prototype/prototipo-constructora-web.gif)
+![Prototipo - Constructora Web](../assets/images/chapter4/webapp/prototype/prototipo-constructora-web.gif)
 
 **Prototipo · Empresas Supervisoras y Consultoras Ambientales (Web)**
 
-![Prototipo - Supervisora Web](assets/images/chapter4/webapp/prototype/prototipo-supervisora-web.gif)
+![Prototipo - Supervisora Web](../assets/images/chapter4/webapp/prototype/prototipo-supervisora-web.gif)
 
 | Prototipo · Constructora (Mobile) | Prototipo · Supervisora / Consultora (Mobile) |
 | :---: | :---: |
-| ![Prototipo - Constructora Mobile](assets/images/chapter4/webapp/prototype/prototipo-constructora-mobile.gif) | ![Prototipo - Supervisora Mobile](assets/images/chapter4/webapp/prototype/prototipo-supervisora-mobile.gif) |
+| ![Prototipo - Constructora Mobile](../assets/images/chapter4/webapp/prototype/prototipo-constructora-mobile.gif) | ![Prototipo - Supervisora Mobile](../assets/images/chapter4/webapp/prototype/prototipo-supervisora-mobile.gif) |
 
 
 ## 4.6. Domain-Driven Software Architecture.
@@ -2345,7 +2376,7 @@ El alcance corresponde al MVP: las mediciones se registran de forma manual y no 
 **Global EventStorming Map**
 
 <div align="center">
-  <img src="assets/images/EventStorming-global.png" alt="RoadWatch OS - Global EventStorming">
+  <img src="../assets/images/EventStorming-global.png" alt="RoadWatch OS - Global EventStorming">
   <br><sub><em>Figura 1. Mapa global del Design-Level EventStorming de RoadWatch OS: los siete Bounded Contexts y sus relaciones (flechas punteadas numeradas 1 a 7).</em></sub>
 </div>
 
@@ -2356,37 +2387,37 @@ El mapa global agrupa en un marco cada Bounded Context. Las flechas continuas mu
 Cada contexto se detalla en su propio diagrama (actores → commands → aggregates → eventos → policies → read models):
 
 <div align="center">
-  <img src="assets/images/BC1-IdentityAccess.png" alt="BC1-IdentityAccess">
+  <img src="../assets/images/BC1-IdentityAccess.png" alt="BC1-IdentityAccess">
   <br><sub><em>Figura 2. Bounded Context 1 – Identity & Access Management: registro de usuarios, roles, permisos y autenticación.</em></sub>
 </div>
 
 <div align="center">
-  <img src="assets/images/BC2-Subscription.png" alt="BC2-Subscription">
+  <img src="../assets/images/BC2-Subscription.png" alt="BC2-Subscription">
   <br><sub><em>Figura 3. Bounded Context 2 – Subscription Management: selección, activación, cambio y cancelación de planes de suscripción.</em></sub>
 </div>
 
 <div align="center">
-  <img src="assets/images/BC3-ProjectManagement.png" alt="BC3-ProjectManagement">
+  <img src="../assets/images/BC3-ProjectManagement.png" alt="BC3-ProjectManagement">
   <br><sub><em>Figura 4. Bounded Context 3 – Project Management: proyectos viales, responsables y puntos de monitoreo (con validación de ubicación mediante Maps & Geolocation Service).</em></sub>
 </div>
 
 <div align="center">
-  <img src="assets/images/BC4-EnvironmentalMonitoring.png" alt="BC4-EnvironmentalMonitoring">
+  <img src="../assets/images/BC4-EnvironmentalMonitoring.png" alt="BC4-EnvironmentalMonitoring">
   <br><sub><em>Figura 5. Bounded Context 4 – Environmental Monitoring: registro de mediciones, evaluación frente a umbrales normativos y generación de alertas.</em></sub>
 </div>
 
 <div align="center">
-  <img src="assets/images/BC5-IncidentMitigation.png" alt="BC5-IncidentMitigation">
+  <img src="../assets/images/BC5-IncidentMitigation.png" alt="BC5-IncidentMitigation">
   <br><sub><em>Figura 6. Bounded Context 5 – Incident & Mitigation Management: ciclo de vida de las incidencias, acciones de mitigación, comentarios y control de vencimiento.</em></sub>
 </div>
 
 <div align="center">
-  <img src="assets/images/BC6-DocumentEvidence.png" alt="BC6-DocumentEvidence">
+  <img src="../assets/images/BC6-DocumentEvidence.png" alt="BC6-DocumentEvidence">
   <br><sub><em>Figura 7. Bounded Context 6 – Document & Evidence Management: evidencias, documentos normativos, versiones y documentos requeridos.</em></sub>
 </div>
 
 <div align="center">
-  <img src="assets/images/BC7-ReportsCompliance.png" alt="BC7-ReportsCompliance">
+  <img src="../assets/images/BC7-ReportsCompliance.png" alt="BC7-ReportsCompliance">
   <br><sub><em>Figura 8. Bounded Context 7 – Reports & Compliance Management: reportes de auditoría, indicadores ambientales y evaluación del cumplimiento.</em></sub>
 </div>
 
@@ -2465,7 +2496,7 @@ El Context Diagram representa a RoadWatch OS como sistema central y muestra a lo
 
 - **Servicio de Mapas y Geolocalización:** sistema externo consultado por la plataforma para proporcionar referencias geográficas y representación visual de las ubicaciones de los proyectos viales y de sus puntos de monitoreo ambiental.
 
-![Diagrama de Contexto C4 - RoadWatch OS](assets/images/ContextDiagram.png)
+![Diagrama de Contexto C4 - RoadWatch OS](../assets/images/ContextDiagram.png)
 
 ### 4.6.3. Software Architecture Container Diagrams.
 <a id="4-6-3-software-architecture-container-diagrams"></a>
@@ -2510,7 +2541,7 @@ La API es responsable de:
 
 La Web Application no accede directamente a la base de datos; todas las operaciones de lectura y escritura son gobernadas por la RESTful API mediante JPA/JDBC.
 
-![Diagrama de Contenedores C4 - RoadWatch OS](assets/images/ContainerDiagram.png)
+![Diagrama de Contenedores C4 - RoadWatch OS](../assets/images/ContainerDiagram.png)
 
 
 ### 4.6.4. Software Architecture Components Diagrams.
@@ -2534,7 +2565,7 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 **Component Diagram del contenedor RESTful API**
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-restful-api.png" alt="C4 Component Diagram - RoadWatch OS RESTful API">
+  <img src="../assets/images/chapter4/components/c4-component-restful-api.png" alt="C4 Component Diagram - RoadWatch OS RESTful API">
   <br><sub><em>Figura 11. Component Diagram del contenedor RESTful API: los 7 módulos de Bounded Context, el Domain Event Bus y sus relaciones con la Web Application, la Database y el Servicio de Mapas y Geolocalización.</em></sub>
 </div>
 
@@ -2570,7 +2601,7 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 `JwtAuthenticationFilter` intercepta todas las peticiones de la Web Application y valida el token con `JwtTokenProvider`. `AuthenticationService` verifica credenciales con `PasswordEncoder` y emite el token. Antes de registrar un usuario, `UserService` consulta la cuota del plan mediante `SubscriptionQuotaClient`.
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-bc1-identity-access.png" alt="C4 Component Diagram - Identity and Access Management">
+  <img src="../assets/images/chapter4/components/c4-component-bc1-identity-access.png" alt="C4 Component Diagram - Identity and Access Management">
   <br><sub><em>Figura 11.1. Component Diagram de Identity & Access Management.</em></sub>
 </div>
 
@@ -2579,7 +2610,7 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 `SubscriptionService` atiende la selección, activación, cambio y cancelación de planes. `SubscriptionContextFacade` es el único punto de entrada para los otros contextos y expone las validaciones de cuota de usuarios y de proyectos.
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-bc2-subscription.png" alt="C4 Component Diagram - Subscription Management">
+  <img src="../assets/images/chapter4/components/c4-component-bc2-subscription.png" alt="C4 Component Diagram - Subscription Management">
   <br><sub><em>Figura 11.2. Component Diagram de Subscription Management.</em></sub>
 </div>
 
@@ -2588,7 +2619,7 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 `ProjectService` verifica la cuota de proyectos antes de crear una obra. `MonitoringPointService` valida la ubicación de los puntos con `GeolocationClientAdapter`. `ProjectContextFacade` permite que *Environmental Monitoring* valide un `monitoringPointId` sin acceder al aggregate `Project`.
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-bc3-project.png" alt="C4 Component Diagram - Project Management">
+  <img src="../assets/images/chapter4/components/c4-component-bc3-project.png" alt="C4 Component Diagram - Project Management">
   <br><sub><em>Figura 11.3. Component Diagram de Project Management.</em></sub>
 </div>
 
@@ -2597,7 +2628,7 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 `MeasurementService` registra la medición y solicita su evaluación a `ThresholdEvaluationService`, que publica *Measurement Classified*. Si el resultado es `WARNING` o `NON_COMPLIANT`, `AlertService` genera la alerta y publica *Environmental Alert Generated*.
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-bc4-environmental-monitoring.png" alt="C4 Component Diagram - Environmental Monitoring">
+  <img src="../assets/images/chapter4/components/c4-component-bc4-environmental-monitoring.png" alt="C4 Component Diagram - Environmental Monitoring">
   <br><sub><em>Figura 11.4. Component Diagram de Environmental Monitoring.</em></sub>
 </div>
 
@@ -2606,7 +2637,7 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 `AutoIncidentGenerationPolicy` recibe *Environmental Alert Generated* y crea la incidencia, y `OverdueCheckPolicy` marca las vencidas. Antes de cerrar una incidencia, `IncidentService` verifica la evidencia con `EvidenceClient`. Cada cambio de estado queda en `IncidentStatusHistoryRepository` y se publica como *Incident Status Changed*.
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-bc5-incident-mitigation.png" alt="C4 Component Diagram - Incident and Mitigation Management">
+  <img src="../assets/images/chapter4/components/c4-component-bc5-incident-mitigation.png" alt="C4 Component Diagram - Incident and Mitigation Management">
   <br><sub><em>Figura 11.5. Component Diagram de Incident & Mitigation Management.</em></sub>
 </div>
 
@@ -2615,7 +2646,7 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 `EvidenceService` asocia evidencias a mediciones o incidencias, y `EvidenceContextFacade` responde la consulta de *Evidence Required Policy*. `DocumentService` versiona los documentos normativos y publica *Document Version Uploaded*.
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-bc6-document-evidence.png" alt="C4 Component Diagram - Document and Evidence Management">
+  <img src="../assets/images/chapter4/components/c4-component-bc6-document-evidence.png" alt="C4 Component Diagram - Document and Evidence Management">
   <br><sub><em>Figura 11.6. Component Diagram de Document & Evidence Management.</em></sub>
 </div>
 
@@ -2624,9 +2655,76 @@ La comunicación asíncrona entre contextos se realiza mediante el **Domain Even
 `ReportingEventHandler` consume los eventos de los otros contextos y dispara las proyecciones de `KpiService` y `ComplianceService`. `ReportService` aplica la *Data Aggregation Policy* sobre esos indicadores y exporta el reporte de auditoría con `PdfExportService`.
 
 <div align="center">
-  <img src="assets/images/chapter4/components/c4-component-bc7-reports-compliance.png" alt="C4 Component Diagram - Reports and Compliance Management">
+  <img src="../assets/images/chapter4/components/c4-component-bc7-reports-compliance.png" alt="C4 Component Diagram - Reports and Compliance Management">
   <br><sub><em>Figura 11.7. Component Diagram de Reports & Compliance Management.</em></sub>
 </div>
+
+
+#### Decisiones arquitectónicas y evolución técnica — Sprint 4
+
+Durante el Sprint 4, la evolución de RoadWatch OS se orientó hacia la consolidación de su arquitectura, la reducción de duplicaciones y el fortalecimiento de la calidad del software. Las mejoras implementadas en las ramas de trabajo complementan la arquitectura definida mediante Domain-Driven Design (DDD) y mantienen la organización de los siete Bounded Contexts. Su integración se gestiona mediante los Pull Requests descritos en la sección 5.2.4.
+
+Las decisiones de diseño se complementan con mejoras de implementación relacionadas con la presentación, la comunicación entre componentes, la documentación de servicios y las pruebas automatizadas.
+
+##### Centralización de la configuración de servicios REST
+
+La configuración de acceso a los servicios backend se centralizó mediante la constante `API_BASE_URL`, ubicada en `src/app/shared/config/api.config.ts`.
+
+Anteriormente, los adaptadores HTTP mantenían referencias independientes a la dirección del backend. La utilización de una referencia compartida en diez adaptadores permite reducir la duplicación y facilita la actualización de la dirección del servicio cuando cambia la infraestructura. Cada adaptador conserva la responsabilidad de construir las solicitudes propias de su Bounded Context.
+
+Esta decisión favorece la mantenibilidad de la capa de comunicación HTTP sin introducir nuevas dependencias entre los modelos de dominio de los contextos. La centralización no sustituye la configuración ni la verificación de conectividad de cada entorno de despliegue.
+
+##### Consistencia de la arquitectura de presentación
+
+Las vistas de documentos normativos, reportes de auditoría y resumen de cumplimiento fueron refactorizadas para aprovechar la estructura de navegación compartida del App Shell. La eliminación de estilos redundantes y elementos de navegación heredados reduce la duplicación de responsabilidades de presentación entre las vistas y el contenedor común.
+
+En las ramas revisadas, estas refactorizaciones registraron una reducción neta de 928 líneas y una disminución del tamaño conjunto de los tres chunks, de 67.13 kB a 47.22 kB, equivalente aproximadamente al 29.7 %. Los resultados y el alcance de la medición se detallan en la sección 5.2.4.5. Esta reducción no corresponde al bundle completo ni acredita una mejora del tiempo de carga en producción.
+
+La decisión busca facilitar el mantenimiento de las interfaces y favorecer la consistencia de la navegación. La equivalencia visual y funcional de las vistas deberá comprobarse durante la integración.
+
+##### Separación de responsabilidades mediante Command Assemblers
+
+En el Bounded Context de Incident & Mitigation Management se incorporaron dos ensambladores para transformar los recursos REST asociados a las operaciones de cambio de estado y severidad de incidencias en comandos de aplicación.
+
+Los controladores REST delegan esta transformación a componentes especializados antes de invocar los servicios de aplicación. De este modo, la representación de los recursos de entrada permanece diferenciada de los comandos que coordinan los casos de uso.
+
+Esta decisión refuerza el principio de responsabilidad única y la separación entre Interfaces Layer y Application Layer. Además, permite verificar las transformaciones mediante pruebas unitarias sin trasladar reglas de negocio a los controladores.
+
+##### Eliminación de invocaciones redundantes en el controlador de mediciones
+
+En Environmental Monitoring se revisó la selección de consultas del controlador REST de mediciones ambientales. Antes de la modificación, una solicitud con parámetros de filtrado podía invocar el servicio de consulta general y posteriormente el servicio correspondiente al filtro.
+
+La nueva implementación selecciona la consulta pertinente y realiza una sola invocación al servicio para solicitudes filtradas válidas, sin modificar intencionalmente las rutas ni las respuestas de la API. Las pruebas con Mockito verifican las interacciones con los servicios de aplicación.
+
+Esta mejora de implementación reduce trabajo redundante en la Interfaces Layer. No implica una modificación del modelo de dominio ni acredita una reducción medida de latencia o de sentencias SQL en producción.
+
+##### Estandarización de los contratos REST mediante OpenAPI
+
+Se ampliaron las anotaciones OpenAPI de cinco controladores de Document & Evidence Management y Reports & Compliance Management, correspondientes a diecinueve endpoints. Las mejoras comprenden descripciones de operaciones, códigos de respuesta HTTP, esquemas de recursos y tipos de contenido para tres operaciones de descarga binaria.
+
+La documentación de los contratos contribuye a comunicar las responsabilidades de los servicios y sus interfaces de consumo entre los integrantes que trabajan en frontend y backend. Esta mejora no introduce intencionalmente cambios en la lógica de negocio de las operaciones documentadas.
+
+La correspondencia de las especificaciones con el comportamiento de los servicios y su representación en Swagger UI deberá comprobarse al integrar el incremento, conforme a la sección 5.2.4.6.
+
+##### Estrategia de pruebas automatizadas
+
+La estrategia de pruebas complementa la arquitectura por capas mediante verificaciones aisladas de las responsabilidades de los componentes. En el frontend se incorporaron 25 pruebas relacionadas con la autenticación, el manejo de errores y los adaptadores HTTP. En el backend se incorporaron 19 pruebas sobre consultas de mediciones, transformación de recursos en comandos, clasificación por umbrales, alertas y publicación de eventos.
+
+Las ejecuciones locales registraron 26 pruebas superadas en el frontend y 29 en la selección del backend, incluyendo 44 pruebas nuevas. Estas verificaciones permiten evaluar comportamientos específicos y facilitar la detección de regresiones durante la evolución del código. No sustituyen las pruebas de integración ni constituyen una medición de cobertura del sistema completo.
+
+##### Resumen de decisiones arquitectónicas y mejoras de implementación
+
+| ID | Tipo | Decisión o mejora | Componente relacionado | Atributo de calidad |
+|:---|:---|:---|:---|:---|
+| DA01 | Decisión de diseño | Centralizar la configuración de servicios REST | Shared Configuration / HTTP Adapters | Mantenibilidad |
+| DA02 | Decisión de diseño | Reutilizar la navegación compartida | App Shell / Presentation Layer | Consistencia y mantenibilidad |
+| DA03 | Decisión de diseño | Delegar la transformación de recursos a ensambladores | Interfaces Layer / Command Assemblers | Modularidad |
+| DA04 | Mejora de implementación | Eliminar invocaciones redundantes en consultas filtradas | Environmental Monitoring / REST Controller | Eficiencia |
+| DA05 | Mejora de documentación | Ampliar la especificación de contratos REST | REST Controllers / OpenAPI | Interoperabilidad |
+| DA06 | Mejora de verificación | Fortalecer las pruebas automatizadas | Frontend y Backend | Testabilidad |
+
+Las modificaciones complementan la arquitectura existente sin introducir cambios intencionales en los límites de los Bounded Contexts, las entidades principales del dominio ni el esquema de persistencia. La aceptación del incremento requiere comprobar la compatibilidad funcional de los componentes y su integración en los entornos de operación. Las evidencias de implementación y verificación se presentan en la sección 5.2.4 del informe.
+
 
 ## 4.7. Software Object-Oriented Design.
 <a id="4-7-software-object-oriented-design"></a>
@@ -2650,7 +2748,7 @@ A continuación se presentan los Class Diagrams correspondientes a los siete Bou
 Modela el registro de usuarios, el control de acceso basado en roles (*RBAC*) y la autenticación mediante sesiones JWT. El agregado raíz `User` administra su estado (`UserStatus`: `ACTIVE`, `INACTIVE`, `PENDING`) y se asocia con `Role` (`RoleType`: `ADMIN`, `MANAGER`, `ENVIRONMENTAL_OFFICER`, `AUDITOR`), el cual compone (`◆`) los permisos granulares (`Permission`) que determinan qué comandos puede ejecutar cada actor (*Access Control Policy*). `AuthenticationService` verifica credenciales apoyándose en `PasswordEncoder` y emite instancias de `AuthToken` a través de `JwtTokenProvider`. Por su parte, `UserService` y `RoleService` gestionan el ciclo de vida de usuarios, roles y permisos mediante `UserRepository`, `RoleRepository` y `PermissionRepository`.
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (9).png" alt="Class Diagram - Identity and Access">
+  <img src="..\assets\images\plantuml-diagram (9).png" alt="Class Diagram - Identity and Access">
   <br><sub><em>Figura 12. Bounded Context 1 – Identity & Access Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2659,7 +2757,7 @@ Modela el registro de usuarios, el control de acceso basado en roles (*RBAC*) y 
 Representa el catálogo comercial de planes y el control de cuotas operativas por cuenta (`accountId`). El agregado raíz `Subscription` controla la vigencia y estado de la suscripción (`SubscriptionStatus`: `ACTIVE`, `INACTIVE`, `CANCELLED`) y referencia al `Plan` contratado (`PlanType`: `BASE`, `PROFESSIONAL`, `ENTERPRISE`), donde se establecen los topes `maxProjects` y `maxUsers`. `SubscriptionService` procesa la selección, activación, cambio y cancelación de planes, además de exponer los métodos `validateUserQuota` y `validateProjectQuota` requeridos síncronamente por las políticas *User Quota Policy* y *Project Quota Policy*.
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (12).png" alt="Class Diagram - Subscription Management">
+  <img src="..\assets\images\plantuml-diagram (12).png" alt="Class Diagram - Subscription Management">
   <br><sub><em>Figura 13. Bounded Context 2 – Subscription Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2668,7 +2766,7 @@ Representa el catálogo comercial de planes y el control de cuotas operativas po
 Gestiona el ciclo de vida de los proyectos viales (`ProjectStatus`: `ACTIVE`, `ARCHIVED`), la asignación del usuario responsable (`responsibleUserId`) y los puntos de monitoreo ambiental. El agregado raíz `Project` compone (`1` a `0..*`) las entidades `MonitoringPoint`, cada una de las cuales almacena sus coordenadas (`latitude`, `longitude`) y la referencia por identificador `normativeThresholdId` hacia el umbral normativo correspondiente. `ProjectService` y `MonitoringPointService` dirigen los comandos del contexto apoyándose en `ProjectRepository`, `MonitoringPointRepository` y `GeolocationClientAdapter`, el cual valida las coordenadas geográficas con el *Servicio de Mapas y Geolocalización* externo (*Geo-validation Policy*).
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (13).png" alt="Class Diagram - Project Management">
+  <img src="..\assets\images\plantuml-diagram (13).png" alt="Class Diagram - Project Management">
   <br><sub><em>Figura 14. Bounded Context 3 – Project Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2677,7 +2775,7 @@ Gestiona el ciclo de vida de los proyectos viales (`ProjectStatus`: `ACTIVE`, `A
 Encapsula el registro manual de mediciones ambientales (`IndicatorType`: `AIR`, `NOISE`, `WATER`), su evaluación frente a parámetros regulatorios y la gestión de alertas. Al registrarse una medición en `MeasurementService` vinculada a un `monitoringPointId`, `ThresholdEvaluationService` aplica la *Threshold Evaluation Policy* comparando el valor de `EnvironmentalMeasurement` contra los límites `warningLimit` y `maximumLimit` de `NormativeThreshold`, asignando el estado `COMPLIANT`, `WARNING` o `NON_COMPLIANT`. Cuando el resultado es preventivo o crítico, `AlertService` ejecuta la *Alert Generation Policy* creando una `EnvironmentalAlert` (`0..1`), la cual puede ser posteriormente reconocida (`acknowledgeAlert`).
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (14).png" alt="Class Diagram - Environmental Monitoring">
+  <img src="..\assets\images\plantuml-diagram (14).png" alt="Class Diagram - Environmental Monitoring">
   <br><sub><em>Figura 15. Bounded Context 4 – Environmental Monitoring: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2686,7 +2784,7 @@ Encapsula el registro manual de mediciones ambientales (`IndicatorType`: `AIR`, 
 Gobierna el ciclo de vida de las incidencias ambientales originadas automáticamente a partir de alertas críticas (*Auto-Incident Generation Policy*) o registradas durante la supervisión. El agregado raíz `EnvironmentalIncident` controla la severidad (`IncidentSeverity`: `LOW`, `MEDIUM`, `HIGH`, `CRITICAL`) y el estado en el flujo Kanban (`IncidentStatus`: `OPEN`, `IN_PROGRESS`, `RESOLVED`, `CLOSED`, `OVERDUE`), componiendo (`◆`) las acciones correctivas (`MitigationAction`), los comentarios de seguimiento (`IncidentComment`) y el registro auditable de transiciones (`IncidentStatusHistory`). `IncidentService` gestiona los cambios de estado —verificando previamente la *Evidence Required Policy*— y marca como vencidas las incidencias que superan su plazo de atención (*Overdue Check Policy*).
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (15).png" alt="Class Diagram - Incident and Mitigation">
+  <img src="..\assets\images\plantuml-diagram (15).png" alt="Class Diagram - Incident and Mitigation">
   <br><sub><em>Figura 16. Bounded Context 5 – Incident & Mitigation Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2695,7 +2793,7 @@ Gobierna el ciclo de vida de las incidencias ambientales originadas automáticam
 Administra las evidencias operativas de campo y el repositorio de documentos normativos por proyecto. El agregado `Evidence` asocia archivos fotográficos o documentales a mediciones (`measurementId`) o incidencias (`incidentId`), permitiendo a `EvidenceService` validar la existencia de respaldo probatorio (`hasEvidenceForIncident`) antes del cierre de una incidencia. Por su parte, el agregado raíz `NormativeDocument` controla su estado (`DocumentStatus`: `REQUIRED`, `UPLOADED`, `MISSING`) y compone su historial inmutable de versiones (`DocumentVersion` de `1` a `1..*`), mientras que `RequiredDocument` y `RequiredDocumentService` definen y verifican los documentos obligatorios por hito de auditoría.
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (16).png" alt="Class Diagram - Document and Evidence">
+  <img src="..\assets\images\plantuml-diagram (16).png" alt="Class Diagram - Document and Evidence">
   <br><sub><em>Figura 17. Bounded Context 6 – Document & Evidence Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2704,7 +2802,7 @@ Administra las evidencias operativas de campo y el repositorio de documentos nor
 Consolida los indicadores ambientales, el resumen de cumplimiento y los reportes de auditoría sin duplicar la lógica operativa de los demás módulos. `KpiService` y `ComplianceService` implementan la *KPI Projection Policy* y la *Compliance Projection Policy*, recalculando los agregados `EnvironmentalKpi` y `ComplianceSummary` por proyecto (`projectId`). Finalmente, `ReportService` gestiona la solicitud y generación de `AuditReport` (`ReportStatus`: `REQUESTED`, `GENERATED`, `FAILED`) aplicando la *Data Aggregation Policy* y delegando en `PdfExportService` la exportación del expediente en formato PDF.
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (17).png" alt="Class Diagram - Reports and Compliance">
+  <img src="..\assets\images\plantuml-diagram (17).png" alt="Class Diagram - Reports and Compliance">
   <br><sub><em>Figura 18. Bounded Context 7 – Reports & Compliance Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2758,7 +2856,7 @@ Los Database Diagrams representan los esquemas entidad-relación persistentes de
 Modela las tablas `users`, `roles` y `permissions`, resolviendo las asociaciones muchos a muchos mediante las tablas intermedias `user_roles` (`user_id`, `role_id`) y `role_permissions` (`role_id`, `permission_id`) con claves primarias compuestas (`«PK, FK»`). La clase `AuthToken` no requiere tabla física por gestionarse como sesión stateless mediante JWT.
 
 <div align="center">
-  <img src="assets/images/BC1ERD.png" alt="Database Diagram - Identity and Access">
+  <img src="../assets/images/BC1ERD.png" alt="Database Diagram - Identity and Access">
   <br><sub><em>Figura 19. Bounded Context 1 – Identity & Access Management: diagrama de base de datos.</em></sub>
 </div>
 
@@ -2767,7 +2865,7 @@ Modela las tablas `users`, `roles` y `permissions`, resolviendo las asociaciones
 Persiste el catálogo comercial en la tabla `plans` (`name «UNIQUE, NOT NULL»`, `max_projects`, `max_users`, `active`) y las suscripciones por cuenta en `subscriptions` (`account_id`, `status`, `start_date`, `updated_at`), vinculadas mediante la clave foránea `plan_id «FK, NOT NULL»` (`defines`).
 
 <div align="center">
-  <img src="assets/images/BC2ERD.png" alt="Database Diagram - Subscription Management">
+  <img src="../assets/images/BC2ERD.png" alt="Database Diagram - Subscription Management">
   <br><sub><em>Figura 20. Bounded Context 2 – Subscription Management: diagrama de base de datos.</em></sub>
 </div>
 
@@ -2776,7 +2874,7 @@ Persiste el catálogo comercial en la tabla `plans` (`name «UNIQUE, NOT NULL»`
 Estructura los proyectos viales en la tabla `projects` y sus ubicaciones de control en `monitoring_points`, vinculados mediante la relación uno a muchos `project_id «FK, NOT NULL»` (`contains`). Las coordenadas geográficas (`latitude`, `longitude`) se almacenan con precisión `DECIMAL «NOT NULL»` y el umbral aplicable se referencia mediante `normative_threshold_id`.
 
 <div align="center">
-  <img src="assets/images/BC3ERD.png" alt="Database Diagram - Project Management">
+  <img src="../assets/images/BC3ERD.png" alt="Database Diagram - Project Management">
   <br><sub><em>Figura 21. Bounded Context 3 – Project Management: diagrama de base de datos.</em></sub>
 </div>
 
@@ -2785,7 +2883,7 @@ Estructura los proyectos viales en la tabla `projects` y sus ubicaciones de cont
 Contiene la tabla `normative_thresholds` para los límites regulatorios por tipo de indicador (`warning_limit`, `maximum_limit`, `unit`), la tabla `environmental_measurements` para las lecturas registradas en cada punto (`monitoring_point_id`, `value`, `measured_at`, `status`) y la tabla `environmental_alerts`, vinculada a la medición que originó la alerta mediante `measurement_id «FK, NOT NULL»`.
 
 <div align="center">
-  <img src="assets/images/plantuml-diagram (8).png" alt="Database Diagram - Environmental Monitoring">
+  <img src="..\assets\images\plantuml-diagram (8).png" alt="Database Diagram - Environmental Monitoring">
   <br><sub><em>Figura 22. Bounded Context 4 – Environmental Monitoring: diagrama de base de datos.</em></sub>
 </div>
 
@@ -2794,7 +2892,7 @@ Contiene la tabla `normative_thresholds` para los límites regulatorios por tipo
 Organiza el ciclo de vida de las incidencias en torno a la tabla `environmental_incidents` (`measurement_id`, `title`, `status`, `severity`), de la cual dependen mediante clave foránea `incident_id «FK, NOT NULL»` las tablas `mitigation_actions` (`has`), `incident_comments` (`receives`) e `incident_status_history` (`records`).
 
 <div align="center">
-  <img src="assets/images/BC5ERD.png" alt="Database Diagram - Incident and Mitigation">
+  <img src="../assets/images/BC5ERD.png" alt="Database Diagram - Incident and Mitigation">
   <br><sub><em>Figura 23. Bounded Context 5 – Incident & Mitigation Management: diagrama de base de datos.</em></sub>
 </div>
 
@@ -2803,7 +2901,7 @@ Organiza el ciclo de vida de las incidencias en torno a la tabla `environmental_
 Comprende las tablas `normative_documents` y `document_versions` vinculadas por `document_id «FK, NOT NULL»` (`contains`) con restricción de unicidad compuesta (`UNIQUE: document_id + version_number`), además de la tabla `evidences` para los respaldos probatorios asociados a `incident_id` o `measurement_id` y la tabla `required_documents` para los documentos obligatorios por hito (`milestone_name`).
 
 <div align="center">
-  <img src="assets/images/BC6ERD.png" alt="Database Diagram - Document and Evidence">
+  <img src="../assets/images/BC6ERD.png" alt="Database Diagram - Document and Evidence">
   <br><sub><em>Figura 24. Bounded Context 6 – Document & Evidence Management: diagrama de base de datos.</em></sub>
 </div>
 
@@ -2812,24 +2910,19 @@ Comprende las tablas `normative_documents` y `document_versions` vinculadas por 
 Persiste los reportes de auditoría en `audit_reports` (`project_id`, `status`, `generated_at`, `file_url`), las métricas consolidadas en `environmental_kpis` (`compliance_percentage`, `average_resolution_time`, `open_incidents`, `critical_incidents`) y el balance de mediciones en `compliance_summaries` (`compliant_measurements`, `non_compliant_measurements`, `compliance_percentage`).
 
 <div align="center">
-  <img src="assets/images/BC7ERD.png" alt="Database Diagram - Reports and Compliance">
+  <img src="../assets/images/BC7ERD.png" alt="Database Diagram - Reports and Compliance">
   <br><sub><em>Figura 25. Bounded Context 7 – Reports & Compliance Management: diagrama de base de datos.</em></sub>
 </div>
 
----
-
 # Capítulo V: Product Implementation, Validation & Deployment
-<a id="product-implementation-validation-deployment"></a>
 
 ## 5.1. Software Configuration Management
-<a id="5-1-software-configuration-management"></a>
 
 En esta sección se establecen las decisiones y convenciones adoptadas por el equipo de VíaNexo para garantizar la consistencia, trazabilidad y calidad del ciclo de vida del software a lo largo del desarrollo de RoadWatch OS.
 
 ---
 
 ### 5.1.1. Software Development Environment Configuration
-<a id="5-1-1-software-development-environment-configuration"></a>
 
 A continuación, se especifican los productos de software utilizados por los miembros del equipo para colaborar en cada etapa del ciclo de vida del producto digital, organizados por tipo de actividad.
 
@@ -2901,7 +2994,6 @@ A continuación, se especifican los productos de software utilizados por los mie
 ---
 
 ### 5.1.2. Source Code Management
-<a id="5-1-2-source-code-management"></a>
 
 El equipo gestiona el código fuente mediante **GitHub** como plataforma de control de versiones, organizado bajo una organización pública que agrupa los repositorios de cada producto digital del proyecto.
 
@@ -2914,7 +3006,7 @@ https://github.com/DA-Open-Source-1ASI0729-2620-7729
 |:---|:---|
 | Landing Page | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage |
 | Frontend Web Application | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend.git |
-| Web Services (RESTful API) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend.git |
+| Web Services (RESTful API) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend.git|
 | Project Report | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report |
 #### GitFlow Workflow
 
@@ -2964,7 +3056,6 @@ style(landing): apply Material Design color tokens
 ---
 
 ### 5.1.3. Source Code Style Guide & Conventions
-<a id="5-1-3-source-code-style-guide-conventions"></a>
 
 El equipo adopta las siguientes guías de estilo y convenciones de codificación para garantizar uniformidad y legibilidad en todos los productos. Toda nomenclatura se redacta en **inglés**.
 
@@ -2987,9 +3078,8 @@ El equipo adopta las siguientes guías de estilo y convenciones de codificación
 ---
 
 ### 5.1.4. Software Deployment Configuration
-<a id="5-1-4-software-deployment-configuration"></a>
 
-En esta sección se describe la configuración de despliegue para el Landing Page, único producto desplegado en el Sprint 1.
+En Sprint 1 se desplegó la Landing Page. Los despliegues de la aplicación web en Vercel y del backend en Railway se incorporaron en los sprints posteriores; se resume aquí su configuración para reunir los tres productos digitales.
 
 #### Landing Page — GitHub Pages
 
@@ -3008,16 +3098,21 @@ https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage
 
 Cualquier push a la rama `main` actualiza automáticamente el sitio desplegado.
 
+#### Frontend Web Application — Vercel
+
+La aplicación Angular se publica desde el repositorio [RoadWatch-OS-Frontend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend). La configuración de Vercel ejecuta `npm run build` y el archivo `vercel.json` define las reescrituras necesarias para las rutas de la SPA. La URL pública documentada para TB2 es <https://roadwatch-os-frontend.vercel.app/auth/login>. La sección 5.2.2.7 registra las primeras evidencias de este despliegue y la sección 5.2.4.7 distingue el commit mostrado por Vercel del HEAD de `develop`.
+
+#### Web Services y base de datos — Railway
+
+El backend Spring Boot y MySQL se ejecutan como servicios conectados en Railway. La configuración del backend define las rutas de OpenAPI `/v3/api-docs` y Swagger UI `/swagger-ui/index.html`; la URL de destino observada en producción se documenta en la sección 5.2.4.7. Las variables de conexión a MySQL se gestionan en Railway y no se reproducen sus valores sensibles en el informe. La instancia pública de referencia es <https://roadwatch-os-backend-production-d328ef14.up.railway.app/>. Las capturas del Sprint 3 muestran los servicios y tablas, mientras que la sección 5.2.4.7 presenta el estado de verificación de TB2.
+
 ---
 
 ## 5.2. Landing Page, Services & Applications Implementation
-<a id="5-2-landing-page-services-applications-implementation"></a>
 
 ### 5.2.1. Sprint 1
-<a id="5-2-1-sprint-1"></a>
 
 #### 5.2.1.1. Sprint Planning 1
-<a id="5-2-1-1-sprint-planning-1"></a>
 
 El Sprint 1 tiene como objetivo principal la implementación y despliegue de la primera versión funcional del Landing Page de RoadWatch OS, que permita presentar la propuesta de valor de VíaNexo a los segmentos objetivo (empresas constructoras viales y consultoras supervisoras ambientales) y redirigirlos hacia la futura Web Application.
 
@@ -3039,7 +3134,6 @@ El Sprint 1 tiene como objetivo principal la implementación y despliegue de la 
 ---
 
 #### 5.2.1.2. Aspect Leaders and Collaborators
-<a id="5-2-1-2-aspect-leaders-and-collaborators"></a>
 
 Para el Sprint 1, los aspectos de trabajo se organizan en torno a las secciones del Landing Page y la configuración del entorno de desarrollo y despliegue. Cada aspecto cuenta con un líder responsable de liderar la implementación y uno o más colaboradores de apoyo.
 
@@ -3056,7 +3150,6 @@ Para el Sprint 1, los aspectos de trabajo se organizan en torno a las secciones 
 ---
 
 #### 5.2.1.3. Sprint Backlog 1
-<a id="5-2-1-3-sprint-backlog-1"></a>
 
 El objetivo principal de este Sprint es implementar y desplegar la primera versión del Landing Page de RoadWatch OS, cubriendo las secciones de presentación de valor, funcionalidades, planes de suscripción, testimonios y formulario de contacto, con CTAs diferenciados para cada segmento objetivo.
 
@@ -3064,7 +3157,7 @@ A continuación, se presenta el tablero de control del Sprint 1. El Sprint # es 
 
 > **URL del Board en Trello:** https://trello.com/invite/b/6aaaf893146da1803fa7c582/ATTI953be54ae0a00d9a1f783b712cdcda28CEA7DD62/roadwatch-os-sprint-1
 
-*![Trello.png](assets/images/chapter5/Trello-Sprint%201.png)*
+*![Trello.png](../assets/images/chapter5/Trello-Sprint%201.png)*
 
 | **Story Id** | **Story Title** | **Task Id**| **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
 |:---|:---|:---|:---|:---|:---|:---|:---|
@@ -3081,7 +3174,6 @@ A continuación, se presenta el tablero de control del Sprint 1. El Sprint # es 
 ---
 
 #### 5.2.1.4. Development Evidence for Sprint Review
-<a id="5-2-1-4-development-evidence-for-sprint-review"></a>
 
 Durante el Sprint 1 se implementó la primera versión del Landing Page de RoadWatch OS. Los commits realizados en el repositorio evidencian el avance progresivo por secciones y la aplicación de una estrategia de desarrollo basada en ramas feature.
 
@@ -3101,7 +3193,6 @@ Durante el Sprint 1 se implementó la primera versión del Landing Page de RoadW
 ---
 
 #### 5.2.1.5. Execution Evidence for Sprint Review
-<a id="5-2-1-5-execution-evidence-for-sprint-review"></a>
 
 Al finalizar el Sprint 1, se logró desplegar la primera versión funcional del Landing Page de RoadWatch OS en GitHub Pages. El sitio presenta todas las secciones planificadas en el Sprint Backlog: navbar responsivo, hero section con propuesta de valor, sección de funcionalidades con demo visual del tablero de monitoreo, sección de planes de suscripción con tabla comparativa, sección de métricas de impacto, CTAs diferenciados para cada segmento objetivo y formulario de contacto comercial con validación.
 
@@ -3113,7 +3204,6 @@ URL: *https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQ
 ---
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
-<a id="5-2-1-6-services-documentation-evidence-for-sprint-review"></a>
 
 Durante el Sprint 1, el alcance de implementación se centró exclusivamente en el Landing Page estático. No se implementaron endpoints de Web Services en este Sprint, por lo que no aplica documentación de API para esta entrega.
 
@@ -3129,7 +3219,6 @@ Como preparación para los Sprints siguientes, el equipo definió la estructura 
 ---
 
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
-<a id="5-2-1-7-software-deployment-evidence-for-sprint-review"></a>
 
 Durante el Sprint 1 se realizó el despliegue del Landing Page de RoadWatch OS en **GitHub Pages**. A continuación, se describen los pasos realizados:
 
@@ -3143,8 +3232,8 @@ Durante el Sprint 1 se realizó el despliegue del Landing Page de RoadWatch OS e
 
 5. **Automatización de actualizaciones:** Cada push a la rama `main` actualiza automáticamente el sitio sin configuración adicional.
 
-![Configuración y despliegue en GitHub Pages](assets/images/chapter5/Step1.png)
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/Step2.png)
+![Configuración y despliegue en GitHub Pages](../assets/images/chapter5/Step1.png)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/Step2.png)
 
 URL del Landing Page desplegado:  
 https://da-open-source-1asi0729-2620-7729.github.io/RoadWatch-OS-LandingPage/
@@ -3152,7 +3241,6 @@ https://da-open-source-1asi0729-2620-7729.github.io/RoadWatch-OS-LandingPage/
 ---
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
-<a id="5-2-1-8-team-collaboration-insights-during-sprint"></a>
 
 Durante el Sprint 1, todos los miembros del equipo participaron activamente en la implementación del Landing Page, asumiendo responsabilidades sobre secciones específicas según la matriz de líderes y colaboradores definida en la sección 5.2.1.2.
 
@@ -3160,11 +3248,11 @@ La estrategia de colaboración adoptada fue la siguiente: cada miembro trabajó 
 
 A continuación, se presentan los analíticos de colaboración del repositorio del Landing Page:
 
-![Landing Insights](assets/images/chapter5/landingInsights.jpg)
+![Landing Insights](../assets/images/chapter5/landingInsights.jpg)
 
 **Resultados e insights de la Landing Page.**
 
-![Report Insights](assets/images/chapter5/reportInsights.jpg)
+![Report Insights](../assets/images/chapter5/reportInsights.jpg)
 
 **Resultados e insights del reporte.**
 
@@ -3179,10 +3267,8 @@ A continuación, se presentan los analíticos de colaboración del repositorio d
 ---
 
 ### 5.2.2. Sprint 2
-<a id="5-2-2-sprint-2"></a>
 
 #### 5.2.2.1. Sprint Planning 2
-<a id="5-2-2-1-sprint-planning-2"></a>
 
 El Sprint 2 tiene como objetivo principal la implementación y despliegue de la primera versión funcional de la **Frontend Web Application** de RoadWatch OS, abarcando las vistas e interacciones principales de los **7 Bounded Contexts** definidos en la arquitectura (*Identity & Access Management*, *Subscription Management*, *Project Management*, *Environmental Monitoring*, *Incident & Mitigation Management*, *Document & Evidence Management* y *Reports & Compliance Management*), utilizando adaptadores de datos simulados (*Mock Adapters*) para validar los flujos de los segmentos de empresas constructoras viales y empresas supervisoras ambientales.
 
@@ -3204,7 +3290,6 @@ El Sprint 2 tiene como objetivo principal la implementación y despliegue de la 
 ---
 
 #### 5.2.2.2. Aspect Leaders and Collaborators
-<a id="5-2-2-2-aspect-leaders-and-collaborators"></a>
 
 Para el Sprint 2, el trabajo se ha paralelizado enfocándose en los **7 Bounded Contexts** de la plataforma. Cada miembro del equipo asume el rol de líder (`L`) en los dominios que le fueron asignados y colabora (`C`) en las integraciones transversales y el *App Shell* compartido.
 
@@ -3232,9 +3317,8 @@ Los colaboradores se asignan según las relaciones entre Bounded Contexts defini
 ---
 
 #### 5.2.2.3. Sprint Backlog 2
-<a id="5-2-2-3-sprint-backlog-2"></a>
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/EvidenciaTrello.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/EvidenciaTrello.jpeg)
 
 > **URL del Board en Trello:** https://trello.com/invite/b/6ac45a47333a77ed1bb96de5/ATTId01870fd734279c8b64b2e32744d1f60715FC467/sprin2-roadwatch
 
@@ -3254,7 +3338,6 @@ El objetivo de este Sprint es establecer la primera versión funcional de la Web
 ---
 
 #### 5.2.2.4. Development Evidence for Sprint Review
-<a id="5-2-2-4-development-evidence-for-sprint-review"></a>
 
 Durante el Sprint 2, el equipo trabajó sobre el repositorio de la Frontend Web Application, organizando la implementación por Bounded Contexts. Los commits evidencian el desarrollo modular de las principales funcionalidades de la aplicación y su integración progresiva.
 
@@ -3277,19 +3360,17 @@ Durante el Sprint 2, el equipo trabajó sobre el repositorio de la Frontend Web 
 ---
 
 #### 5.2.2.5. Execution Evidence for Sprint Review
-<a id="5-2-2-5-execution-evidence-for-sprint-review"></a>
 
 Al finalizar el Sprint 2, la Web Application cuenta con la estructura funcional de los **7 Bounded Contexts** definidos en la arquitectura. Los usuarios pueden iniciar sesión según su segmento (Empresa Constructora Vial o Empresa Supervisora / Consultora Ambiental), gestionar sus planes de suscripción, visualizar su portafolio de proyectos y puntos de monitoreo, registrar y consultar mediciones y alertas ambientales, gestionar incidencias y acciones de mitigación mediante un tablero Kanban interactivo, adjuntar evidencias y documentos normativos, y generar reportes consolidados de cumplimiento.
 
-![Evidencia del Front](assets/images/chapter5/FrontEvidence.jpeg)
+![Evidencia del Front](../assets/images/chapter5/FrontEvidence.jpeg)
 **Video de navegación de la Web Application (Sprint 2):**  
 
-Ver video de demostración del Sprint 2 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQCFRFdP6q8ZRJBC7Daji-IfAVr9wVVrikD0aTOqE_KlONk?e=uweOJY
+[Ver video de demostración del Sprint 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQCFRFdP6q8ZRJBC7Daji-IfAVr9wVVrikD0aTOqE_KlONk?e=uweOJY)
 
 ---
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
-<a id="5-2-2-6-services-documentation-evidence-for-sprint-review"></a>
 
 Durante el Sprint 2, el alcance de implementación correspondió a la primera versión funcional de la **Frontend Web Application**, la cual opera mediante capas de dominio y adaptadores de datos simulados (*Mock Adapters*). En paralelo, se definieron las rutas y contratos esperados de la API RESTful (OpenAPI / Swagger) para los **7 Bounded Contexts**, cuya implementación en el Backend se realizará a partir del Sprint 3:
 
@@ -3306,7 +3387,6 @@ Durante el Sprint 2, el alcance de implementación correspondió a la primera ve
 ---
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
-<a id="5-2-2-7-software-deployment-evidence-for-sprint-review"></a>
 
 La primera versión funcional de la Frontend Web Application fue integrada y desplegada en **Vercel** como entorno de validación y pruebas (QA):
 
@@ -3314,29 +3394,28 @@ La primera versión funcional de la Frontend Web Application fue integrada y des
 2. **Configuración de despliegue continuo en Vercel:** Se vinculó el repositorio `RoadWatch-OS-Frontend` con Vercel, configurando el comando de compilación de Angular (`npm run build`) y las reglas de reescritura (`vercel.json`) para soportar el enrutamiento SPA (*Single-Page Application*).
 3. **Verificación del entorno desplegado:** Se validó el acceso público a través de la URL generada por Vercel, comprobando el funcionamiento de los perfiles demostrativos de ambos segmentos y la navegación entre los 7 Bounded Contexts con datos simulados.
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/CambiarRama.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/CambiarRama.jpeg)
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/RamaDevelop.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/RamaDevelop.jpeg)
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/Vercel1.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/Vercel1.jpeg)
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/Vercel2.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/Vercel2.jpeg)
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/Vercel3.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/Vercel3.jpeg)
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/Deploy1.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/Deploy1.jpeg)
 
-![Configuración y despliegue en GitHub Pages 2](assets/images/chapter5/Deploy2.jpeg)
+![Configuración y despliegue en GitHub Pages 2](../assets/images/chapter5/Deploy2.jpeg)
 
 
 URL de la Web Application desplegada (QA):  
 
-*(Enlace al entorno de QA de VíaNexo / RoadWatch OS)* — https://road-watch-os-frontend.vercel.app/auth/login
+[*(Enlace al entorno de QA de VíaNexo / RoadWatch OS)*](https://road-watch-os-frontend.vercel.app/auth/login)
 
 ---
 
 #### 5.2.2.8. Team Collaboration Insights during Sprint
-<a id="5-2-2-8-team-collaboration-insights-during-sprint"></a>
 
 La estrategia colaborativa de este Sprint consistió en la separación modular de responsabilidades por *Bounded Context* ("Divide y Vencerás"). Cada integrante trabajó dentro del directorio de su contexto asignado en el repositorio `RoadWatch-OS-Frontend` sobre ramas `ft-<bounded-context>`, reduciendo los conflictos de fusión (*Merge Conflicts*) al momento de integrar las vistas en el *App Shell* principal.
 
@@ -3351,26 +3430,24 @@ La estrategia colaborativa de este Sprint consistió en la separación modular d
 
 Evidencia de insights del reporte:
 
-![Insight del reporte](assets/images/chapter5/InsightReport.jpeg)
+![Insight del reporte](../assets/images/chapter5/InsightReport.jpeg)
 
 
 Evidencia insights de la landing page:
 
-![Insight de la landing page](assets/images/chapter5/InsightLanding.jpeg)
+![Insight de la landing page](../assets/images/chapter5/InsightLanding.jpeg)
 
 
 Evidencia insights del front:
 
 
-![Insight del frontend](assets/images/chapter5/InsightFront.jpeg)
+![Insight del frontend](../assets/images/chapter5/InsightFront.jpeg)
 
 ---
 
 ### 5.2.3. Sprint 3
-<a id="5-2-3-sprint-3"></a>
 
 #### 5.2.3.1. Sprint Planning 3
-<a id="5-2-3-1-sprint-planning-3"></a>
 
 El Sprint 3 se orienta a implementar la **RESTful API** de RoadWatch OS en el repositorio `RoadWatch-OS-Backend`, organizada en los siete *Bounded Contexts* definidos en la arquitectura. La primera versión funcional del frontend del Sprint 2 utiliza adaptadores de datos simulados; este Sprint prepara los servicios de backend que permitirán sustituirlos de manera gradual. Las implementaciones de las ramas feature ya se integraron en `develop`. Las capturas de Railway documentan el despliegue del backend y MySQL; la validación de los flujos REST y de la persistencia desde la API sigue pendiente de evidencia.
 
@@ -3382,13 +3459,12 @@ El Sprint 3 se orienta a implementar la **RESTful API** de RoadWatch OS en el re
 | Sprint 2 Retrospective Summary | Se mantiene el trabajo por Bounded Context y rama feature, con contratos REST y referencias por ID para reducir el acoplamiento entre módulos. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Implementar y documentar los servicios REST principales de los siete Bounded Contexts, con persistencia relacional, reglas de dominio y servicios de aplicación separados para comandos y consultas. La meta se confirmará cuando los endpoints estén integrados, sean visibles en Swagger UI y puedan ejecutarse contra la base de datos del equipo. |
-| Velocity Reference | 32 Story Points del Sprint 2; la capacidad y el compromiso de Sprint 3 requieren estimación del equipo. |
-| Sum of Story Points | Pendiente de confirmación en Sprint Planning 3. |
+| Velocity Reference | 32 Story Points comprometidos en Sprint 2; se usa como referencia histórica, no como velocidad medida del Sprint 3. |
+| Sum of Story Points | 41 Story Points estimados retrospectivamente para las nueve tareas técnicas de Sprint 3; no existe constancia del compromiso original del equipo. |
 
 ---
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
-<a id="5-2-3-2-aspect-leaders-and-collaborators"></a>
 
 La asignación siguiente refleja **autoría observada en los commits de las ramas remotas del backend al 2026-11-10**. Identifica responsables de trabajo visible para organizar el backlog; no sustituye la confirmación de roles y carga de trabajo por el equipo. Los commits iniciales de preparación de los BCs fueron realizados por Sebastián Díaz.
 
@@ -3415,27 +3491,28 @@ Para mantener el formato de los Sprints anteriores, la matriz siguiente resume l
 ---
 
 #### 5.2.3.3. Sprint Backlog 3
-<a id="5-2-3-3-sprint-backlog-3"></a>
 
-Las tareas se trazan a las User Stories del Product Backlog y al trabajo integrado en `develop` al 2026-11-11. El estado distingue la integración del código de la validación funcional con MySQL y la aceptación de las historias. Las horas y el compromiso final deben acordarse en Sprint Planning.
+Las tareas se trazan a las User Stories del Product Backlog y al trabajo integrado en `develop` al 2026-11-11. El estado distingue la integración del código de la validación funcional con MySQL y la aceptación de las historias. Las horas y los Story Points siguientes son estimaciones retrospectivas según alcance y complejidad de cada tarea; no representan horas trabajadas ni el compromiso original de Sprint Planning.
 
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-| US24 / US32 / US53 | Autenticación, contraseñas y roles | T01 | API de Identity & Access | Implementar usuarios, autenticación JWT, roles, permisos y operaciones de cuenta mediante controladores, servicios de aplicación y persistencia propios del BC. | Por estimar | Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US39 / US57 | Planes y cuotas de suscripción | T02 | API de Subscription Management | Exponer planes, suscripciones y consulta de cuotas; acordar el contrato que Project Management utilizará antes de crear proyectos. | Por estimar | Diaz De La Cruz, Sebastian | Integrado en `develop`; contrato de cuotas por validar |
-| US26 / US20 / US48 | Proyectos y puntos de monitoreo | T03 | API de Project Management | Implementar proyectos, puntos de monitoreo, archivo y consulta paginada; verificar referencias externas por ID y persistencia en MySQL. | Por estimar | Pancorbo Amorós, Italo; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación con MySQL pendiente |
-| US27 / US28 | Mediciones y comparación normativa | T04 | API de Environmental Monitoring | Registrar y consultar mediciones, configurar umbrales y evaluar alertas ambientales, conservando `monitoringPointId` como referencia al BC de proyectos. | Por estimar | Montes Chang, Piero; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US29 / US34 / US43 | Incidencias y mitigación | T05 | API de Incident & Mitigation | Gestionar incidencias, acciones, comentarios, transiciones de estado y revisión de vencimientos; acordar el contrato de alertas con Environmental Monitoring. | Por estimar | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US30 / US54 / US56 | Evidencias y documentos normativos | T06 | API de Document & Evidence | Gestionar evidencias, documentos obligatorios y versiones con consultas por IDs de los contextos relacionados. | Por estimar | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US33 / US35 / US36 | Cumplimiento y reportes | T07 | API de Reports & Compliance | Consolidar indicadores y datos históricos por proyecto, generar reportes y exponer la exportación a PDF mediante contratos con los BCs fuente. | Por estimar | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US25 / US31 | Swagger y paginación | T08 | Documentación y consultas REST | Publicar los endpoints en `/swagger-ui/index.html`, documentar solicitudes y respuestas, y verificar paginación en los listados aplicables. | Por estimar | Equipo de backend, por BC | Código integrado; revisión de Swagger UI en ejecución pendiente |
-| US26 / US27 / US29 / US30 / US35 | Integración de servicios | T09 | Validación integrada del backend | Integrar las ramas revisadas, resolver contratos entre contextos y comprobar los flujos REST y la persistencia contra la base MySQL del equipo antes del Sprint Review. | Por estimar | Equipo de backend | Ramas integradas; flujo REST y MySQL pendientes de validación |
+| US24 / US32 / US53 | Autenticación, contraseñas y roles | T01 | API de Identity & Access | Implementar usuarios, autenticación JWT, roles, permisos y operaciones de cuenta mediante controladores, servicios de aplicación y persistencia propios del BC. | 8 | Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US39 / US57 | Planes y cuotas de suscripción | T02 | API de Subscription Management | Exponer planes, suscripciones y consulta de cuotas; acordar el contrato que Project Management utilizará antes de crear proyectos. | 5 | Diaz De La Cruz, Sebastian | Integrado en `develop`; contrato de cuotas por validar |
+| US26 / US20 / US48 | Proyectos y puntos de monitoreo | T03 | API de Project Management | Implementar proyectos, puntos de monitoreo, archivo y consulta paginada; verificar referencias externas por ID y persistencia en MySQL. | 8 | Pancorbo Amorós, Italo; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación con MySQL pendiente |
+| US27 / US28 | Mediciones y comparación normativa | T04 | API de Environmental Monitoring | Registrar y consultar mediciones, configurar umbrales y evaluar alertas ambientales, conservando `monitoringPointId` como referencia al BC de proyectos. | 8 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US29 / US34 / US43 | Incidencias y mitigación | T05 | API de Incident & Mitigation | Gestionar incidencias, acciones, comentarios, transiciones de estado y revisión de vencimientos; acordar el contrato de alertas con Environmental Monitoring. | 8 | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US30 / US54 / US56 | Evidencias y documentos normativos | T06 | API de Document & Evidence | Gestionar evidencias, documentos obligatorios y versiones con consultas por IDs de los contextos relacionados. | 7 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US33 / US35 / US36 | Cumplimiento y reportes | T07 | API de Reports & Compliance | Consolidar indicadores y datos históricos por proyecto, generar reportes y exponer la exportación a PDF mediante contratos con los BCs fuente. | 7 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US25 / US31 | Swagger y paginación | T08 | Documentación y consultas REST | Publicar los endpoints en `/swagger-ui/index.html`, documentar solicitudes y respuestas, y verificar paginación en los listados aplicables. | 5 | Diaz De La Cruz, Sebastian; Pancorbo Amorós, Italo; Montes Chang, Piero; Cabrera Sotelo, Camila; Conde Huashuayo, Sebasthian | Código integrado; revisión de Swagger UI en ejecución pendiente |
+| US26 / US27 / US29 / US30 / US35 | Integración de servicios | T09 | Validación integrada del backend | Integrar las ramas revisadas, resolver contratos entre contextos y comprobar los flujos REST y la persistencia contra la base MySQL del equipo antes del Sprint Review. | 8 | Diaz De La Cruz, Sebastian; Pancorbo Amorós, Italo; Montes Chang, Piero; Cabrera Sotelo, Camila; Conde Huashuayo, Sebasthian | Ramas integradas; flujo REST y MySQL pendientes de validación |
+
+**Total referencial del backlog técnico de Sprint 3: 64 horas-persona y 41 Story Points.** Se asignan 5, 3, 5, 5, 5, 5, 5, 3 y 5 puntos a T01–T09, respectivamente. Son valores reconstruidos a partir del alcance documentado, no registros históricos de planificación.
 
 > **URL del Board en Trello (Sprint 3):** https://trello.com/invite/b/6af79e14bc4744f18eca99eb/ATTI2a6f590a79b636427ecbf0a061cf468bBE7268C9/sprin-backlog-roadwatch
 
 La captura del tablero **Sprint Backlog - RoadWatch** muestra cuatro listas: `To do`, `In process`, `To review` y `Done`. En el momento de la captura, las tres primeras tienen 0 tarjetas y `Done` tiene 10. Se observan las historias US24, US32, US53, US26, US20, US48, US27, US28, US29 y US34. Algunas corresponden a historias agrupadas por tarea técnica en la tabla anterior; la imagen no cubre todas las tareas T01–T09.
 
-![Tablero Trello del Sprint Backlog 3](assets/images/chapter5/sprint3-trello-backlog.png)
+![Tablero Trello del Sprint Backlog 3](../assets/images/chapter5/sprint3-trello-backlog.png)
 
 *Figura: diez historias visibles en Done y ninguna tarjeta en las otras listas del tablero.*
 
@@ -3444,7 +3521,6 @@ La organización por estados y sus contadores permite reconocer el avance del ta
 ---
 
 #### 5.2.3.4. Development Evidence for Sprint Review
-<a id="5-2-3-4-development-evidence-for-sprint-review"></a>
 
 El historial del repositorio `RoadWatch-OS-Backend` muestra avances en las ramas feature de los siete *Bounded Contexts*. La tabla reúne **commits representativos**, no el historial completo. Se registran el hash, autor, rama, mensaje y fecha observados en Git; los commits seleccionados no incluyen cuerpo de mensaje. Esta evidencia demuestra trabajo registrado en cada rama, pero no acredita por sí sola la integración en `develop`, la ejecución con MySQL ni la aceptación de las User Stories.
 
@@ -3476,7 +3552,6 @@ La evidencia corresponde a las ramas remotas consultadas el 2026-11-11. La integ
 ---
 
 #### 5.2.3.5. Execution Evidence for Sprint Review
-<a id="5-2-3-5-execution-evidence-for-sprint-review"></a>
 
 Al 2026-11-11, la rama remota `origin/develop` del backend apunta a `c4b27dca9b4e0b859431a5a75a1e88ef15d53a91`. Los commits de integración `514f57d` (Identity & Access y Subscription), `b9dd05b` (Project Management), `01d28b0` (Environmental Monitoring), `f15e92d` (Incident & Mitigation) y `90504a0` (Document & Evidence y Reports & Compliance) figuran en su historial. Los extremos de las cinco ramas feature son ancestros de `origin/develop`. También figuran los cambios de integración entre alertas e incidencias (`63c20f4`) y de validación de evidencias de incidencias (`c4b27dc`).
 
@@ -3492,7 +3567,6 @@ La prueba `RoadwatchOsBackendApplicationTests` se excluyó porque requiere inici
 ---
 
 #### 5.2.3.6. Services Documentation Evidence for Sprint Review
-<a id="5-2-3-6-services-documentation-evidence-for-sprint-review"></a>
 
 La siguiente relación se obtuvo de las rutas declaradas por los controladores REST en `origin/develop` al 2026-11-11. Registra la superficie disponible en el código integrado. Las capturas posteriores muestran Swagger UI publicado en Railway, con endpoints y esquemas visibles; no verifican la ejecución exitosa de cada operación.
 
@@ -3510,61 +3584,51 @@ Las rutas previstas en Sprint 2 eran contratos preliminares. En la implementaci�
 
 Las siguientes capturas muestran Swagger UI abierto desde la URL pública `https://roadwatch-os-backend-production.up.railway.app/swagger-ui/swagger-ui/index.html`. En la primera se observan el título RoadWatch OS API, el enlace a `/v3/api-docs` y operaciones de Environmental Measurements y Environmental Alerts, con sus métodos y rutas. La segunda muestra esquemas de recursos, incluidos ProjectResource y MonitoringPointResource. Estas imágenes acreditan la publicación de la documentación interactiva en la instancia desplegada; no muestran respuestas reales de los endpoints ni prueban persistencia.
 
-![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](assets/images/chapter5/sprint3-swagger-endpoints.png)
+![Endpoints de RoadWatch OS visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-endpoints.png)
 
 *Figura: documentación OpenAPI publicada en Railway con rutas de mediciones y alertas ambientales.*
 
-![Esquemas de recursos visibles en Swagger UI desplegado](assets/images/chapter5/sprint3-swagger-schemas.png)
+![Esquemas de recursos visibles en Swagger UI desplegado](../assets/images/chapter5/sprint3-swagger-schemas.png)
 
 *Figura: esquemas de recursos de Project Management y otros contextos en Swagger UI.*
 
 ---
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
-<a id="5-2-3-7-software-deployment-evidence-for-sprint-review"></a>
 
-Las capturas del 2026-11-11 documentan la preparación y el despliegue del backend en el proyecto `bubbly-kindness` de Railway, entorno `production`. La primera muestra la pantalla de selección de un repositorio de GitHub; en ese momento la búsqueda aún no devolvía repositorios. Las siguientes muestran el servicio `RoadWatch-OS-Backend` en construcción, la incorporación del servicio MySQL con el volumen `mysql-volume` y su inicialización.
+Las capturas disponibles documentan la selección del repositorio en Railway y el estado posterior de los servicios en el proyecto `bubbly-kindness`, entorno `production`. La pantalla de selección muestra los repositorios disponibles, incluido `RoadWatch-OS-Backend`. No se cuenta con capturas del proceso de construcción del backend ni de la inicialización de MySQL, por lo que no se atribuyen esos estados a las imágenes siguientes.
 
-![Selección inicial de repositorio en Railway](assets/images/chapter5/sprint3-railway-github-selection.png)
+![Selección de repositorio en Railway](../assets/images/chapter5/sprint3-railway-github-selection.png)
 
-*Figura: pantalla inicial para seleccionar un repositorio de GitHub en Railway.*
+*Figura: repositorios visibles para seleccionar el código fuente en Railway.*
 
-![Backend en proceso de construcción en Railway](assets/images/chapter5/sprint3-railway-backend-building.png)
+En la captura de servicios, **RoadWatch-OS-Backend y MySQL aparecen `Online`**. La vista de MySQL muestra un despliegue `mysql:8` activo y el mensaje `Deployment successful`. Esto acredita el estado visible en el panel al momento de la captura; no demuestra por sí solo que un endpoint haya leído o escrito datos en MySQL.
 
-*Figura: servicio RoadWatch-OS-Backend en estado Online mientras Railway muestra Building.*
+![Backend y MySQL en línea en Railway](../assets/images/chapter5/sprint3-railway-services-online.png)
 
-![Servicio MySQL inicializándose en Railway](assets/images/chapter5/sprint3-railway-mysql-initializing.png)
-
-*Figura: incorporación de MySQL y del volumen mysql-volume durante la inicialización.*
-
-En la captura final, **RoadWatch-OS-Backend y MySQL aparecen `Online`** y Railway muestra el aviso `Restart successful`. La imagen respalda que los dos servicios estaban activos en el panel en ese momento. El aviso confirma que se reinició el despliegue; por sí solo no demuestra que los endpoints respondan ni que el backend haya completado una operación de lectura o escritura en MySQL.
-
-![Backend y MySQL en línea tras reinicio en Railway](assets/images/chapter5/sprint3-railway-services-online.png)
-
-*Figura: ambos servicios en línea en Railway después de un reinicio exitoso.*
+*Figura: ambos servicios en línea y despliegue activo de MySQL en Railway.*
 
 La evidencia visual del despliegue queda incorporada al Sprint Review. Las nuevas capturas muestran la instancia MySQL activa, tablas creadas y actividad de recursos; su alcance se explica a continuación. La apertura de Swagger UI en la URL pública de Railway se documenta en la sección anterior. Para acreditar el funcionamiento de la API y su persistencia aún se requiere identificar el commit desplegado y registrar una prueba REST exitosa que lea o escriba datos en MySQL.
 
 Las capturas posteriores de Railway muestran el despliegue `mysql:8` con estado `ACTIVE` y el mensaje `Deployment successful`. En la vista de datos se observan tablas de varios Bounded Contexts, entre ellas `users`, `roles`, `plans`, `subscriptions`, `projects`, `monitoring_points`, `evidences` y `audit_reports`. Esto acredita que la instancia MySQL está disponible y que existen estructuras de persistencia; la imagen no permite verificar el contenido de las filas ni identificar qué versión del backend creó cada tabla.
 
-![Despliegue activo de MySQL en Railway](assets/images/chapter5/sprint3-railway-mysql-deployment.png)
+![Despliegue activo de MySQL en Railway](../assets/images/chapter5/sprint3-railway-mysql-deployment.png)
 
 *Figura: servicio MySQL activo y despliegue exitoso en Railway.*
 
-![Tablas de RoadWatch OS visibles en MySQL](assets/images/chapter5/sprint3-railway-mysql-tables.png)
+![Tablas de RoadWatch OS visibles en MySQL](../assets/images/chapter5/sprint3-railway-mysql-tables.png)
 
 *Figura: tablas de varios Bounded Contexts visibles en la vista de datos de MySQL.*
 
 El panel de métricas registra consumo de memoria y actividad de red de MySQL en el intervalo mostrado. No permite atribuir esa actividad a una petición concreta del backend ni demostrar una operación REST exitosa. La captura de variables de Railway proporcionada por el equipo presenta valores ocultos; no se incorpora al repositorio para evitar publicar información de configuración.
 
-![Métricas de MySQL en Railway](assets/images/chapter5/sprint3-railway-mysql-metrics.png)
+![Métricas de MySQL en Railway](../assets/images/chapter5/sprint3-railway-mysql-metrics.png)
 
 *Figura: métricas de recursos y tráfico del servicio MySQL durante el intervalo observado.*
 
 ---
 
 #### 5.2.3.8. Team Collaboration Insights during Sprint
-<a id="5-2-3-8-team-collaboration-insights-during-sprint"></a>
 
 El backend se desarrolló en ramas por Bounded Context y se integró en `develop` mediante cinco merges registrados entre el 10 y el 11 de noviembre de 2026. La distribución siguiente se basa en la autoría de los commits representativos de la sección 5.2.3.4 y en el historial de integración de la sección 5.2.3.5. Describe contribuciones verificables en Git; no atribuye reuniones, revisiones o acuerdos que no estén documentados.
 
@@ -3580,19 +3644,19 @@ El trabajo por contexto permitió integrar módulos con responsabilidades separa
 
 Las capturas de **GitHub Insights → Contributors** complementan la autoría de commits con una vista de actividad en cuatro repositorios. En el backend, la gráfica corresponde a `develop` y muestra cinco contribuidores visibles: `tipaso07` (64 commits), `SebasthianCH` (23), `pancorboitalo-design` (15), `whcamm` (11) y `PieroMchang` (4). En el frontend, también sobre `develop`, se observan `tipaso07` (79), `whcamm` (7), `pancorboitalo-design` (3) y `SebasthianCH` (1). La captura del Landing Page presenta cuatro contribuidores visibles: `tipaso07` (43), `SebasthianCH` (7), `whcamm` (4) y `pancorboitalo-design` (4). La del reporte corresponde a `main` y muestra `tipaso07` (87), `pancorboitalo-design` (63), `PieroMchang` (21), `whcamm` (13) y `SebasthianCH` (10).
 
-![GitHub Insights de contribuidores del backend](assets/images/chapter5/sprint3-insights-backend.png)
+![GitHub Insights de contribuidores del backend](../assets/images/chapter5/sprint3-insights-backend.png)
 
 *Figura: contribuciones al backend mostradas por GitHub Insights para la rama develop.*
 
-![GitHub Insights de contribuidores del frontend](assets/images/chapter5/sprint3-insights-frontend.png)
+![GitHub Insights de contribuidores del frontend](../assets/images/chapter5/sprint3-insights-frontend.png)
 
 *Figura: contribuciones al frontend mostradas por GitHub Insights para la rama develop.*
 
-![GitHub Insights de contribuidores del Landing Page](assets/images/chapter5/sprint3-insights-landingpage.png)
+![GitHub Insights de contribuidores del Landing Page](../assets/images/chapter5/sprint3-insights-landingpage.png)
 
 *Figura: contribuciones al repositorio del Landing Page mostradas por GitHub Insights.*
 
-![GitHub Insights de contribuidores del reporte](assets/images/chapter5/sprint3-insights-report.png)
+![GitHub Insights de contribuidores del reporte](../assets/images/chapter5/sprint3-insights-report.png)
 
 *Figura: contribuciones al reporte mostradas por GitHub Insights para la rama main.*
 
@@ -3600,13 +3664,285 @@ Las cuatro vistas utilizan el filtro `Last 3 months`, la métrica `Commits` y ex
 
 ---
 
-## 5.3. Validation Interviews
-<a id="5-3-validation-interviews"></a>
+### 5.2.4. Sprint 4
+<a id="5-2-4-sprint-4"></a>
 
-En esta sección se documenta el diseño de las entrevistas de validación de RoadWatch OS y se preparan los registros para los dos segmentos objetivo. Las respuestas, observaciones y evidencias se completarán a partir de las entrevistas realizadas; las tablas siguientes no representan resultados todavía.
+#### 5.2.4.1. Sprint Planning 4
+<a id="5-2-4-1-sprint-planning-4"></a>
+
+La etapa de consolidación de RoadWatch OS para TB2 se sustenta en el trabajo colaborativo realizado por el equipo VíaNexo durante los sprints anteriores. Sobre la Landing Page, la aplicación web y los servicios REST desarrollados previamente, esta iteración busca fortalecer la mantenibilidad, la consistencia arquitectónica, la confiabilidad de los componentes y la preparación de la entrega final.
+
+Las mejoras técnicas registradas comprenden la refactorización de vistas documentales y de reportes, la centralización de la configuración HTTP, la diferenciación de errores de autenticación, la optimización de consultas de mediciones ambientales, la extracción de ensambladores de comandos, la documentación OpenAPI y la ampliación de las pruebas automatizadas. Estas actividades complementan el desarrollo funcional de los siete *Bounded Contexts*.
+
+| Sprint # | Sprint 4 |
+|:---|:---|
+| **Sprint Planning Background** | |
+| Date, Time and Location | Sin acta o registro verificable de la reunión de Sprint Planning 4. |
+| Prepared By | Coordinación documental: Pancorbo Amorós, Italo Raul (estimación de Story Points registrada en el informe); la preparación de la reunión no está acreditada. |
+| Attendees | Participación técnica documentada de los cinco integrantes en el ciclo; no equivale a una lista de asistencia a la reunión. |
+| Sprint 3 Review Summary | Se integraron los servicios del backend en `develop`, se documentaron los contratos REST y se registraron evidencias del despliegue de Railway con MySQL. Las entrevistas de validación aportaron oportunidades de mejora para ambos segmentos objetivo. |
+| Sprint 3 Retrospective Summary | Como oportunidades para la siguiente iteración se identifican la reducción de duplicaciones, la consistencia de las capas de presentación y servicios, la ampliación de pruebas y la comprobación de la integración funcional. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Consolidar RoadWatch OS para la entrega final, fortaleciendo la calidad del software y la trazabilidad de los resultados mediante mejoras de mantenibilidad, contratos de servicios más claros y pruebas automatizadas. La aceptación del incremento contempla la revisión de los cambios, su integración y la verificación de los escenarios prioritarios en los entornos de operación. |
+| Velocity Reference | 32 Story Points comprometidos en Sprint 2; no se dispone de una velocidad confirmada para Sprint 3. Se utiliza solo como referencia histórica. |
+| Sum of Story Points | **22 Story Points propuestos** para las diez tareas técnicas del Sprint 4, sujetos a validación del equipo. |
+
+---
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+<a id="5-2-4-2-aspect-leaders-and-collaborators"></a>
+
+La consolidación de los productos se apoya en los conocimientos y responsabilidades desarrollados por los integrantes de VíaNexo. Los aspectos de trabajo se organizan por los siete *Bounded Contexts* y la integración transversal, conservando como referencia la distribución técnica registrada en el Sprint 3. El conocimiento de los componentes existentes permite orientar la revisión de las mejoras y mantener la coherencia entre sus contratos, reglas de negocio y vistas de usuario.
+
+La siguiente *Leadership-and-Collaboration Matrix* (LACX) relaciona las responsabilidades documentadas en Sprint 3 con las mejoras técnicas del Sprint 4. Las letras indican el contexto de liderazgo o colaboración observado en el informe; no acreditan una asignación formal aprobada en una reunión.
+
+| Team Member | GitHub Username | Identity & Access | Subscription Mgmt | Project Mgmt | Environmental Monitoring | Incident & Mitigation | Document & Evidence | Reports & Compliance | Integración |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Cabrera Sotelo, Camila Celeste | `whcamm` | C | C | | | L | | | C |
+| Conde Huashuayo, Sebasthian Alex | `SebasthianCH` | | | | | | L | L | |
+| Diaz De La Cruz, Sebastian Gabriel | `tipaso07` | L | L | C | C | C | C | C | L |
+| Montes Chang, Piero Francisco | `PieroMchang` | C | | | L | C | C | C | C |
+| Pancorbo Amorós, Italo Raul | `pancorboitalo-design` |C | | L | |C | | | C|
+
+*L = referente principal del contexto según el trabajo documentado | C = colaboración documentada o participación transversal descrita en el informe.*
+
+El trabajo sobre autenticación, documentación, reportes e incidencias conserva los contratos y la lógica de los módulos construidos por sus responsables originales. Las mejoras transversales se presentan para su revisión por los referentes de cada contexto, de modo que la evolución del producto mantenga una responsabilidad compartida y una comunicación clara entre los integrantes.
+
+---
+
+#### 5.2.4.3. Sprint Backlog 4
+<a id="5-2-4-3-sprint-backlog-4"></a>
+
+El Sprint Backlog reúne las mejoras técnicas y las actividades de cierre de TB2. Las tareas se organizan por ámbito funcional y se relacionan con las *User Stories* del Product Backlog. Las horas y Story Points son estimaciones referenciales de esfuerzo, no horas ejecutadas. Los responsables se asignan según la matriz anterior y los aportes descritos en el resto del informe; los estados de la tabla corresponden al corte de preparación y se aclara después su integración.
+
+> **URL del Board en Trello (Sprint 4):** https://trello.com/b/0N7SVZJz
+
+La captura del tablero **Sprint Backlog - RoadWatch** muestra cuatro listas: `To do`, `In process`, `To review` y `Done`. En el momento de la captura, las tres primeras tienen 0 tarjetas y `Done` tiene 10. Se observan las historias US54 / US56, US45, US15 / US44 / US50, US01, US21, US49, US11, US25, US27 y US28, que corresponden a las *User Stories* vinculadas a las tareas T01–T10 de la tabla siguiente.
+
+![Tablero Trello del Sprint Backlog 4](../assets/images/chapter5/sprint4-trello-backlog.png)
+
+*Figura: diez historias del Sprint 4 en Done y ninguna tarjeta en las otras listas del tablero.*
+
+La captura no muestra responsables, estimaciones ni fechas de movimiento de las tarjetas; los nombres y horas de la tabla son atribuciones y estimaciones inferidas del trabajo documentado. `Done` se interpreta como el estado asignado en Trello al momento de la captura.
+
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Story Points propuestos** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|:---|:---|:---|:---|:---|---:|---:|:---|:---|
+| US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| — | Configuración HTTP transversal | T02 | Centralizar la URL base de la API | Incorporar `API_BASE_URL` y actualizar las referencias de los diez adaptadores o servicios HTTP. | 1 | 1 | Diaz De La Cruz, Sebastian; Montes Chang, Piero | To Review |
+| US45 | Reporte de Auditoría por Proyecto | T03 | Refactorización de reportes de auditoría | Retirar navegación heredada, estilos redundantes y duplicaciones de layout sin modificar los flujos existentes. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US15 / US44 / US50 | Cumplimiento y KPIs ambientales | T04 | Refactorización del resumen de cumplimiento | Simplificar la estructura y estilos conservando los indicadores, filtros y acciones. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US01 | Autenticación | T05 | Pruebas de AuthHttpAdapter | Verificar solicitudes HTTP, mapeo de usuario y token, roles y propagación de errores mediante once pruebas. | 2 | 2 | Diaz De La Cruz, Sebastian; Cabrera Sotelo, Camila | To Review |
+| US01 / US21 | Autenticación / Login Minimalista | T06 | Manejo de errores y pruebas de AuthStore | Diferenciar mensajes por estado HTTP y etapa del proceso de autenticación; incorporar catorce pruebas. | 3 | 3 | Diaz De La Cruz, Sebastian; Cabrera Sotelo, Camila | To Review |
+| US49 | Seguimiento de Indicadores por Proyecto | T07 | Optimizar consultas de mediciones | Eliminar la invocación redundante al servicio de consulta en solicitudes filtradas e incorporar seis pruebas. | 2 | 2 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | To Review |
+| US11 | Tablero Kanban de Incidencias | T08 | Extraer Command Assemblers | Delegar la transformación de recursos de estado y severidad a dos ensambladores e incorporar seis pruebas. | 2 | 2 | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | To Review |
+| US25 | Swagger / Documentación | T09 | Mejorar contratos OpenAPI | Documentar cinco controladores, diecinueve endpoints y tres operaciones de descarga binaria. | 3 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US27 / US28 | Endpoint de Registro de Indicador / Motor de Comparación Normativa | T10 | Pruebas del servicio de mediciones | Incorporar siete pruebas sobre límites, clasificación, alertas, eventos y fallos de persistencia. | 3 | 3 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | To Review |
+
+**Estimación propuesta del Sprint 4: 22 Story Points para diez tareas técnicas.** Los puntos reflejan el esfuerzo relativo de las mejoras incrementales de este sprint y requieren validación del equipo; no equivalen a las estimaciones originales de las User Stories vinculadas ni deben sumarse a ellas. **Esfuerzo estimado: 21 horas-persona.** Las horas son referenciales y no corresponden a horas trabajadas registradas. El estado *To Review* conserva el corte inicial del backlog. Los Pull Requests #22 del frontend y #1 del backend fueron integrados en `develop` el 29/11/2026, como se documenta en 5.2.4.4; esa integración no demuestra por sí sola la aceptación funcional en producción.
+
+**Actividades de cierre propuestas para la coordinación grupal:**
+
+| Work-item | Resultado esperado | Estado de referencia |
+|:---|:---|:---|
+| Revisión de cambios y contratos por Bounded Context | Pull Requests revisados, observaciones atendidas y decisión de integración registrada. | To Do |
+| Validación de autenticación e integración de servicios | Evidencia de ejecución de los flujos principales con los entornos y datos de prueba autorizados. | To Do |
+| Seguimiento de los hallazgos de validación | Vincular las mejoras comprobadas y las oportunidades restantes con el Product Backlog. | To Do |
+| Consolidación de evidencias y documentación final | Informe, registro de versiones, Student Outcome, anexos y analíticas de colaboración coherentes. | In Process |
+| Release Review | Verificar las versiones desplegadas, registrar las evidencias funcionales y consolidar los materiales audiovisuales. | To Do |
+
+Las actividades de cierre se gestionarán mediante el tablero del Sprint.
+
+---
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+<a id="5-2-4-4-development-evidence-for-sprint-review"></a>
+
+La evolución técnica se realizó sobre los productos construidos durante los sprints anteriores, preservando las convenciones de *GitFlow*, *Conventional Commits* y la separación por *Bounded Contexts*. La muestra de desarrollo examinada para este corte comprende seis commits del frontend y cuatro del backend publicados el 29 de noviembre de 2026, agrupados en dos ramas de trabajo y presentados mediante Pull Requests hacia `develop`.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [5839522](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/5839522) | `refactor(documents): remove redundant styles and legacy navigation` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [9015fa4](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/9015fa4) | `refactor(shared): centralize and update backend API base URL` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [0ec26a7](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/0ec26a7) | `refactor(reports): remove redundant styles and legacy navigation from audit report` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [a71654f](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/a71654f) | `refactor(reports): remove redundant styles and legacy navigation from compliance summary` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [fea5513](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/fea5513) | `test(auth): add unit tests for AuthHttpAdapter` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [3a61271](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/3a61271) | `fix(auth): differentiate login error messages by HTTP status and stage` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [9ee1de0](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/9ee1de0) | `perf(monitoring): avoid redundant get-all query when filtering measurements` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [473e2bc](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/473e2bc) | `refactor(incidents): extract status and severity command assemblers` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [1c56dfb](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/1c56dfb) | `docs(api): improve OpenAPI annotations for evidence and reports controllers` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [dfbb88f](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/dfbb88f) | `test(monitoring): add unit tests for EnvironmentalMeasurementCommandServiceImpl` | — | 2026-11-29 |
+
+Los enlaces permiten consultar el detalle de cada cambio en GitHub.
+
+**Pull Requests de referencia:**
+
+- Backend: [Improve backend architecture, query performance, API documentation and unit tests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1).
+- Frontend: rama [`ft-ui-ux-improvements`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/tree/ft-ui-ux-improvements); Pull Request hacia `develop` creado según el registro de trabajo.
+
+**Estado de los Pull Requests:** ambos fueron aceptados e integrados en `develop` el 29 de noviembre de 2026.
+
+| Repository | Pull Request | Branch | Estado | Integrado por | Fecha de integración |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | [#22 Improve frontend maintainability, UI structure and authentication reliability](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22) | `ft-ui-ux-improvements` → `develop` | Merged | `pancorboitalo-design` | 2026-11-29 |
+| RoadWatch-OS-Backend | [#1 Improve backend architecture, query performance, API documentation and unit tests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1) | `ft-backend-improvements` → `develop` | Merged | `pancorboitalo-design` | 2026-11-29 |
+
+**Commits adicionales en el frontend:** además de la muestra anterior, el historial de `develop` en `RoadWatch-OS-Frontend` registra nuevos commits de Diaz De La Cruz, Sebastian Gabriel (`tipaso07`), Pancorbo Amorós, Italo Raul (`pancorboitalo-design`) y Montes Chang, Piero Francisco (`PieroMchang`). Se excluyen los commits de merge.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [4809b9d](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/4809b9d) | `style(auth): normalize auth store and unit test formatting` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [72b987a](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/72b987a) | `fix(auth): restore role permissions and update backend url` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [b663b3e](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/b663b3e) | `feat(auth): persist active session` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [96acb98](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/96acb98) | `feat(operations): add project and mitigation workflows` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [5e2de4a](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/5e2de4a) | `fix(frontend): mostrar nombres de puntos de monitoreo en mediciones y alertas` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [4952a30](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/4952a30) | `fix(frontend): display monitoring point names in measurements and alerts` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [e140e5c](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/e140e5c) | `fix(audit): filter documents by project and enable review downloads` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [692c120](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/692c120) | `fix(incidents): display newly registered mitigation actions` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [fe3641d](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/fe3641d) | `fix(evidence): enable downloads from evidence library` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [93470b8](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/93470b8) | `feat(projects): add monitoring point registration` | — | 2026-11-29 |
+
+El commit `4809b9d` forma parte de la rama del Pull Request #22. Los demás se registran después de su integración en `develop` y amplían los flujos de autenticación, proyectos, incidencias, auditoría y evidencias. En el backend no se registran commits posteriores a la integración del Pull Request #1 al corte examinado.
+
+![Pull Request del backend](../assets/images/chapter5/tb2-backend-pr.png)
+
+*Pull Request del backend hacia develop.*
+
+![Pull Request del frontend](../assets/images/chapter5/tb2-frontend-pr.png)
+
+*Pull Request del frontend hacia develop.*
+
+---
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+<a id="5-2-4-5-execution-evidence-for-sprint-review"></a>
+
+La verificación técnica de las ramas examinadas se realizó mediante compilación local y pruebas automatizadas aisladas. Los resultados complementan las evidencias de implementación y permiten identificar el alcance de las comprobaciones previas a la integración.
+
+##### Frontend Web Application
+
+| Aspecto verificado | Resultado | Alcance |
+|:---|:---|:---|
+| Compilación Angular | Exitosa, incluida la verificación posterior al formateo de los archivos de autenticación. | Verificación de plantillas, tipado y presupuestos de compilación. |
+| Pruebas automatizadas | 26 superadas: 25 nuevas y una preexistente. | Once pruebas de `AuthHttpAdapter` y catorce de `AuthStore`; no sustituyen una prueba de autenticación contra el backend real. |
+| Refactorización de vistas | Reducción neta de 928 líneas en tres vistas. | Eliminación de estructura y estilos redundantes sin incorporar nuevas funcionalidades de usuario. |
+
+| Chunk | Antes (kB) | Después (kB) |
+|:---|---:|---:|
+| Normative documents | 31.09 | 24.48 |
+| Audit report | 18.13 | 10.46 |
+| Compliance summary | 17.91 | 12.28 |
+| **Total de los tres chunks** | **67.13** | **47.22** |
+
+La reducción conjunta fue de aproximadamente **29.7 %**, calculada sobre los tres chunks indicados, no sobre el bundle completo ni sobre el tiempo de carga en producción. La validación visual de las vistas refactorizadas debe complementar estos resultados.
+
+![Pruebas automatizadas del frontend](../assets/images/chapter5/tb2-frontend-tests.png)
+
+*Ejecución de las 26 pruebas automatizadas del frontend.*
+
+![Compilación Angular del frontend](../assets/images/chapter5/tb2-frontend-build.png)
+
+*Compilación de producción y tamaños de los chunks de la aplicación web.*
+
+##### RESTful API
+
+| Aspecto verificado | Resultado | Alcance |
+|:---|:---|:---|
+| Compilación Java 17 | 325 archivos de producción compilados satisfactoriamente. | Maven Wrapper, sin iniciar el contexto completo de Spring. |
+| Pruebas seleccionadas | 29 superadas, cero fallos, errores u omitidas; 19 nuevas. | Seis de consultas de mediciones, seis de ensambladores y controlador de incidencias, siete del servicio de mediciones y diez preexistentes. |
+| Optimización de consultas | Dos a una invocación del servicio de consulta en solicitudes filtradas válidas. | Verificada mediante Mockito; no corresponde a una medición de latencia o número de sentencias SQL en producción. |
+
+En conjunto, las dos ejecuciones registraron 55 pruebas superadas, de las cuales 44 fueron incorporadas en esta muestra de mejoras. No se obtuvo una medición porcentual de cobertura ni se ejecutó la suite completa del backend. Las pruebas aisladas tampoco acreditan transacciones reales de MySQL o la integración de todos los servicios.
+
+La conexión de autenticación desde el frontend local presentó incidencias de CORS y una solicitud de acceso con credenciales de prueba recibió HTTP 401. Se mejoró la distinción entre mensajes de error, pero el acceso real de extremo a extremo continúa siendo una comprobación de integración por realizar.
+
+![Pruebas seleccionadas del backend](../assets/images/chapter5/tb2-backend-tests.png)
+
+*Ejecución de las 29 pruebas seleccionadas del backend mediante Maven.*
+
+---
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+<a id="5-2-4-6-services-documentation-evidence-for-sprint-review"></a>
+
+Como complemento a los servicios REST implementados en el Sprint 3, se ampliaron las anotaciones OpenAPI de los contextos *Document & Evidence Management* y *Reports & Compliance Management*. El commit `1c56dfb` incorpora agrupaciones de operaciones, descripciones de endpoints, respuestas HTTP y esquemas de descarga, conservando las rutas, firmas y lógica de negocio existentes.
+
+| Bounded Context | Controlador | Endpoints | Documentación incorporada |
+|:---|:---|---:|:---|
+| Document & Evidence | `EvidenceController` | 4 | Operaciones de consulta y subida; descarga binaria con tipo de contenido dinámico, representado en OpenAPI mediante `*/*`. |
+| Document & Evidence | `NormativeDocumentController` | 5 | Consulta, creación y versionado de documentos; descarga `application/octet-stream`; esquema de errores de validación. |
+| Document & Evidence | `RequiredDocumentController` | 2 | Consulta y creación de requisitos documentales; esquema de errores de validación. |
+| Reports & Compliance | `ComplianceController` | 3 | Descripciones de resumen de cumplimiento, KPIs y consulta por proyecto. |
+| Reports & Compliance | `ReportController` | 5 | Consulta, generación y emisión de reportes; descarga `application/pdf`; documentación de validación y respuestas sin cuerpo cuando corresponde. |
+| **Total** | **5 controladores** | **19** | **3 operaciones de descarga binaria** |
+
+La mejora fue comprobada mediante revisión del código y compilación satisfactoria de la rama de backend. El documento OpenAPI generado y su representación en Swagger UI deben verificarse al integrar los cambios. La documentación no modifica el comportamiento de los endpoints ni resuelve por sí misma la configuración de HTTP/HTTPS del entorno desplegado.
+
+![Documentación OpenAPI en el código fuente](../assets/images/chapter5/tb2-openapi-evidence.png)
+
+*Evidencia de las mejoras en las anotaciones OpenAPI de los controladores REST.*
+
+---
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+<a id="5-2-4-7-software-deployment-evidence-for-sprint-review"></a>
+
+RoadWatch OS cuenta con Landing Page en GitHub Pages, aplicación web en Vercel y backend en Railway. Los Pull Requests [#22 del frontend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22) y [#1 del backend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1) fueron integrados en `develop` el 29/11/2026, según el registro de la sección 5.2.4.4. Los HEAD de referencia consultados en `origin/develop` el 30/11/2026 son `14667f` (frontend) y `14a05fd` (backend); estos identifican el estado de las ramas, no los commits efectivamente desplegados.
+
+El frontend centralizó la URL base del backend en `src/app/shared/config/api.config.ts`, utilizando el hostname de Railway comunicado al equipo. Esta modificación facilita la actualización de la configuración HTTP desde un único punto, sin acreditar por sí misma la conectividad funcional.
+
+- Backend público: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/>.
+- Swagger UI abierto el 30/11/2026: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html>. La configuración del código declara `/swagger-ui/index.html`; en la instancia pública esa ruta redirigió a la URL anterior, que mostró «RoadWatch OS API». Por eso se conserva el destino que realmente abrió la interfaz.
+- Frontend público: <https://roadwatch-os-frontend.vercel.app/auth/login>; la página de acceso abrió el 30/11/2026.
+- Prueba REST pública del 30/11/2026: `GET https://roadwatch-os-backend-production-d328ef14.up.railway.app/api/v1/plans` respondió con un arreglo JSON de tres planes: BASE, PROFESSIONAL y ENTERPRISE. Esta lectura confirma que el endpoint responde; no identifica por sí sola el origen MySQL de esos datos.
+
+La matriz de despliegue final aportada por el equipo identifica las siguientes plataformas, ramas declaradas y SHA. Los tres identificadores se resolvieron en los repositorios locales; la correspondencia exacta entre cada commit y el artefacto servido por la URL pública depende del registro de despliegue de cada plataforma.
+
+| Componente | Plataforma | Rama declarada para producción | SHA indicado | Contraste con el repositorio local |
+|:---|:---|:---|:---|:---|
+| Landing Page | GitHub Pages | `main` | [`7054134`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage/commit/7054134) | `705413497e8e850a6567d50a36cd3fefb74246eb` aparece en `origin/develop`, pero no en `origin/main` local; corresponde a `Add features-layout class for grid layout`. Verificar la rama publicada en Pages. |
+| Frontend Web Application | Vercel | `main` | [`b5d9257`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/b5d9257) | `b5d9257d61cf9c8bb8f4401e8716909dab130585` está en `origin/main` y corresponde a `merge: release frontend to main`. |
+| RESTful API | Railway | `main` | [`4ddf5fb`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/4ddf5fb) | `4ddf5fbf49a5bba1e61dcae617619648f12eddb4` está en `origin/main` y corresponde a `merge: release backend to main`. |
+| MySQL | Railway, mismo proyecto del backend | No aplica | No aplica | Las capturas anteriores muestran el servicio y sus tablas; falta contrastar una operación REST con los registros persistidos. |
+
+La captura aportada indica los SHA abreviados de Vercel y Railway; el identificador de Landing Page fue proporcionado aparte por el equipo. Aún faltan una captura de Swagger de esta versión y el registro reproducible de una lectura o escritura REST contrastada con MySQL. Los HEAD de `develop` y las capturas históricas de Sprint 3 no sustituyen esas pruebas.
+
+---
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+<a id="5-2-4-8-team-collaboration-insights-during-sprint"></a>
+
+La colaboración del equipo se sustenta en la construcción progresiva de los módulos del producto y en su evolución mediante ramas de trabajo, control de versiones y revisión de cambios. Las mejoras de esta iteración se apoyan en componentes cuya implementación y diseño fueron distribuidos entre los integrantes durante los sprints anteriores.
+
+| Miembro del equipo | Base de contribución documentada en el ciclo de desarrollo | Relación con la consolidación del producto |
+|:---|:---|:---|
+| Cabrera Sotelo, Camila Celeste | Diseño UX/UI y frontend de Identity & Access y Subscription; servicios de Incident & Mitigation y documentación de componentes. | Los contratos y modelos de autenticación e incidencias constituyen la base sobre la que se incorporan las pruebas y los ensambladores. |
+| Conde Huashuayo, Sebasthian Alex | Frontend de Project Management; backend de Document & Evidence y Reports & Compliance; documentación del Event Storming. | Los servicios y contratos documentales y de reportes permiten ampliar la documentación OpenAPI sin alterar sus responsabilidades. |
+| Diaz De La Cruz, Sebastian Gabriel | Frontend de Document & Evidence y Reports & Compliance, App Shell compartido, servicios de autenticación y suscripciones e integración del backend. | La estructura compartida y los servicios existentes sustentan la refactorización de vistas, la centralización HTTP y las pruebas de autenticación. |
+| Montes Chang, Piero Francisco | Environmental Monitoring y documentación de modelos y diagramas; apoyo técnico transversal. | Las pruebas de consultas, umbrales, alertas y eventos complementan las funcionalidades de monitoreo, junto con las mejoras de mantenibilidad y documentación de otros contextos. |
+| Pancorbo Amorós, Italo Raul | Frontend de Incident & Mitigation, backend de Project Management y documentación de requisitos y alcance del MVP. | Los flujos de incidencias, proyectos y puntos de monitoreo aportan el contexto funcional para revisar la consistencia de las mejoras de servicios y los escenarios de integración. |
+
+La colaboración se complementa con las actividades de diseño, análisis de requisitos, validación con usuarios, documentación y coordinación de los productos, registradas a lo largo del ciclo de desarrollo.
+
+Para TB2, el [historial de commits del informe](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commits/develop/) y las [analíticas de colaboradores](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/graphs/contributors) permiten revisar la actividad documental. La muestra de commits sin merges desde el 25/11/2026 identifica los siguientes aportes; no representa todas las tareas del equipo ni reemplaza las contribuciones de los repositorios de producto.
+
+| Integrante | Evidencia del informe en TB2 |
+|:---|:---|
+| Camila Cabrera | [Sprint 4, tablero y Pull Requests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/6b30f97); actualización de enlaces y registro de versiones. |
+| Italo Pancorbo | [Story points del Sprint 4](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/cecd912) y [Student Outcome TB2](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/0d160e0). |
+| Piero Montes | [Auditoría técnica del informe](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/14e9ddd), evaluación heurística y documentación de arquitectura. |
+| Sebastian Gabriel Diaz | [Enlaces de exposiciones en el Anexo C](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/883dc08). |
+| Sebasthian Conde | Sin commit individual identificado en esta muestra del informe; sus responsabilidades de producto se describen en la tabla anterior. |
+
+Para completar la evidencia gráfica de colaboración de TB2 se requieren capturas auténticas de GitHub Insights y del historial de commits del informe; las imágenes de Sprint 3 no se presentan como capturas de TB2.
+
+---
+
+
+## 5.3. Validation Interviews
+
+Esta sección reúne el diseño, las respuestas y los hallazgos de las entrevistas de validación realizadas con representantes de los dos segmentos objetivo. Las tablas y evidencias que siguen registran resultados observados en esas sesiones y permiten relacionar los hallazgos con las mejoras propuestas para RoadWatch OS.
 
 ### 5.3.1. Diseño de Entrevistas
-<a id="5-3-1-diseno-de-entrevistas"></a>
 
 Las entrevistas de validación tienen como objetivo evaluar la experiencia de uso de RoadWatch OS mediante la interacción de representantes de los dos segmentos objetivo con el Landing Page y la aplicación web.
 
@@ -3776,7 +4112,6 @@ Las sesiones incluirán tareas de validación, preguntas principales y preguntas
 24. ¿Consideras que RoadWatch OS podría facilitar las actividades de supervisión ambiental? ¿Por qué?
 
 ### 5.3.2. Registro de Entrevistas
-<a id="5-3-2-registro-de-entrevistas"></a>
 
 La primera ficha del Segmento 1 se completó con la grabación de validación del 13 de noviembre de 2026 y con los datos del mismo participante consignados en la entrevista #1 del Segmento 1 del capítulo 2. La navegación de la aplicación fue guiada por el entrevistador; las valoraciones y sugerencias que se atribuyen al participante provienen de sus respuestas. La segunda ficha se completó con el video de validación del Segmento 2; los datos personales que no aparecen en la grabación se dejan expresamente sin confirmar.
 
@@ -3794,8 +4129,8 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Aplicaciones o herramientas usadas</b></td><td>MS Project y Primavera para planificar y organizar proyectos; correo electrónico para gestiones formales y WhatsApp para consultas rápidas, según la entrevista del capítulo 2.</td></tr>
 <tr><td><b>Motivación</b></td><td>Valora acceder rápidamente al estado de los proyectos, mediciones, alertas e incidencias. Durante la validación destacó la claridad del portafolio, la posibilidad de comparar proyectos en vista de lista o revisar uno en tarjetas, la lectura por colores de los estados ambientales y el acceso a evidencias e historial.</td></tr>
 <tr><td><b>Frustración</b></td><td>Pidió que cada incidencia muestre una causa u origen y una reseña breve antes de abrir todo el detalle o la evidencia. Señaló que los tipos de medición podrían ampliarse según las características de cada proyecto. Durante la demostración, la vista previa del reporte no se cargó; esto fue observado en la sesión y no se atribuye como una evaluación general del participante.</td></tr>
-<tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio <code>Grabación 2026-11-13 105754.mp4</code>. Se revisaron la Landing Page y las pantallas de proyectos, monitoreo, alertas, incidencias, evidencias, historial, documentos normativos, reportes y cumplimiento. Captura de la sesión durante la revisión del portafolio de proyectos:<br><img src="assets/images/chapter5/validation-interview-construction-01.png" alt="Entrevista de validación del Segmento 1 durante la revisión del portafolio de proyectos" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td>Ver grabación en OneDrive — https://1drv.ms/v/c/113B281D1AF386CE/IQCB0f8yxgWfQL5eUdYlqZ4UAQ2dNnxRUecP-YCOKLZu3Yk?e=eRa2tx.</td></tr>
+<tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio <code>Grabación 2026-11-13 105754.mp4</code>. Se revisaron la Landing Page y las pantallas de proyectos, monitoreo, alertas, incidencias, evidencias, historial, documentos normativos, reportes y cumplimiento. Captura de la sesión durante la revisión del dashboard de monitoreo ambiental:<br><img src="../assets/images/chapter5/validation-interview-construction-01.png" alt="Entrevista de validación del Segmento 1 durante la revisión del monitoreo ambiental" width="700"></td></tr>
+<tr><td><b>Enlace al video</b></td><td><a href="https://1drv.ms/v/c/113B281D1AF386CE/IQCB0f8yxgWfQL5eUdYlqZ4UAQ2dNnxRUecP-YCOKLZu3Yk?e=eRa2tx">Ver grabación en OneDrive</a>.</td></tr>
 <tr><td><b>Duración</b></td><td>23 min 48 s (duración del archivo).</td></tr>
 <tr><td><b>Resumen</b></td><td>El participante consideró clara la propuesta de la Landing Page y localizó el acceso a la aplicación. Priorizó las mediciones ambientales y las incidencias como funciones relevantes para su trabajo. En el portafolio valoró la información de estado, alertas e incidentes, así como las dos vistas para comparar o profundizar en proyectos. Encontró comprensibles los indicadores y filtros del monitoreo y las alertas, y útiles las evidencias descargables y el historial de mediciones. Como mejora concreta, recomendó mostrar el origen y una descripción breve de cada incidencia y permitir mediciones adicionales cuando el proyecto lo requiera. Al cierre describió la interfaz como clara y fácil de usar, y manifestó disposición a utilizarla.</td></tr>
 </table>
@@ -3810,8 +4145,8 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Aplicaciones o herramientas usadas</b></td><td>Dato no especificado en la transcripción; validó directamente la plataforma RoadWatch OS.</td></tr>
 <tr><td><b>Motivación</b></td><td>Valora tener la información ambiental centralizada en un solo lugar. Destacó la utilidad de la vista de lista para comparar proyectos rápidamente, el uso de filtros en el Centro de alertas para priorizar situaciones críticas y la vista de tablero (Kanban) para entender de un vistazo la etapa y estado de cada incidencia.</td></tr>
 <tr><td><b>Frustración / Oportunidad de mejora</b></td><td>Señaló que, además de mostrar el estado general o crítico, la plataforma debería indicar de forma más visible qué acción o siguientes pasos debe realizar el responsable tras detectar una alerta o una incidencia crítica.</td></tr>
-<tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio de la evaluación. Se revisaron la Landing Page, portafolio de proyectos, monitoreo ambiental, centro de alertas, incidencias, y evidencias y documentos.<br><br><img src="assets/images/chapter5/alexandraojeda.PNG" alt="Entrevista de validación con Alexandra Ojeda" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td>Ver grabación en SharePoint — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQBwKceYtUksQYnne1fwPT9AAdl9I2SEgCI_u-6XKf7DCCg?e=HSHvhS.</td></tr>
+<tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio de la evaluación. Se revisaron la Landing Page, portafolio de proyectos, monitoreo ambiental, centro de alertas, incidencias, y evidencias y documentos.<br><br><img src="../assets/images/chapter5/alexandraojeda.PNG" alt="Entrevista de validación con Alexandra Ojeda" width="700"></td></tr>
+<tr><td><b>Enlace al video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQBwKceYtUksQYnne1fwPT9AAdl9I2SEgCI_u-6XKf7DCCg?e=HSHvhS">Ver grabación en SharePoint</a>.</td></tr>
 <tr><td><b>Duración</b></td><td>Aprox. 3 a 5 minutos (tiempo objetivo establecido en la sesión).</td></tr>
 <tr><td><b>Resumen</b></td><td>La participante comprendió rápidamente el propósito de la Landing Page y el público objetivo. Durante la navegación, interactuó fluidamente con el portafolio, indicando su preferencia por la vista de lista para comparar datos. Identificó con éxito los estados de las mediciones y utilizó los filtros del Centro de alertas para aislar los casos críticos. Encontró muy clara la organización por columnas de las incidencias. Como mejora principal, propuso incluir recomendaciones de acción concretas frente a alertas de prioridad alta. Concluyó que RoadWatch OS es muy útil porque centraliza información que típicamente se encuentra dispersa entre reportes y encargados, facilitando enormemente el seguimiento y la toma de decisiones.</td></tr>
 </table>
@@ -3829,8 +4164,8 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Aplicaciones o herramientas usadas</b></td><td>No mencionó nombres de herramientas que utilice personalmente. Señaló la utilidad de consultar registros y documentos de respaldo sin depender de archivos enviados por separado.</td></tr>
 <tr><td><b>Motivación</b></td><td>Consideró útil centralizar información ambiental para revisar varios proyectos y preparar auditorías. Valoró la búsqueda del portafolio, la separación del historial por componente ambiental, la organización de documentos por hito de auditoría y el resumen de cumplimiento para decidir dónde concentrar la revisión.</td></tr>
 <tr><td><b>Frustración</b></td><td>Pidió mostrar unidades y límites de referencia junto a las mediciones; un historial de acciones de incidencias con fechas, responsables y distinción entre medidas propuestas y ejecutadas; la versión vigente y las observaciones de cada documento; un resumen previo al generar el expediente; y accesos desde los indicadores de cumplimiento hasta los pendientes y documentos que explican cada resultado.</td></tr>
-<tr><td><b>Evidencia de la entrevista</b></td><td>Video <code>Video Project 1.mp4</code> y captura proporcionada de la sesión durante la revisión del portafolio de proyectos. Captura de la revisión del portafolio:<br><img src="assets/images/chapter5/validation-interview-segment2-01.png" alt="Entrevista de validación del Segmento 2 durante la revisión del portafolio de proyectos" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td>Ver grabación en OneDrive — https://1drv.ms/v/c/113B281D1AF386CE/IQBDCHbWA_ctTLGyzkoQZ6cQAQfKLGio0Fs2fa5OnTfZ1lA?e=ZDMWNZ.</td></tr>
+<tr><td><b>Evidencia de la entrevista</b></td><td>Video <code>Video Project 1.mp4</code> y captura proporcionada de la sesión durante la revisión del portafolio de proyectos. Captura de la revisión del portafolio:<br><img src="../assets/images/chapter5/validation-interview-segment2-01.png" alt="Entrevista de validación del Segmento 2 durante la revisión del portafolio de proyectos" width="700"></td></tr>
+<tr><td><b>Enlace al video</b></td><td><a href="https://1drv.ms/v/c/113B281D1AF386CE/IQBDCHbWA_ctTLGyzkoQZ6cQAQfKLGio0Fs2fa5OnTfZ1lA?e=ZDMWNZ">Ver grabación en OneDrive</a>.</td></tr>
 <tr><td><b>Duración</b></td><td>4 min 49 s (duración del archivo).</td></tr>
 <tr><td><b>Resumen</b></td><td>El participante identificó el acceso desde la Landing Page y distinguió las áreas dirigidas a constructoras y a supervisión. En el portafolio usaría la búsqueda, el estado y las alertas antes de abrir un proyecto. En el historial de mediciones revisaría agua, fechas y puntos para identificar variaciones; pidió contexto de unidades y límites. Para incidencias críticas priorizó gravedad, estado, fecha, acciones, responsables y evidencias. Encontró comprensible organizar documentos por hitos y configurar el reporte por proyecto, periodo y secciones, aunque recomendó destacar versiones vigentes y verificar la selección antes de generar el expediente. Valoró el resumen de cumplimiento, pero pidió navegación directa hacia las observaciones y sus respaldos. Consideró que RoadWatch OS podría reducir el tiempo de reunir información y facilitar el seguimiento, siempre que los registros estén actualizados y sea posible rastrear el origen de cada dato.</td></tr>
 </table>
@@ -3846,15 +4181,14 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Motivación</b></td><td>Valora que la plataforma reúna información operativa y de fiscalización en un solo lugar. Destacó la utilidad de ver la evolución temporal mediante filtros (aire, ruido, agua) en el historial de mediciones, la organización clara de los documentos normativos y el proceso guiado paso a paso para generar reportes de auditoría.</td></tr>
 <tr><td><b>Frustración / Oportunidad de mejora</b></td><td>Sugirió mejorar la conexión visual entre las incidencias críticas y sus evidencias o documentos vinculados para un acceso más rápido. En el módulo de reportes, recomendó agregar un buscador o ayuda visual para seleccionar el proyecto, evitando tener que recordar o ingresar manualmente su identificador.</td></tr>
 <tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio de la evaluación. Se revisaron la Landing Page, portafolio de proyectos, historial de mediciones, incidencias críticas, documentos normativos y reportes de auditoría.<br><br>
-<img src="assets/images/chapter5/angiecuya.PNG" alt="Entrevista de validación con Angie Cuya" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td>Ver grabación en SharePoint — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCNFffK_lqoTZJj9FQ2qr8gATUKWnJMGmx5yxSGesEvLCU?e=ZQPETb.</td></tr>
+<img src="../assets/images/chapter5/angiecuya.PNG" alt="Entrevista de validación con Angie Cuya" width="700"></td></tr>
+<tr><td><b>Enlace al video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCNFffK_lqoTZJj9FQ2qr8gATUKWnJMGmx5yxSGesEvLCU?e=ZQPETb">Ver grabación en SharePoint</a>.</td></tr>
 <tr><td><b>Duración</b></td><td>Aprox. 3 a 5 minutos (tiempo objetivo establecido en la sesión).</td></tr>
 <tr><td><b>Resumen</b></td><td>La participante comprendió la propuesta de valor para el perfil de auditoría y fiscalización. Navegó fluidamente por el portafolio y el historial de mediciones, resaltando la practicidad de los filtros y las gráficas de evolución temporal. Localizó rápidamente las incidencias críticas, aunque sugirió que el acceso a sus respectivas evidencias sea más directo. Valoró la separación entre documentos normativos y evidencias operativas. En la generación de reportes, encontró muy lógico el flujo de pasos, pero propuso incluir un buscador de proyectos por nombre. Finalizó destacando que la herramienta facilita enormemente la labor de supervisión al centralizar alertas, mediciones y documentos de soporte en un solo entorno organizado.</td></tr>
 </table>
 
 
 ### 5.3.3. Evaluaciones según heurísticas
-<a id="5-3-3-evaluaciones-segun-heuristicas"></a>
 
 A partir de las entrevistas de validación realizadas con representantes de los dos segmentos objetivo, se identificaron oportunidades de mejora en la experiencia de usuario de RoadWatch OS. Los hallazgos se organizaron tomando como referencia las heurísticas de usabilidad de Jakob Nielsen, con el propósito de vincular las observaciones de los participantes con acciones concretas de mejora.
 
@@ -3871,10 +4205,39 @@ Los hallazgos constituyen oportunidades de mejora derivadas de las entrevistas d
 
 ---
 
-### 5.4. Video About-the-Product
-<a id="5-4-video-about-the-product"></a>
+#### Seguimiento de la evaluación heurística — TB2
 
-Como parte de la entrega AV2, el equipo de **VíaNexo** elaboró el video *About-the-Product* de **RoadWatch OS**, cuyo propósito es presentar la propuesta de valor de la plataforma y comunicar sus principales funcionalidades a los segmentos objetivo: empresas constructoras viales y empresas supervisoras y consultoras ambientales.
+A partir de los hallazgos de las entrevistas de validación, se propone una priorización de las mejoras considerando su impacto en las tareas de ambos segmentos objetivo. Se utiliza la escala de severidad establecida en el formato de evaluación del curso.
+
+| Nivel | Descripción |
+|:---:|:---|
+| 1 | Problema superficial |
+| 2 | Problema menor |
+| 3 | Problema mayor |
+| 4 | Problema muy grave |
+
+| ID | Problema identificado | Severidad propuesta | Heurística o principio | Comprobación requerida |
+|:---|:---|:---:|:---|:---|
+| H01 | Falta de orientación ante una alerta crítica. | 3 | Visibilidad del estado del sistema | Mostrar las acciones siguientes y los responsables asociados. |
+| H02 | Falta de unidades y límites de referencia junto a las mediciones. | 3 | Correspondencia con el mundo real | Verificar la presentación de unidades y umbrales en la interfaz. |
+| H03 | Búsqueda de proyectos mediante identificadores. | 2 | Reconocimiento antes que recuerdo / Arquitectura de información: Findable | Permitir la búsqueda por nombre del proyecto. |
+| H04 | Dificultad para distinguir versiones vigentes y estados de acciones. | 3 | Consistencia y estándares | Identificar visualmente versiones vigentes y estados de acciones. |
+| H05 | Dificultades en la vista previa y confirmación de reportes. | 3 | Prevención de errores | Comprobar la vista previa y el resumen de confirmación. |
+| H06 | Acceso indirecto a evidencias y documentos relacionados. | 2 | Arquitectura de información: Findable | Facilitar y comprobar la navegación hacia registros de respaldo. |
+
+##### Mejoras técnicas relacionadas
+
+La refactorización de vistas documentales y de reportes mejora su mantenibilidad, mientras que las pruebas de umbrales verifican reglas del backend. Estas actividades no acreditan la resolución de los hallazgos H01–H06.
+
+En autenticación se implementó la diferenciación de mensajes según el estado HTTP y la etapa del acceso, relacionada con el reconocimiento, diagnóstico y recuperación de errores. Se verificó el comportamiento mediante 14 pruebas de AuthStore y 11 pruebas de AuthHttpAdapter. La comprensión de los mensajes y el acceso de extremo a extremo requieren validación funcional.
+
+##### Diseño inclusivo y aceptación
+
+Se propone comprobar la identificación de estados mediante texto e iconografía complementaria al color, el contraste, la navegación mediante teclado y la comprensión de mensajes de error. Las severidades propuestas y las mejoras pendientes se revisarán con el equipo y se contrastarán mediante pruebas de aceptación y nuevas sesiones de validación.
+
+### 5.4. Video About-the-Product
+
+Para AV2, el equipo de **VíaNexo** elaboró una versión del video *About-the-Product* de **RoadWatch OS**, cuyo propósito es presentar la propuesta de valor de la plataforma y comunicar sus principales funcionalidades a los segmentos objetivo: empresas constructoras viales y empresas supervisoras y consultoras ambientales.
 
 RoadWatch OS propone una solución digital para centralizar la gestión de proyectos viales, el monitoreo ambiental, el seguimiento de alertas e incidencias, la administración de evidencias y documentos normativos, y la generación de reportes de cumplimiento.
 
@@ -3882,7 +4245,7 @@ El video está dirigido a potenciales usuarios y clientes, utilizando un lenguaj
 
 #### Evidencia del video
 
-![Video About-the-Product de RoadWatch OS](assets/images/chapter5/aboutTheProduct.png)
+![Video About-the-Product de RoadWatch OS](../assets/images/chapter5/aboutTheProduct.png)
 
 *Figura: Captura representativa del video About-the-Product de RoadWatch OS.*
 
@@ -3892,9 +4255,9 @@ El video está dirigido a potenciales usuarios y clientes, utilizando un lenguaj
 | **Startup** | VíaNexo |
 | **Duración** | 05:00 minutos |
 | **Entrega** | AV2 |
-| **Microsoft Stream** | Ver video en Microsoft Stream — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJycmFsTW9kZSI6IldlYiIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=AB0p8t |
-| **YouTube** | Ver video en YouTube — https://youtu.be/-9enNXuyJ3s |
+| **Microsoft Stream** | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJycmFsTW9kZSI6IldlYiIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=AB0p8t) |
+| **YouTube** | [Ver video en YouTube](https://youtu.be/-9enNXuyJ3s) |
 
-El material audiovisual constituye una evidencia de la comunicación de la propuesta de solución de RoadWatch OS y complementa la documentación técnica y funcional desarrollada durante el proyecto.
+Esta grabación y su captura corresponden a AV2 y se conservan como antecedente. Para presentarla como versión final de TB2 falta incorporar el enlace y la evidencia de la grabación final, comprobar su duración de 1 a 3 minutos, sus publicaciones en Microsoft Stream y YouTube y su inserción en la Landing Page. La versión AV2 de 05:00 no acredita ese requisito de TB2.
 
 ---

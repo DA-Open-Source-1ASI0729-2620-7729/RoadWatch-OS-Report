@@ -447,7 +447,7 @@ Durante el Sprint 2, el equipo trabajó sobre el repositorio de la Frontend Web 
 
 Al finalizar el Sprint 2, la Web Application cuenta con la estructura funcional de los **7 Bounded Contexts** definidos en la arquitectura. Los usuarios pueden iniciar sesión según su segmento (Empresa Constructora Vial o Empresa Supervisora / Consultora Ambiental), gestionar sus planes de suscripción, visualizar su portafolio de proyectos y puntos de monitoreo, registrar y consultar mediciones y alertas ambientales, gestionar incidencias y acciones de mitigación mediante un tablero Kanban interactivo, adjuntar evidencias y documentos normativos, y generar reportes consolidados de cumplimiento.
 
-![Evidencia del Front](/assets/images/chapter5/FrontEvidence.jpeg)
+![Evidencia del Front](../assets/images/chapter5/FrontEvidence.jpeg)
 **Video de navegación de la Web Application (Sprint 2):**  
 
 [Ver video de demostración del Sprint 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQCFRFdP6q8ZRJBC7Daji-IfAVr9wVVrikD0aTOqE_KlONk?e=uweOJY)
@@ -680,25 +680,17 @@ Las siguientes capturas muestran Swagger UI abierto desde la URL pública `https
 
 #### 5.2.3.7. Software Deployment Evidence for Sprint Review
 
-Las capturas del 2026-11-11 documentan la preparación y el despliegue del backend en el proyecto `bubbly-kindness` de Railway, entorno `production`. La primera muestra la pantalla de selección de un repositorio de GitHub; en ese momento la búsqueda aún no devolvía repositorios. Las siguientes muestran el servicio `RoadWatch-OS-Backend` en construcción, la incorporación del servicio MySQL con el volumen `mysql-volume` y su inicialización.
+Las capturas disponibles documentan la selección del repositorio en Railway y el estado posterior de los servicios en el proyecto `bubbly-kindness`, entorno `production`. La pantalla de selección muestra los repositorios disponibles, incluido `RoadWatch-OS-Backend`. No se cuenta con capturas del proceso de construcción del backend ni de la inicialización de MySQL, por lo que no se atribuyen esos estados a las imágenes siguientes.
 
-![Selección inicial de repositorio en Railway](../assets/images/chapter5/sprint3-railway-github-selection.png)
+![Selección de repositorio en Railway](../assets/images/chapter5/sprint3-railway-github-selection.png)
 
-*Figura: pantalla inicial para seleccionar un repositorio de GitHub en Railway.*
+*Figura: repositorios visibles para seleccionar el código fuente en Railway.*
 
-![Backend en proceso de construcción en Railway](../assets/images/chapter5/sprint3-railway-backend-building.png)
+En la captura de servicios, **RoadWatch-OS-Backend y MySQL aparecen `Online`**. La vista de MySQL muestra un despliegue `mysql:8` activo y el mensaje `Deployment successful`. Esto acredita el estado visible en el panel al momento de la captura; no demuestra por sí solo que un endpoint haya leído o escrito datos en MySQL.
 
-*Figura: servicio RoadWatch-OS-Backend en estado Online mientras Railway muestra Building.*
+![Backend y MySQL en línea en Railway](../assets/images/chapter5/sprint3-railway-services-online.png)
 
-![Servicio MySQL inicializándose en Railway](../assets/images/chapter5/sprint3-railway-mysql-initializing.png)
-
-*Figura: incorporación de MySQL y del volumen mysql-volume durante la inicialización.*
-
-En la captura final, **RoadWatch-OS-Backend y MySQL aparecen `Online`** y Railway muestra el aviso `Restart successful`. La imagen respalda que los dos servicios estaban activos en el panel en ese momento. El aviso confirma que se reinició el despliegue; por sí solo no demuestra que los endpoints respondan ni que el backend haya completado una operación de lectura o escritura en MySQL.
-
-![Backend y MySQL en línea tras reinicio en Railway](../assets/images/chapter5/sprint3-railway-services-online.png)
-
-*Figura: ambos servicios en línea en Railway después de un reinicio exitoso.*
+*Figura: ambos servicios en línea y despliegue activo de MySQL en Railway.*
 
 La evidencia visual del despliegue queda incorporada al Sprint Review. Las nuevas capturas muestran la instancia MySQL activa, tablas creadas y actividad de recursos; su alcance se explica a continuación. La apertura de Swagger UI en la URL pública de Railway se documenta en la sección anterior. Para acreditar el funcionamiento de la API y su persistencia aún se requiere identificar el commit desplegado y registrar una prueba REST exitosa que lea o escriba datos en MySQL.
 
