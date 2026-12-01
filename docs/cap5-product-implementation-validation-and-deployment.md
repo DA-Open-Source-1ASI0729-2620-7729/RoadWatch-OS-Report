@@ -163,7 +163,7 @@ El equipo adopta las siguientes guías de estilo y convenciones de codificación
 
 ### 5.1.4. Software Deployment Configuration
 
-En esta sección se describe la configuración de despliegue para el Landing Page, único producto desplegado en el Sprint 1.
+En Sprint 1 se desplegó la Landing Page. Los despliegues de la aplicación web en Vercel y del backend en Railway se incorporaron en los sprints posteriores; se resume aquí su configuración para reunir los tres productos digitales.
 
 #### Landing Page — GitHub Pages
 
@@ -181,6 +181,14 @@ https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage
 5. Verificar el sitio desplegado en la URL generada por GitHub Pages.
 
 Cualquier push a la rama `main` actualiza automáticamente el sitio desplegado.
+
+#### Frontend Web Application — Vercel
+
+La aplicación Angular se publica desde el repositorio [RoadWatch-OS-Frontend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend). La configuración de Vercel ejecuta `npm run build` y el archivo `vercel.json` define las reescrituras necesarias para las rutas de la SPA. La URL pública documentada para TB2 es <https://roadwatch-os-frontend.vercel.app/auth/login>. La sección 5.2.2.7 registra las primeras evidencias de este despliegue y la sección 5.2.4.7 distingue el commit mostrado por Vercel del HEAD de `develop`.
+
+#### Web Services y base de datos — Railway
+
+El backend Spring Boot y MySQL se ejecutan como servicios conectados en Railway. La configuración del backend define las rutas de OpenAPI `/v3/api-docs` y Swagger UI `/swagger-ui/index.html`; la URL de destino observada en producción se documenta en la sección 5.2.4.7. Las variables de conexión a MySQL se gestionan en Railway y no se reproducen sus valores sensibles en el informe. La instancia pública de referencia es <https://roadwatch-os-backend-production-d328ef14.up.railway.app/>. Las capturas del Sprint 3 muestran los servicios y tablas, mientras que la sección 5.2.4.7 presenta el estado de verificación de TB2.
 
 ---
 
@@ -535,8 +543,8 @@ El Sprint 3 se orienta a implementar la **RESTful API** de RoadWatch OS en el re
 | Sprint 2 Retrospective Summary | Se mantiene el trabajo por Bounded Context y rama feature, con contratos REST y referencias por ID para reducir el acoplamiento entre módulos. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Implementar y documentar los servicios REST principales de los siete Bounded Contexts, con persistencia relacional, reglas de dominio y servicios de aplicación separados para comandos y consultas. La meta se confirmará cuando los endpoints estén integrados, sean visibles en Swagger UI y puedan ejecutarse contra la base de datos del equipo. |
-| Velocity Reference | 32 Story Points del Sprint 2; la capacidad y el compromiso de Sprint 3 requieren estimación del equipo. |
-| Sum of Story Points | Pendiente de confirmación en Sprint Planning 3. |
+| Velocity Reference | 32 Story Points comprometidos en Sprint 2; se usa como referencia histórica, no como velocidad medida del Sprint 3. |
+| Sum of Story Points | 41 Story Points estimados retrospectivamente para las nueve tareas técnicas de Sprint 3; no existe constancia del compromiso original del equipo. |
 
 ---
 
@@ -568,19 +576,21 @@ Para mantener el formato de los Sprints anteriores, la matriz siguiente resume l
 
 #### 5.2.3.3. Sprint Backlog 3
 
-Las tareas se trazan a las User Stories del Product Backlog y al trabajo integrado en `develop` al 2026-11-11. El estado distingue la integración del código de la validación funcional con MySQL y la aceptación de las historias. Las horas y el compromiso final deben acordarse en Sprint Planning.
+Las tareas se trazan a las User Stories del Product Backlog y al trabajo integrado en `develop` al 2026-11-11. El estado distingue la integración del código de la validación funcional con MySQL y la aceptación de las historias. Las horas y los Story Points siguientes son estimaciones retrospectivas según alcance y complejidad de cada tarea; no representan horas trabajadas ni el compromiso original de Sprint Planning.
 
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-| US24 / US32 / US53 | Autenticación, contraseñas y roles | T01 | API de Identity & Access | Implementar usuarios, autenticación JWT, roles, permisos y operaciones de cuenta mediante controladores, servicios de aplicación y persistencia propios del BC. | Por estimar | Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US39 / US57 | Planes y cuotas de suscripción | T02 | API de Subscription Management | Exponer planes, suscripciones y consulta de cuotas; acordar el contrato que Project Management utilizará antes de crear proyectos. | Por estimar | Diaz De La Cruz, Sebastian | Integrado en `develop`; contrato de cuotas por validar |
-| US26 / US20 / US48 | Proyectos y puntos de monitoreo | T03 | API de Project Management | Implementar proyectos, puntos de monitoreo, archivo y consulta paginada; verificar referencias externas por ID y persistencia en MySQL. | Por estimar | Pancorbo Amorós, Italo; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación con MySQL pendiente |
-| US27 / US28 | Mediciones y comparación normativa | T04 | API de Environmental Monitoring | Registrar y consultar mediciones, configurar umbrales y evaluar alertas ambientales, conservando `monitoringPointId` como referencia al BC de proyectos. | Por estimar | Montes Chang, Piero; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US29 / US34 / US43 | Incidencias y mitigación | T05 | API de Incident & Mitigation | Gestionar incidencias, acciones, comentarios, transiciones de estado y revisión de vencimientos; acordar el contrato de alertas con Environmental Monitoring. | Por estimar | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US30 / US54 / US56 | Evidencias y documentos normativos | T06 | API de Document & Evidence | Gestionar evidencias, documentos obligatorios y versiones con consultas por IDs de los contextos relacionados. | Por estimar | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US33 / US35 / US36 | Cumplimiento y reportes | T07 | API de Reports & Compliance | Consolidar indicadores y datos históricos por proyecto, generar reportes y exponer la exportación a PDF mediante contratos con los BCs fuente. | Por estimar | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US25 / US31 | Swagger y paginación | T08 | Documentación y consultas REST | Publicar los endpoints en `/swagger-ui/index.html`, documentar solicitudes y respuestas, y verificar paginación en los listados aplicables. | Por estimar | Equipo de backend, por BC | Código integrado; revisión de Swagger UI en ejecución pendiente |
-| US26 / US27 / US29 / US30 / US35 | Integración de servicios | T09 | Validación integrada del backend | Integrar las ramas revisadas, resolver contratos entre contextos y comprobar los flujos REST y la persistencia contra la base MySQL del equipo antes del Sprint Review. | Por estimar | Equipo de backend | Ramas integradas; flujo REST y MySQL pendientes de validación |
+| US24 / US32 / US53 | Autenticación, contraseñas y roles | T01 | API de Identity & Access | Implementar usuarios, autenticación JWT, roles, permisos y operaciones de cuenta mediante controladores, servicios de aplicación y persistencia propios del BC. | 8 | Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US39 / US57 | Planes y cuotas de suscripción | T02 | API de Subscription Management | Exponer planes, suscripciones y consulta de cuotas; acordar el contrato que Project Management utilizará antes de crear proyectos. | 5 | Diaz De La Cruz, Sebastian | Integrado en `develop`; contrato de cuotas por validar |
+| US26 / US20 / US48 | Proyectos y puntos de monitoreo | T03 | API de Project Management | Implementar proyectos, puntos de monitoreo, archivo y consulta paginada; verificar referencias externas por ID y persistencia en MySQL. | 8 | Pancorbo Amorós, Italo; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación con MySQL pendiente |
+| US27 / US28 | Mediciones y comparación normativa | T04 | API de Environmental Monitoring | Registrar y consultar mediciones, configurar umbrales y evaluar alertas ambientales, conservando `monitoringPointId` como referencia al BC de proyectos. | 8 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US29 / US34 / US43 | Incidencias y mitigación | T05 | API de Incident & Mitigation | Gestionar incidencias, acciones, comentarios, transiciones de estado y revisión de vencimientos; acordar el contrato de alertas con Environmental Monitoring. | 8 | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US30 / US54 / US56 | Evidencias y documentos normativos | T06 | API de Document & Evidence | Gestionar evidencias, documentos obligatorios y versiones con consultas por IDs de los contextos relacionados. | 7 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US33 / US35 / US36 | Cumplimiento y reportes | T07 | API de Reports & Compliance | Consolidar indicadores y datos históricos por proyecto, generar reportes y exponer la exportación a PDF mediante contratos con los BCs fuente. | 7 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US25 / US31 | Swagger y paginación | T08 | Documentación y consultas REST | Publicar los endpoints en `/swagger-ui/index.html`, documentar solicitudes y respuestas, y verificar paginación en los listados aplicables. | 5 | Diaz De La Cruz, Sebastian; Pancorbo Amorós, Italo; Montes Chang, Piero; Cabrera Sotelo, Camila; Conde Huashuayo, Sebasthian | Código integrado; revisión de Swagger UI en ejecución pendiente |
+| US26 / US27 / US29 / US30 / US35 | Integración de servicios | T09 | Validación integrada del backend | Integrar las ramas revisadas, resolver contratos entre contextos y comprobar los flujos REST y la persistencia contra la base MySQL del equipo antes del Sprint Review. | 8 | Diaz De La Cruz, Sebastian; Pancorbo Amorós, Italo; Montes Chang, Piero; Cabrera Sotelo, Camila; Conde Huashuayo, Sebasthian | Ramas integradas; flujo REST y MySQL pendientes de validación |
+
+**Total referencial del backlog técnico de Sprint 3: 64 horas-persona y 41 Story Points.** Se asignan 5, 3, 5, 5, 5, 5, 5, 3 y 5 puntos a T01–T09, respectivamente. Son valores reconstruidos a partir del alcance documentado, no registros históricos de planificación.
 
 > **URL del Board en Trello (Sprint 3):** https://trello.com/invite/b/6af79e14bc4744f18eca99eb/ATTI2a6f590a79b636427ecbf0a061cf468bBE7268C9/sprin-backlog-roadwatch
 
@@ -759,9 +769,9 @@ Las mejoras técnicas registradas comprenden la refactorización de vistas docum
 | Sprint # | Sprint 4 |
 |:---|:---|
 | **Sprint Planning Background** | |
-| Date, Time and Location | Por completar con el registro de planificación del equipo. |
-| Prepared By | Equipo VíaNexo; registro de preparación por confirmar. |
-| Attendees | Por completar con el registro de asistencia. |
+| Date, Time and Location | Sin acta o registro verificable de la reunión de Sprint Planning 4. |
+| Prepared By | Coordinación documental: Pancorbo Amorós, Italo Raul (estimación de Story Points registrada en el informe); la preparación de la reunión no está acreditada. |
+| Attendees | Participación técnica documentada de los cinco integrantes en el ciclo; no equivale a una lista de asistencia a la reunión. |
 | Sprint 3 Review Summary | Se integraron los servicios del backend en `develop`, se documentaron los contratos REST y se registraron evidencias del despliegue de Railway con MySQL. Las entrevistas de validación aportaron oportunidades de mejora para ambos segmentos objetivo. |
 | Sprint 3 Retrospective Summary | Como oportunidades para la siguiente iteración se identifican la reducción de duplicaciones, la consistencia de las capas de presentación y servicios, la ampliación de pruebas y la comprobación de la integración funcional. |
 | **Sprint Goal & User Stories** | |
@@ -776,7 +786,7 @@ Las mejoras técnicas registradas comprenden la refactorización de vistas docum
 
 La consolidación de los productos se apoya en los conocimientos y responsabilidades desarrollados por los integrantes de VíaNexo. Los aspectos de trabajo se organizan por los siete *Bounded Contexts* y la integración transversal, conservando como referencia la distribución técnica registrada en el Sprint 3. El conocimiento de los componentes existentes permite orientar la revisión de las mejoras y mantener la coherencia entre sus contratos, reglas de negocio y vistas de usuario.
 
-La siguiente *Leadership-and-Collaboration Matrix* (LACX) presenta la distribución propuesta de responsabilidades para el Sprint 4, considerando la experiencia de cada integrante en los módulos desarrollados y las necesidades de integración del producto.
+La siguiente *Leadership-and-Collaboration Matrix* (LACX) relaciona las responsabilidades documentadas en Sprint 3 con las mejoras técnicas del Sprint 4. Las letras indican el contexto de liderazgo o colaboración observado en el informe; no acreditan una asignación formal aprobada en una reunión.
 
 | Team Member | GitHub Username | Identity & Access | Subscription Mgmt | Project Mgmt | Environmental Monitoring | Incident & Mitigation | Document & Evidence | Reports & Compliance | Integración |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -786,7 +796,7 @@ La siguiente *Leadership-and-Collaboration Matrix* (LACX) presenta la distribuci
 | Montes Chang, Piero Francisco | `PieroMchang` | C | | | L | C | C | C | C |
 | Pancorbo Amorós, Italo Raul | `pancorboitalo-design` |C | | L | |C | | | C|
 
-*L = Líder propuesto | C = Colaborador propuesto.*
+*L = referente principal del contexto según el trabajo documentado | C = colaboración documentada o participación transversal descrita en el informe.*
 
 El trabajo sobre autenticación, documentación, reportes e incidencias conserva los contratos y la lógica de los módulos construidos por sus responsables originales. Las mejoras transversales se presentan para su revisión por los referentes de cada contexto, de modo que la evolución del producto mantenga una responsabilidad compartida y una comunicación clara entre los integrantes.
 
@@ -795,7 +805,7 @@ El trabajo sobre autenticación, documentación, reportes e incidencias conserva
 #### 5.2.4.3. Sprint Backlog 4
 <a id="5-2-4-3-sprint-backlog-4"></a>
 
-El Sprint Backlog reúne las mejoras técnicas y las actividades de cierre de TB2. Las tareas se organizan por ámbito funcional y se relacionan con las *User Stories* del Product Backlog. Las estimaciones de esfuerzo y la distribución por área son propuestas para la coordinación del equipo; los estados corresponden al corte del 29 de noviembre de 2026.
+El Sprint Backlog reúne las mejoras técnicas y las actividades de cierre de TB2. Las tareas se organizan por ámbito funcional y se relacionan con las *User Stories* del Product Backlog. Las horas y Story Points son estimaciones referenciales de esfuerzo, no horas ejecutadas. Los responsables se asignan según la matriz anterior y los aportes descritos en el resto del informe; los estados de la tabla corresponden al corte de preparación y se aclara después su integración.
 
 > **URL del Board en Trello (Sprint 4):** https://trello.com/b/0N7SVZJz
 
@@ -805,22 +815,22 @@ La captura del tablero **Sprint Backlog - RoadWatch** muestra cuatro listas: `To
 
 *Figura: diez historias del Sprint 4 en Done y ninguna tarjeta en las otras listas del tablero.*
 
-La captura no muestra responsables, estimaciones ni fechas de movimiento de las tarjetas; esos datos se registran en la tabla del backlog. `Done` se interpreta como el estado asignado en Trello al momento de la captura.
+La captura no muestra responsables, estimaciones ni fechas de movimiento de las tarjetas; los nombres y horas de la tabla son atribuciones y estimaciones inferidas del trabajo documentado. `Done` se interpreta como el estado asignado en Trello al momento de la captura.
 
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Story Points propuestos** | **Estimation (Hours)** | **Assigned To** | **Status** |
 |:---|:---|:---|:---|:---|---:|---:|:---|:---|
-| US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | 2 | Equipo VíaNexo — Document & Evidence | To Review |
-| — | Configuración HTTP transversal | T02 | Centralizar la URL base de la API | Incorporar `API_BASE_URL` y actualizar las referencias de los diez adaptadores o servicios HTTP. | 1 | 1 | Equipo VíaNexo — Integración transversal | To Review |
-| US45 | Reporte de Auditoría por Proyecto | T03 | Refactorización de reportes de auditoría | Retirar navegación heredada, estilos redundantes y duplicaciones de layout sin modificar los flujos existentes. | 2 | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
-| US15 / US44 / US50 | Cumplimiento y KPIs ambientales | T04 | Refactorización del resumen de cumplimiento | Simplificar la estructura y estilos conservando los indicadores, filtros y acciones. | 2 | 2 | Equipo VíaNexo — Reports & Compliance | To Review |
-| US01 | Autenticación | T05 | Pruebas de AuthHttpAdapter | Verificar solicitudes HTTP, mapeo de usuario y token, roles y propagación de errores mediante once pruebas. | 2 | 2 | Equipo VíaNexo — Identity & Access | To Review |
-| US01 / US21 | Autenticación / Login Minimalista | T06 | Manejo de errores y pruebas de AuthStore | Diferenciar mensajes por estado HTTP y etapa del proceso de autenticación; incorporar catorce pruebas. | 3 | 3 | Equipo VíaNexo — Identity & Access | To Review |
-| US49 | Seguimiento de Indicadores por Proyecto | T07 | Optimizar consultas de mediciones | Eliminar la invocación redundante al servicio de consulta en solicitudes filtradas e incorporar seis pruebas. | 2 | 2 | Equipo VíaNexo — Environmental Monitoring | To Review |
-| US11 | Tablero Kanban de Incidencias | T08 | Extraer Command Assemblers | Delegar la transformación de recursos de estado y severidad a dos ensambladores e incorporar seis pruebas. | 2 | 2 | Equipo VíaNexo — Incident & Mitigation | To Review |
-| US25 | Swagger / Documentación | T09 | Mejorar contratos OpenAPI | Documentar cinco controladores, diecinueve endpoints y tres operaciones de descarga binaria. | 3 | 2 | Equipo VíaNexo — Document & Evidence / Reports & Compliance | To Review |
-| US27 / US28 | Endpoint de Registro de Indicador / Motor de Comparación Normativa | T10 | Pruebas del servicio de mediciones | Incorporar siete pruebas sobre límites, clasificación, alertas, eventos y fallos de persistencia. | 3 | 3 | Equipo VíaNexo — Environmental Monitoring | To Review |
+| US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| — | Configuración HTTP transversal | T02 | Centralizar la URL base de la API | Incorporar `API_BASE_URL` y actualizar las referencias de los diez adaptadores o servicios HTTP. | 1 | 1 | Diaz De La Cruz, Sebastian; Montes Chang, Piero | To Review |
+| US45 | Reporte de Auditoría por Proyecto | T03 | Refactorización de reportes de auditoría | Retirar navegación heredada, estilos redundantes y duplicaciones de layout sin modificar los flujos existentes. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US15 / US44 / US50 | Cumplimiento y KPIs ambientales | T04 | Refactorización del resumen de cumplimiento | Simplificar la estructura y estilos conservando los indicadores, filtros y acciones. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US01 | Autenticación | T05 | Pruebas de AuthHttpAdapter | Verificar solicitudes HTTP, mapeo de usuario y token, roles y propagación de errores mediante once pruebas. | 2 | 2 | Diaz De La Cruz, Sebastian; Cabrera Sotelo, Camila | To Review |
+| US01 / US21 | Autenticación / Login Minimalista | T06 | Manejo de errores y pruebas de AuthStore | Diferenciar mensajes por estado HTTP y etapa del proceso de autenticación; incorporar catorce pruebas. | 3 | 3 | Diaz De La Cruz, Sebastian; Cabrera Sotelo, Camila | To Review |
+| US49 | Seguimiento de Indicadores por Proyecto | T07 | Optimizar consultas de mediciones | Eliminar la invocación redundante al servicio de consulta en solicitudes filtradas e incorporar seis pruebas. | 2 | 2 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | To Review |
+| US11 | Tablero Kanban de Incidencias | T08 | Extraer Command Assemblers | Delegar la transformación de recursos de estado y severidad a dos ensambladores e incorporar seis pruebas. | 2 | 2 | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | To Review |
+| US25 | Swagger / Documentación | T09 | Mejorar contratos OpenAPI | Documentar cinco controladores, diecinueve endpoints y tres operaciones de descarga binaria. | 3 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US27 / US28 | Endpoint de Registro de Indicador / Motor de Comparación Normativa | T10 | Pruebas del servicio de mediciones | Incorporar siete pruebas sobre límites, clasificación, alertas, eventos y fallos de persistencia. | 3 | 3 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | To Review |
 
-**Estimación propuesta del Sprint 4: 22 Story Points para diez tareas técnicas.** Los puntos reflejan el esfuerzo relativo de las mejoras incrementales de este sprint y requieren validación del equipo; no equivalen a las estimaciones originales de las User Stories vinculadas ni deben sumarse a ellas. **Esfuerzo estimado: 21 horas-persona.** Las horas son referenciales y no corresponden a horas trabajadas registradas. El estado *To Review* indica que los cambios se encuentran publicados mediante Pull Requests hacia `develop`.
+**Estimación propuesta del Sprint 4: 22 Story Points para diez tareas técnicas.** Los puntos reflejan el esfuerzo relativo de las mejoras incrementales de este sprint y requieren validación del equipo; no equivalen a las estimaciones originales de las User Stories vinculadas ni deben sumarse a ellas. **Esfuerzo estimado: 21 horas-persona.** Las horas son referenciales y no corresponden a horas trabajadas registradas. El estado *To Review* conserva el corte inicial del backlog. Los Pull Requests #22 del frontend y #1 del backend fueron integrados en `develop` el 29/11/2026, como se documenta en 5.2.4.4; esa integración no demuestra por sí sola la aceptación funcional en producción.
 
 **Actividades de cierre propuestas para la coordinación grupal:**
 
@@ -977,7 +987,16 @@ El frontend centralizó la URL base del backend en `src/app/shared/config/api.co
 - Frontend público: <https://roadwatch-os-frontend.vercel.app/auth/login>; la página de acceso abrió el 30/11/2026.
 - Prueba REST pública del 30/11/2026: `GET https://roadwatch-os-backend-production-d328ef14.up.railway.app/api/v1/plans` respondió con un arreglo JSON de tres planes: BASE, PROFESSIONAL y ENTERPRISE. Esta lectura confirma que el endpoint responde; no identifica por sí sola el origen MySQL de esos datos.
 
-La captura del panel de despliegue aportada por el equipo identifica `4ddf5fb` para Railway y `b5d9257` para Vercel. El segundo SHA se resolvió en el repositorio local del frontend como `b5d9257d61cf9c8bb8f4401e8716909dab130585` (`merge: release frontend to main`). El primero no se encontró en el historial local disponible del backend, por lo que se registra como identificador mostrado en Railway, sin atribuirle un commit completo ni contenido no verificado. La captura recibida muestra solo los identificadores y no permite comprobar por sí misma la correspondencia con las URL públicas. Aún faltan una captura de Swagger de esa versión y el registro reproducible de una lectura o escritura REST que se pueda contrastar con MySQL. Los HEAD de `develop`, las capturas históricas de Sprint 3 y la respuesta pública anterior no sustituyen esas pruebas.
+La matriz de despliegue final aportada por el equipo identifica las siguientes plataformas, ramas declaradas y SHA. Los tres identificadores se resolvieron en los repositorios locales; la correspondencia exacta entre cada commit y el artefacto servido por la URL pública depende del registro de despliegue de cada plataforma.
+
+| Componente | Plataforma | Rama declarada para producción | SHA indicado | Contraste con el repositorio local |
+|:---|:---|:---|:---|:---|
+| Landing Page | GitHub Pages | `main` | [`7054134`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage/commit/7054134) | `705413497e8e850a6567d50a36cd3fefb74246eb` aparece en `origin/develop`, pero no en `origin/main` local; corresponde a `Add features-layout class for grid layout`. Verificar la rama publicada en Pages. |
+| Frontend Web Application | Vercel | `main` | [`b5d9257`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/b5d9257) | `b5d9257d61cf9c8bb8f4401e8716909dab130585` está en `origin/main` y corresponde a `merge: release frontend to main`. |
+| RESTful API | Railway | `main` | [`4ddf5fb`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/4ddf5fb) | `4ddf5fbf49a5bba1e61dcae617619648f12eddb4` está en `origin/main` y corresponde a `merge: release backend to main`. |
+| MySQL | Railway, mismo proyecto del backend | No aplica | No aplica | Las capturas anteriores muestran el servicio y sus tablas; falta contrastar una operación REST con los registros persistidos. |
+
+La captura aportada indica los SHA abreviados de Vercel y Railway; el identificador de Landing Page fue proporcionado aparte por el equipo. Aún faltan una captura de Swagger de esta versión y el registro reproducible de una lectura o escritura REST contrastada con MySQL. Los HEAD de `develop` y las capturas históricas de Sprint 3 no sustituyen esas pruebas.
 
 ---
 
@@ -1334,11 +1353,3 @@ El video está dirigido a potenciales usuarios y clientes, utilizando un lenguaj
 Esta grabación y su captura corresponden a AV2 y se conservan como antecedente. Para presentarla como versión final de TB2 falta incorporar el enlace y la evidencia de la grabación final, comprobar su duración de 1 a 3 minutos, sus publicaciones en Microsoft Stream y YouTube y su inserción en la Landing Page. La versión AV2 de 05:00 no acredita ese requisito de TB2.
 
 ---
-
-### 5.5. Video About-the-Team
-
-El [video About-the-Team en YouTube](https://www.youtube.com/watch?v=Kr4R7j8YgkA) y la [versión en Microsoft Stream](https://upcedupe-my.sharepoint.com/personal/u202410421_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410421%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0729%2D7729%2Droadwatch%2Dos%2Dabout%2Dthe%2Dteam%2Dsprint%2D3%2Emp4) son las grabaciones enlazadas para el equipo. La versión publicada en YouTube está titulada como Sprint 3 y dura 10:37. Esta sección relaciona las actividades documentadas del equipo con el desarrollo de RoadWatch OS; no presenta como testimonios frases que no se hayan contrastado con la grabación.
-
-Camila participó en UX/UI, autenticación e incidencias; Sebasthian en proyectos, documentos y reportes; Sebastian Gabriel en App Shell, autenticación e integración; Piero en monitoreo ambiental y arquitectura; e Italo en incidencias, proyectos y requisitos. La sección 5.2.4.8 documenta estas responsabilidades y su relación con el incremento del Sprint 4.
-
-La pauta con marcas `hh:mm:ss`, una captura representativa y los testimonios individuales sobre actividades, outcomes y competencias requieren contrastarse con la grabación o su transcripción antes de incorporarse como evidencia audiovisual de TB2.
