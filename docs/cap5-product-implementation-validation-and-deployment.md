@@ -163,7 +163,7 @@ El equipo adopta las siguientes guías de estilo y convenciones de codificación
 
 ### 5.1.4. Software Deployment Configuration
 
-En esta sección se describe la configuración de despliegue para el Landing Page, único producto desplegado en el Sprint 1.
+En Sprint 1 se desplegó la Landing Page. Los despliegues de la aplicación web en Vercel y del backend en Railway se incorporaron en los sprints posteriores; se resume aquí su configuración para reunir los tres productos digitales.
 
 #### Landing Page — GitHub Pages
 
@@ -181,6 +181,14 @@ https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage
 5. Verificar el sitio desplegado en la URL generada por GitHub Pages.
 
 Cualquier push a la rama `main` actualiza automáticamente el sitio desplegado.
+
+#### Frontend Web Application — Vercel
+
+La aplicación Angular se publica desde el repositorio [RoadWatch-OS-Frontend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend). La configuración de Vercel ejecuta `npm run build` y el archivo `vercel.json` define las reescrituras necesarias para las rutas de la SPA. La URL pública documentada para TB2 es <https://roadwatch-os-frontend.vercel.app/auth/login>. La sección 5.2.2.7 registra las primeras evidencias de este despliegue y la sección 5.2.4.7 distingue el commit mostrado por Vercel del HEAD de `develop`.
+
+#### Web Services y base de datos — Railway
+
+El backend Spring Boot y MySQL se ejecutan como servicios conectados en Railway. La configuración del backend define las rutas de OpenAPI `/v3/api-docs` y Swagger UI `/swagger-ui/index.html`; la URL de destino observada en producción se documenta en la sección 5.2.4.7. Las variables de conexión a MySQL se gestionan en Railway y no se reproducen sus valores sensibles en el informe. La instancia pública de referencia es <https://roadwatch-os-backend-production-d328ef14.up.railway.app/>. Las capturas del Sprint 3 muestran los servicios y tablas, mientras que la sección 5.2.4.7 presenta el estado de verificación de TB2.
 
 ---
 
@@ -535,8 +543,8 @@ El Sprint 3 se orienta a implementar la **RESTful API** de RoadWatch OS en el re
 | Sprint 2 Retrospective Summary | Se mantiene el trabajo por Bounded Context y rama feature, con contratos REST y referencias por ID para reducir el acoplamiento entre módulos. |
 | **Sprint Goal & User Stories** | |
 | Sprint 3 Goal | Implementar y documentar los servicios REST principales de los siete Bounded Contexts, con persistencia relacional, reglas de dominio y servicios de aplicación separados para comandos y consultas. La meta se confirmará cuando los endpoints estén integrados, sean visibles en Swagger UI y puedan ejecutarse contra la base de datos del equipo. |
-| Velocity Reference | 32 Story Points del Sprint 2; la capacidad y el compromiso de Sprint 3 requieren estimación del equipo. |
-| Sum of Story Points | Pendiente de confirmación en Sprint Planning 3. |
+| Velocity Reference | 32 Story Points comprometidos en Sprint 2; se usa como referencia histórica, no como velocidad medida del Sprint 3. |
+| Sum of Story Points | 41 Story Points estimados retrospectivamente para las nueve tareas técnicas de Sprint 3; no existe constancia del compromiso original del equipo. |
 
 ---
 
@@ -568,19 +576,21 @@ Para mantener el formato de los Sprints anteriores, la matriz siguiente resume l
 
 #### 5.2.3.3. Sprint Backlog 3
 
-Las tareas se trazan a las User Stories del Product Backlog y al trabajo integrado en `develop` al 2026-11-11. El estado distingue la integración del código de la validación funcional con MySQL y la aceptación de las historias. Las horas y el compromiso final deben acordarse en Sprint Planning.
+Las tareas se trazan a las User Stories del Product Backlog y al trabajo integrado en `develop` al 2026-11-11. El estado distingue la integración del código de la validación funcional con MySQL y la aceptación de las historias. Las horas y los Story Points siguientes son estimaciones retrospectivas según alcance y complejidad de cada tarea; no representan horas trabajadas ni el compromiso original de Sprint Planning.
 
 | **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Estimation (Hours)** | **Assigned To** | **Status** |
 |:---|:---|:---|:---|:---|:---|:---|:---|
-| US24 / US32 / US53 | Autenticación, contraseñas y roles | T01 | API de Identity & Access | Implementar usuarios, autenticación JWT, roles, permisos y operaciones de cuenta mediante controladores, servicios de aplicación y persistencia propios del BC. | Por estimar | Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US39 / US57 | Planes y cuotas de suscripción | T02 | API de Subscription Management | Exponer planes, suscripciones y consulta de cuotas; acordar el contrato que Project Management utilizará antes de crear proyectos. | Por estimar | Diaz De La Cruz, Sebastian | Integrado en `develop`; contrato de cuotas por validar |
-| US26 / US20 / US48 | Proyectos y puntos de monitoreo | T03 | API de Project Management | Implementar proyectos, puntos de monitoreo, archivo y consulta paginada; verificar referencias externas por ID y persistencia en MySQL. | Por estimar | Pancorbo Amorós, Italo; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación con MySQL pendiente |
-| US27 / US28 | Mediciones y comparación normativa | T04 | API de Environmental Monitoring | Registrar y consultar mediciones, configurar umbrales y evaluar alertas ambientales, conservando `monitoringPointId` como referencia al BC de proyectos. | Por estimar | Montes Chang, Piero; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US29 / US34 / US43 | Incidencias y mitigación | T05 | API de Incident & Mitigation | Gestionar incidencias, acciones, comentarios, transiciones de estado y revisión de vencimientos; acordar el contrato de alertas con Environmental Monitoring. | Por estimar | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US30 / US54 / US56 | Evidencias y documentos normativos | T06 | API de Document & Evidence | Gestionar evidencias, documentos obligatorios y versiones con consultas por IDs de los contextos relacionados. | Por estimar | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US33 / US35 / US36 | Cumplimiento y reportes | T07 | API de Reports & Compliance | Consolidar indicadores y datos históricos por proyecto, generar reportes y exponer la exportación a PDF mediante contratos con los BCs fuente. | Por estimar | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
-| US25 / US31 | Swagger y paginación | T08 | Documentación y consultas REST | Publicar los endpoints en `/swagger-ui/index.html`, documentar solicitudes y respuestas, y verificar paginación en los listados aplicables. | Por estimar | Equipo de backend, por BC | Código integrado; revisión de Swagger UI en ejecución pendiente |
-| US26 / US27 / US29 / US30 / US35 | Integración de servicios | T09 | Validación integrada del backend | Integrar las ramas revisadas, resolver contratos entre contextos y comprobar los flujos REST y la persistencia contra la base MySQL del equipo antes del Sprint Review. | Por estimar | Equipo de backend | Ramas integradas; flujo REST y MySQL pendientes de validación |
+| US24 / US32 / US53 | Autenticación, contraseñas y roles | T01 | API de Identity & Access | Implementar usuarios, autenticación JWT, roles, permisos y operaciones de cuenta mediante controladores, servicios de aplicación y persistencia propios del BC. | 8 | Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US39 / US57 | Planes y cuotas de suscripción | T02 | API de Subscription Management | Exponer planes, suscripciones y consulta de cuotas; acordar el contrato que Project Management utilizará antes de crear proyectos. | 5 | Diaz De La Cruz, Sebastian | Integrado en `develop`; contrato de cuotas por validar |
+| US26 / US20 / US48 | Proyectos y puntos de monitoreo | T03 | API de Project Management | Implementar proyectos, puntos de monitoreo, archivo y consulta paginada; verificar referencias externas por ID y persistencia en MySQL. | 8 | Pancorbo Amorós, Italo; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación con MySQL pendiente |
+| US27 / US28 | Mediciones y comparación normativa | T04 | API de Environmental Monitoring | Registrar y consultar mediciones, configurar umbrales y evaluar alertas ambientales, conservando `monitoringPointId` como referencia al BC de proyectos. | 8 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US29 / US34 / US43 | Incidencias y mitigación | T05 | API de Incident & Mitigation | Gestionar incidencias, acciones, comentarios, transiciones de estado y revisión de vencimientos; acordar el contrato de alertas con Environmental Monitoring. | 8 | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US30 / US54 / US56 | Evidencias y documentos normativos | T06 | API de Document & Evidence | Gestionar evidencias, documentos obligatorios y versiones con consultas por IDs de los contextos relacionados. | 7 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US33 / US35 / US36 | Cumplimiento y reportes | T07 | API de Reports & Compliance | Consolidar indicadores y datos históricos por proyecto, generar reportes y exponer la exportación a PDF mediante contratos con los BCs fuente. | 7 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | Integrado en `develop`; validación funcional pendiente |
+| US25 / US31 | Swagger y paginación | T08 | Documentación y consultas REST | Publicar los endpoints en `/swagger-ui/index.html`, documentar solicitudes y respuestas, y verificar paginación en los listados aplicables. | 5 | Diaz De La Cruz, Sebastian; Pancorbo Amorós, Italo; Montes Chang, Piero; Cabrera Sotelo, Camila; Conde Huashuayo, Sebasthian | Código integrado; revisión de Swagger UI en ejecución pendiente |
+| US26 / US27 / US29 / US30 / US35 | Integración de servicios | T09 | Validación integrada del backend | Integrar las ramas revisadas, resolver contratos entre contextos y comprobar los flujos REST y la persistencia contra la base MySQL del equipo antes del Sprint Review. | 8 | Diaz De La Cruz, Sebastian; Pancorbo Amorós, Italo; Montes Chang, Piero; Cabrera Sotelo, Camila; Conde Huashuayo, Sebasthian | Ramas integradas; flujo REST y MySQL pendientes de validación |
+
+**Total referencial del backlog técnico de Sprint 3: 64 horas-persona y 41 Story Points.** Se asignan 5, 3, 5, 5, 5, 5, 5, 3 y 5 puntos a T01–T09, respectivamente. Son valores reconstruidos a partir del alcance documentado, no registros históricos de planificación.
 
 > **URL del Board en Trello (Sprint 3):** https://trello.com/invite/b/6af79e14bc4744f18eca99eb/ATTI2a6f590a79b636427ecbf0a061cf468bBE7268C9/sprin-backlog-roadwatch
 
@@ -746,9 +756,283 @@ Las cuatro vistas utilizan el filtro `Last 3 months`, la métrica `Commits` y ex
 
 ---
 
+### 5.2.4. Sprint 4
+<a id="5-2-4-sprint-4"></a>
+
+#### 5.2.4.1. Sprint Planning 4
+<a id="5-2-4-1-sprint-planning-4"></a>
+
+La etapa de consolidación de RoadWatch OS para TB2 se sustenta en el trabajo colaborativo realizado por el equipo VíaNexo durante los sprints anteriores. Sobre la Landing Page, la aplicación web y los servicios REST desarrollados previamente, esta iteración busca fortalecer la mantenibilidad, la consistencia arquitectónica, la confiabilidad de los componentes y la preparación de la entrega final.
+
+Las mejoras técnicas registradas comprenden la refactorización de vistas documentales y de reportes, la centralización de la configuración HTTP, la diferenciación de errores de autenticación, la optimización de consultas de mediciones ambientales, la extracción de ensambladores de comandos, la documentación OpenAPI y la ampliación de las pruebas automatizadas. Estas actividades complementan el desarrollo funcional de los siete *Bounded Contexts*.
+
+| Sprint # | Sprint 4 |
+|:---|:---|
+| **Sprint Planning Background** | |
+| Date, Time and Location | Sin acta o registro verificable de la reunión de Sprint Planning 4. |
+| Prepared By | Coordinación documental: Pancorbo Amorós, Italo Raul (estimación de Story Points registrada en el informe); la preparación de la reunión no está acreditada. |
+| Attendees | Participación técnica documentada de los cinco integrantes en el ciclo; no equivale a una lista de asistencia a la reunión. |
+| Sprint 3 Review Summary | Se integraron los servicios del backend en `develop`, se documentaron los contratos REST y se registraron evidencias del despliegue de Railway con MySQL. Las entrevistas de validación aportaron oportunidades de mejora para ambos segmentos objetivo. |
+| Sprint 3 Retrospective Summary | Como oportunidades para la siguiente iteración se identifican la reducción de duplicaciones, la consistencia de las capas de presentación y servicios, la ampliación de pruebas y la comprobación de la integración funcional. |
+| **Sprint Goal & User Stories** | |
+| Sprint 4 Goal | Consolidar RoadWatch OS para la entrega final, fortaleciendo la calidad del software y la trazabilidad de los resultados mediante mejoras de mantenibilidad, contratos de servicios más claros y pruebas automatizadas. La aceptación del incremento contempla la revisión de los cambios, su integración y la verificación de los escenarios prioritarios en los entornos de operación. |
+| Velocity Reference | 32 Story Points comprometidos en Sprint 2; no se dispone de una velocidad confirmada para Sprint 3. Se utiliza solo como referencia histórica. |
+| Sum of Story Points | **22 Story Points propuestos** para las diez tareas técnicas del Sprint 4, sujetos a validación del equipo. |
+
+---
+
+#### 5.2.4.2. Aspect Leaders and Collaborators
+<a id="5-2-4-2-aspect-leaders-and-collaborators"></a>
+
+La consolidación de los productos se apoya en los conocimientos y responsabilidades desarrollados por los integrantes de VíaNexo. Los aspectos de trabajo se organizan por los siete *Bounded Contexts* y la integración transversal, conservando como referencia la distribución técnica registrada en el Sprint 3. El conocimiento de los componentes existentes permite orientar la revisión de las mejoras y mantener la coherencia entre sus contratos, reglas de negocio y vistas de usuario.
+
+La siguiente *Leadership-and-Collaboration Matrix* (LACX) relaciona las responsabilidades documentadas en Sprint 3 con las mejoras técnicas del Sprint 4. Las letras indican el contexto de liderazgo o colaboración observado en el informe; no acreditan una asignación formal aprobada en una reunión.
+
+| Team Member | GitHub Username | Identity & Access | Subscription Mgmt | Project Mgmt | Environmental Monitoring | Incident & Mitigation | Document & Evidence | Reports & Compliance | Integración |
+|:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| Cabrera Sotelo, Camila Celeste | `whcamm` | C | C | | | L | | | C |
+| Conde Huashuayo, Sebasthian Alex | `SebasthianCH` | | | | | | L | L | |
+| Diaz De La Cruz, Sebastian Gabriel | `tipaso07` | L | L | C | C | C | C | C | L |
+| Montes Chang, Piero Francisco | `PieroMchang` | C | | | L | C | C | C | C |
+| Pancorbo Amorós, Italo Raul | `pancorboitalo-design` |C | | L | |C | | | C|
+
+*L = referente principal del contexto según el trabajo documentado | C = colaboración documentada o participación transversal descrita en el informe.*
+
+El trabajo sobre autenticación, documentación, reportes e incidencias conserva los contratos y la lógica de los módulos construidos por sus responsables originales. Las mejoras transversales se presentan para su revisión por los referentes de cada contexto, de modo que la evolución del producto mantenga una responsabilidad compartida y una comunicación clara entre los integrantes.
+
+---
+
+#### 5.2.4.3. Sprint Backlog 4
+<a id="5-2-4-3-sprint-backlog-4"></a>
+
+El Sprint Backlog reúne las mejoras técnicas y las actividades de cierre de TB2. Las tareas se organizan por ámbito funcional y se relacionan con las *User Stories* del Product Backlog. Las horas y Story Points son estimaciones referenciales de esfuerzo, no horas ejecutadas. Los responsables se asignan según la matriz anterior y los aportes descritos en el resto del informe; los estados de la tabla corresponden al corte de preparación y se aclara después su integración.
+
+> **URL del Board en Trello (Sprint 4):** https://trello.com/b/0N7SVZJz
+
+La captura del tablero **Sprint Backlog - RoadWatch** muestra cuatro listas: `To do`, `In process`, `To review` y `Done`. En el momento de la captura, las tres primeras tienen 0 tarjetas y `Done` tiene 10. Se observan las historias US54 / US56, US45, US15 / US44 / US50, US01, US21, US49, US11, US25, US27 y US28, que corresponden a las *User Stories* vinculadas a las tareas T01–T10 de la tabla siguiente.
+
+![Tablero Trello del Sprint Backlog 4](../assets/images/chapter5/sprint4-trello-backlog.png)
+
+*Figura: diez historias del Sprint 4 en Done y ninguna tarjeta en las otras listas del tablero.*
+
+La captura no muestra responsables, estimaciones ni fechas de movimiento de las tarjetas; los nombres y horas de la tabla son atribuciones y estimaciones inferidas del trabajo documentado. `Done` se interpreta como el estado asignado en Trello al momento de la captura.
+
+| **Story Id** | **Story Title** | **Task Id** | **Task Title** | **Task Description** | **Story Points propuestos** | **Estimation (Hours)** | **Assigned To** | **Status** |
+|:---|:---|:---|:---|:---|---:|---:|:---|:---|
+| US54 / US56 | Control de Versiones de Documento Normativo / Documentos Obligatorios por Hito Normativo | T01 | Refactorización de documentos normativos | Eliminar estilos redundantes y navegación heredada conservando los enlaces y el comportamiento de la vista. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| — | Configuración HTTP transversal | T02 | Centralizar la URL base de la API | Incorporar `API_BASE_URL` y actualizar las referencias de los diez adaptadores o servicios HTTP. | 1 | 1 | Diaz De La Cruz, Sebastian; Montes Chang, Piero | To Review |
+| US45 | Reporte de Auditoría por Proyecto | T03 | Refactorización de reportes de auditoría | Retirar navegación heredada, estilos redundantes y duplicaciones de layout sin modificar los flujos existentes. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US15 / US44 / US50 | Cumplimiento y KPIs ambientales | T04 | Refactorización del resumen de cumplimiento | Simplificar la estructura y estilos conservando los indicadores, filtros y acciones. | 2 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US01 | Autenticación | T05 | Pruebas de AuthHttpAdapter | Verificar solicitudes HTTP, mapeo de usuario y token, roles y propagación de errores mediante once pruebas. | 2 | 2 | Diaz De La Cruz, Sebastian; Cabrera Sotelo, Camila | To Review |
+| US01 / US21 | Autenticación / Login Minimalista | T06 | Manejo de errores y pruebas de AuthStore | Diferenciar mensajes por estado HTTP y etapa del proceso de autenticación; incorporar catorce pruebas. | 3 | 3 | Diaz De La Cruz, Sebastian; Cabrera Sotelo, Camila | To Review |
+| US49 | Seguimiento de Indicadores por Proyecto | T07 | Optimizar consultas de mediciones | Eliminar la invocación redundante al servicio de consulta en solicitudes filtradas e incorporar seis pruebas. | 2 | 2 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | To Review |
+| US11 | Tablero Kanban de Incidencias | T08 | Extraer Command Assemblers | Delegar la transformación de recursos de estado y severidad a dos ensambladores e incorporar seis pruebas. | 2 | 2 | Cabrera Sotelo, Camila; Diaz De La Cruz, Sebastian | To Review |
+| US25 | Swagger / Documentación | T09 | Mejorar contratos OpenAPI | Documentar cinco controladores, diecinueve endpoints y tres operaciones de descarga binaria. | 3 | 2 | Conde Huashuayo, Sebasthian; Diaz De La Cruz, Sebastian | To Review |
+| US27 / US28 | Endpoint de Registro de Indicador / Motor de Comparación Normativa | T10 | Pruebas del servicio de mediciones | Incorporar siete pruebas sobre límites, clasificación, alertas, eventos y fallos de persistencia. | 3 | 3 | Montes Chang, Piero; Diaz De La Cruz, Sebastian | To Review |
+
+**Estimación propuesta del Sprint 4: 22 Story Points para diez tareas técnicas.** Los puntos reflejan el esfuerzo relativo de las mejoras incrementales de este sprint y requieren validación del equipo; no equivalen a las estimaciones originales de las User Stories vinculadas ni deben sumarse a ellas. **Esfuerzo estimado: 21 horas-persona.** Las horas son referenciales y no corresponden a horas trabajadas registradas. El estado *To Review* conserva el corte inicial del backlog. Los Pull Requests #22 del frontend y #1 del backend fueron integrados en `develop` el 29/11/2026, como se documenta en 5.2.4.4; esa integración no demuestra por sí sola la aceptación funcional en producción.
+
+**Actividades de cierre propuestas para la coordinación grupal:**
+
+| Work-item | Resultado esperado | Estado de referencia |
+|:---|:---|:---|
+| Revisión de cambios y contratos por Bounded Context | Pull Requests revisados, observaciones atendidas y decisión de integración registrada. | To Do |
+| Validación de autenticación e integración de servicios | Evidencia de ejecución de los flujos principales con los entornos y datos de prueba autorizados. | To Do |
+| Seguimiento de los hallazgos de validación | Vincular las mejoras comprobadas y las oportunidades restantes con el Product Backlog. | To Do |
+| Consolidación de evidencias y documentación final | Informe, registro de versiones, Student Outcome, anexos y analíticas de colaboración coherentes. | In Process |
+| Release Review | Verificar las versiones desplegadas, registrar las evidencias funcionales y consolidar los materiales audiovisuales. | To Do |
+
+Las actividades de cierre se gestionarán mediante el tablero del Sprint.
+
+---
+
+#### 5.2.4.4. Development Evidence for Sprint Review
+<a id="5-2-4-4-development-evidence-for-sprint-review"></a>
+
+La evolución técnica se realizó sobre los productos construidos durante los sprints anteriores, preservando las convenciones de *GitFlow*, *Conventional Commits* y la separación por *Bounded Contexts*. La muestra de desarrollo examinada para este corte comprende seis commits del frontend y cuatro del backend publicados el 29 de noviembre de 2026, agrupados en dos ramas de trabajo y presentados mediante Pull Requests hacia `develop`.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [5839522](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/5839522) | `refactor(documents): remove redundant styles and legacy navigation` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [9015fa4](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/9015fa4) | `refactor(shared): centralize and update backend API base URL` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [0ec26a7](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/0ec26a7) | `refactor(reports): remove redundant styles and legacy navigation from audit report` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [a71654f](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/a71654f) | `refactor(reports): remove redundant styles and legacy navigation from compliance summary` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [fea5513](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/fea5513) | `test(auth): add unit tests for AuthHttpAdapter` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [3a61271](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/3a61271) | `fix(auth): differentiate login error messages by HTTP status and stage` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [9ee1de0](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/9ee1de0) | `perf(monitoring): avoid redundant get-all query when filtering measurements` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [473e2bc](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/473e2bc) | `refactor(incidents): extract status and severity command assemblers` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [1c56dfb](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/1c56dfb) | `docs(api): improve OpenAPI annotations for evidence and reports controllers` | — | 2026-11-29 |
+| RoadWatch-OS-Backend | `ft-backend-improvements` | [dfbb88f](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/dfbb88f) | `test(monitoring): add unit tests for EnvironmentalMeasurementCommandServiceImpl` | — | 2026-11-29 |
+
+Los enlaces permiten consultar el detalle de cada cambio en GitHub.
+
+**Pull Requests de referencia:**
+
+- Backend: [Improve backend architecture, query performance, API documentation and unit tests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1).
+- Frontend: rama [`ft-ui-ux-improvements`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/tree/ft-ui-ux-improvements); Pull Request hacia `develop` creado según el registro de trabajo.
+
+**Estado de los Pull Requests:** ambos fueron aceptados e integrados en `develop` el 29 de noviembre de 2026.
+
+| Repository | Pull Request | Branch | Estado | Integrado por | Fecha de integración |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | [#22 Improve frontend maintainability, UI structure and authentication reliability](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22) | `ft-ui-ux-improvements` → `develop` | Merged | `pancorboitalo-design` | 2026-11-29 |
+| RoadWatch-OS-Backend | [#1 Improve backend architecture, query performance, API documentation and unit tests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1) | `ft-backend-improvements` → `develop` | Merged | `pancorboitalo-design` | 2026-11-29 |
+
+**Commits adicionales en el frontend:** además de la muestra anterior, el historial de `develop` en `RoadWatch-OS-Frontend` registra nuevos commits de Diaz De La Cruz, Sebastian Gabriel (`tipaso07`), Pancorbo Amorós, Italo Raul (`pancorboitalo-design`) y Montes Chang, Piero Francisco (`PieroMchang`). Se excluyen los commits de merge.
+
+| Repository | Branch | Commit Id | Commit Message | Commit Message Body | Committed on (Date) |
+|:---|:---|:---|:---|:---|:---|
+| RoadWatch-OS-Frontend | `ft-ui-ux-improvements` | [4809b9d](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/4809b9d) | `style(auth): normalize auth store and unit test formatting` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [72b987a](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/72b987a) | `fix(auth): restore role permissions and update backend url` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [b663b3e](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/b663b3e) | `feat(auth): persist active session` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [96acb98](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/96acb98) | `feat(operations): add project and mitigation workflows` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [5e2de4a](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/5e2de4a) | `fix(frontend): mostrar nombres de puntos de monitoreo en mediciones y alertas` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [4952a30](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/4952a30) | `fix(frontend): display monitoring point names in measurements and alerts` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [e140e5c](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/e140e5c) | `fix(audit): filter documents by project and enable review downloads` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [692c120](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/692c120) | `fix(incidents): display newly registered mitigation actions` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [fe3641d](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/fe3641d) | `fix(evidence): enable downloads from evidence library` | — | 2026-11-29 |
+| RoadWatch-OS-Frontend | `develop` | [93470b8](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/93470b8) | `feat(projects): add monitoring point registration` | — | 2026-11-29 |
+
+El commit `4809b9d` forma parte de la rama del Pull Request #22. Los demás se registran después de su integración en `develop` y amplían los flujos de autenticación, proyectos, incidencias, auditoría y evidencias. En el backend no se registran commits posteriores a la integración del Pull Request #1 al corte examinado.
+
+![Pull Request del backend](../assets/images/chapter5/tb2-backend-pr.png)
+
+*Pull Request del backend hacia develop.*
+
+![Pull Request del frontend](../assets/images/chapter5/tb2-frontend-pr.png)
+
+*Pull Request del frontend hacia develop.*
+
+---
+
+#### 5.2.4.5. Execution Evidence for Sprint Review
+<a id="5-2-4-5-execution-evidence-for-sprint-review"></a>
+
+La verificación técnica de las ramas examinadas se realizó mediante compilación local y pruebas automatizadas aisladas. Los resultados complementan las evidencias de implementación y permiten identificar el alcance de las comprobaciones previas a la integración.
+
+##### Frontend Web Application
+
+| Aspecto verificado | Resultado | Alcance |
+|:---|:---|:---|
+| Compilación Angular | Exitosa, incluida la verificación posterior al formateo de los archivos de autenticación. | Verificación de plantillas, tipado y presupuestos de compilación. |
+| Pruebas automatizadas | 26 superadas: 25 nuevas y una preexistente. | Once pruebas de `AuthHttpAdapter` y catorce de `AuthStore`; no sustituyen una prueba de autenticación contra el backend real. |
+| Refactorización de vistas | Reducción neta de 928 líneas en tres vistas. | Eliminación de estructura y estilos redundantes sin incorporar nuevas funcionalidades de usuario. |
+
+| Chunk | Antes (kB) | Después (kB) |
+|:---|---:|---:|
+| Normative documents | 31.09 | 24.48 |
+| Audit report | 18.13 | 10.46 |
+| Compliance summary | 17.91 | 12.28 |
+| **Total de los tres chunks** | **67.13** | **47.22** |
+
+La reducción conjunta fue de aproximadamente **29.7 %**, calculada sobre los tres chunks indicados, no sobre el bundle completo ni sobre el tiempo de carga en producción. La validación visual de las vistas refactorizadas debe complementar estos resultados.
+
+![Pruebas automatizadas del frontend](../assets/images/chapter5/tb2-frontend-tests.png)
+
+*Ejecución de las 26 pruebas automatizadas del frontend.*
+
+![Compilación Angular del frontend](../assets/images/chapter5/tb2-frontend-build.png)
+
+*Compilación de producción y tamaños de los chunks de la aplicación web.*
+
+##### RESTful API
+
+| Aspecto verificado | Resultado | Alcance |
+|:---|:---|:---|
+| Compilación Java 17 | 325 archivos de producción compilados satisfactoriamente. | Maven Wrapper, sin iniciar el contexto completo de Spring. |
+| Pruebas seleccionadas | 29 superadas, cero fallos, errores u omitidas; 19 nuevas. | Seis de consultas de mediciones, seis de ensambladores y controlador de incidencias, siete del servicio de mediciones y diez preexistentes. |
+| Optimización de consultas | Dos a una invocación del servicio de consulta en solicitudes filtradas válidas. | Verificada mediante Mockito; no corresponde a una medición de latencia o número de sentencias SQL en producción. |
+
+En conjunto, las dos ejecuciones registraron 55 pruebas superadas, de las cuales 44 fueron incorporadas en esta muestra de mejoras. No se obtuvo una medición porcentual de cobertura ni se ejecutó la suite completa del backend. Las pruebas aisladas tampoco acreditan transacciones reales de MySQL o la integración de todos los servicios.
+
+La conexión de autenticación desde el frontend local presentó incidencias de CORS y una solicitud de acceso con credenciales de prueba recibió HTTP 401. Se mejoró la distinción entre mensajes de error, pero el acceso real de extremo a extremo continúa siendo una comprobación de integración por realizar.
+
+![Pruebas seleccionadas del backend](../assets/images/chapter5/tb2-backend-tests.png)
+
+*Ejecución de las 29 pruebas seleccionadas del backend mediante Maven.*
+
+---
+
+#### 5.2.4.6. Services Documentation Evidence for Sprint Review
+<a id="5-2-4-6-services-documentation-evidence-for-sprint-review"></a>
+
+Como complemento a los servicios REST implementados en el Sprint 3, se ampliaron las anotaciones OpenAPI de los contextos *Document & Evidence Management* y *Reports & Compliance Management*. El commit `1c56dfb` incorpora agrupaciones de operaciones, descripciones de endpoints, respuestas HTTP y esquemas de descarga, conservando las rutas, firmas y lógica de negocio existentes.
+
+| Bounded Context | Controlador | Endpoints | Documentación incorporada |
+|:---|:---|---:|:---|
+| Document & Evidence | `EvidenceController` | 4 | Operaciones de consulta y subida; descarga binaria con tipo de contenido dinámico, representado en OpenAPI mediante `*/*`. |
+| Document & Evidence | `NormativeDocumentController` | 5 | Consulta, creación y versionado de documentos; descarga `application/octet-stream`; esquema de errores de validación. |
+| Document & Evidence | `RequiredDocumentController` | 2 | Consulta y creación de requisitos documentales; esquema de errores de validación. |
+| Reports & Compliance | `ComplianceController` | 3 | Descripciones de resumen de cumplimiento, KPIs y consulta por proyecto. |
+| Reports & Compliance | `ReportController` | 5 | Consulta, generación y emisión de reportes; descarga `application/pdf`; documentación de validación y respuestas sin cuerpo cuando corresponde. |
+| **Total** | **5 controladores** | **19** | **3 operaciones de descarga binaria** |
+
+La mejora fue comprobada mediante revisión del código y compilación satisfactoria de la rama de backend. El documento OpenAPI generado y su representación en Swagger UI deben verificarse al integrar los cambios. La documentación no modifica el comportamiento de los endpoints ni resuelve por sí misma la configuración de HTTP/HTTPS del entorno desplegado.
+
+![Documentación OpenAPI en el código fuente](../assets/images/chapter5/tb2-openapi-evidence.png)
+
+*Evidencia de las mejoras en las anotaciones OpenAPI de los controladores REST.*
+
+---
+
+#### 5.2.4.7. Software Deployment Evidence for Sprint Review
+<a id="5-2-4-7-software-deployment-evidence-for-sprint-review"></a>
+
+RoadWatch OS cuenta con Landing Page en GitHub Pages, aplicación web en Vercel y backend en Railway. Los Pull Requests [#22 del frontend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/pull/22) y [#1 del backend](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/pull/1) fueron integrados en `develop` el 29/11/2026, según el registro de la sección 5.2.4.4. Los HEAD de referencia consultados en `origin/develop` el 30/11/2026 son `14667f` (frontend) y `14a05fd` (backend); estos identifican el estado de las ramas, no los commits efectivamente desplegados.
+
+El frontend centralizó la URL base del backend en `src/app/shared/config/api.config.ts`, utilizando el hostname de Railway comunicado al equipo. Esta modificación facilita la actualización de la configuración HTTP desde un único punto, sin acreditar por sí misma la conectividad funcional.
+
+- Backend público: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/>.
+- Swagger UI abierto el 30/11/2026: <https://roadwatch-os-backend-production-d328ef14.up.railway.app/swagger-ui/swagger-ui/index.html>. La configuración del código declara `/swagger-ui/index.html`; en la instancia pública esa ruta redirigió a la URL anterior, que mostró «RoadWatch OS API». Por eso se conserva el destino que realmente abrió la interfaz.
+- Frontend público: <https://roadwatch-os-frontend.vercel.app/auth/login>; la página de acceso abrió el 30/11/2026.
+- Prueba REST pública del 30/11/2026: `GET https://roadwatch-os-backend-production-d328ef14.up.railway.app/api/v1/plans` respondió con un arreglo JSON de tres planes: BASE, PROFESSIONAL y ENTERPRISE. Esta lectura confirma que el endpoint responde; no identifica por sí sola el origen MySQL de esos datos.
+
+La matriz de despliegue final aportada por el equipo identifica las siguientes plataformas, ramas declaradas y SHA. Los tres identificadores se resolvieron en los repositorios locales; la correspondencia exacta entre cada commit y el artefacto servido por la URL pública depende del registro de despliegue de cada plataforma.
+
+| Componente | Plataforma | Rama declarada para producción | SHA indicado | Contraste con el repositorio local |
+|:---|:---|:---|:---|:---|
+| Landing Page | GitHub Pages | `main` | [`7054134`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage/commit/7054134) | `705413497e8e850a6567d50a36cd3fefb74246eb` aparece en `origin/develop`, pero no en `origin/main` local; corresponde a `Add features-layout class for grid layout`. Verificar la rama publicada en Pages. |
+| Frontend Web Application | Vercel | `main` | [`b5d9257`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend/commit/b5d9257) | `b5d9257d61cf9c8bb8f4401e8716909dab130585` está en `origin/main` y corresponde a `merge: release frontend to main`. |
+| RESTful API | Railway | `main` | [`4ddf5fb`](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend/commit/4ddf5fb) | `4ddf5fbf49a5bba1e61dcae617619648f12eddb4` está en `origin/main` y corresponde a `merge: release backend to main`. |
+| MySQL | Railway, mismo proyecto del backend | No aplica | No aplica | Las capturas anteriores muestran el servicio y sus tablas; falta contrastar una operación REST con los registros persistidos. |
+
+La captura aportada indica los SHA abreviados de Vercel y Railway; el identificador de Landing Page fue proporcionado aparte por el equipo. Aún faltan una captura de Swagger de esta versión y el registro reproducible de una lectura o escritura REST contrastada con MySQL. Los HEAD de `develop` y las capturas históricas de Sprint 3 no sustituyen esas pruebas.
+
+---
+
+#### 5.2.4.8. Team Collaboration Insights during Sprint
+<a id="5-2-4-8-team-collaboration-insights-during-sprint"></a>
+
+La colaboración del equipo se sustenta en la construcción progresiva de los módulos del producto y en su evolución mediante ramas de trabajo, control de versiones y revisión de cambios. Las mejoras de esta iteración se apoyan en componentes cuya implementación y diseño fueron distribuidos entre los integrantes durante los sprints anteriores.
+
+| Miembro del equipo | Base de contribución documentada en el ciclo de desarrollo | Relación con la consolidación del producto |
+|:---|:---|:---|
+| Cabrera Sotelo, Camila Celeste | Diseño UX/UI y frontend de Identity & Access y Subscription; servicios de Incident & Mitigation y documentación de componentes. | Los contratos y modelos de autenticación e incidencias constituyen la base sobre la que se incorporan las pruebas y los ensambladores. |
+| Conde Huashuayo, Sebasthian Alex | Frontend de Project Management; backend de Document & Evidence y Reports & Compliance; documentación del Event Storming. | Los servicios y contratos documentales y de reportes permiten ampliar la documentación OpenAPI sin alterar sus responsabilidades. |
+| Diaz De La Cruz, Sebastian Gabriel | Frontend de Document & Evidence y Reports & Compliance, App Shell compartido, servicios de autenticación y suscripciones e integración del backend. | La estructura compartida y los servicios existentes sustentan la refactorización de vistas, la centralización HTTP y las pruebas de autenticación. |
+| Montes Chang, Piero Francisco | Environmental Monitoring y documentación de modelos y diagramas; apoyo técnico transversal. | Las pruebas de consultas, umbrales, alertas y eventos complementan las funcionalidades de monitoreo, junto con las mejoras de mantenibilidad y documentación de otros contextos. |
+| Pancorbo Amorós, Italo Raul | Frontend de Incident & Mitigation, backend de Project Management y documentación de requisitos y alcance del MVP. | Los flujos de incidencias, proyectos y puntos de monitoreo aportan el contexto funcional para revisar la consistencia de las mejoras de servicios y los escenarios de integración. |
+
+La colaboración se complementa con las actividades de diseño, análisis de requisitos, validación con usuarios, documentación y coordinación de los productos, registradas a lo largo del ciclo de desarrollo.
+
+Para TB2, el [historial de commits del informe](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commits/develop/) y las [analíticas de colaboradores](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/graphs/contributors) permiten revisar la actividad documental. La muestra de commits sin merges desde el 25/11/2026 identifica los siguientes aportes; no representa todas las tareas del equipo ni reemplaza las contribuciones de los repositorios de producto.
+
+| Integrante | Evidencia del informe en TB2 |
+|:---|:---|
+| Camila Cabrera | [Sprint 4, tablero y Pull Requests](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/6b30f97); actualización de enlaces y registro de versiones. |
+| Italo Pancorbo | [Story points del Sprint 4](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/cecd912) y [Student Outcome TB2](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/0d160e0). |
+| Piero Montes | [Auditoría técnica del informe](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/14e9ddd), evaluación heurística y documentación de arquitectura. |
+| Sebastian Gabriel Diaz | [Enlaces de exposiciones en el Anexo C](https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report/commit/883dc08). |
+| Sebasthian Conde | Sin commit individual identificado en esta muestra del informe; sus responsabilidades de producto se describen en la tabla anterior. |
+
+Para completar la evidencia gráfica de colaboración de TB2 se requieren capturas auténticas de GitHub Insights y del historial de commits del informe; las imágenes de Sprint 3 no se presentan como capturas de TB2.
+
+---
+
+
 ## 5.3. Validation Interviews
 
-En esta sección se documenta el diseño de las entrevistas de validación de RoadWatch OS y se preparan los registros para los dos segmentos objetivo. Las respuestas, observaciones y evidencias se completarán a partir de las entrevistas realizadas; las tablas siguientes no representan resultados todavía.
+Esta sección reúne el diseño, las respuestas y los hallazgos de las entrevistas de validación realizadas con representantes de los dos segmentos objetivo. Las tablas y evidencias que siguen registran resultados observados en esas sesiones y permiten relacionar los hallazgos con las mejoras propuestas para RoadWatch OS.
 
 ### 5.3.1. Diseño de Entrevistas
 
@@ -1013,9 +1297,39 @@ Los hallazgos constituyen oportunidades de mejora derivadas de las entrevistas d
 
 ---
 
+#### Seguimiento de la evaluación heurística — TB2
+
+A partir de los hallazgos de las entrevistas de validación, se propone una priorización de las mejoras considerando su impacto en las tareas de ambos segmentos objetivo. Se utiliza la escala de severidad establecida en el formato de evaluación del curso.
+
+| Nivel | Descripción |
+|:---:|:---|
+| 1 | Problema superficial |
+| 2 | Problema menor |
+| 3 | Problema mayor |
+| 4 | Problema muy grave |
+
+| ID | Problema identificado | Severidad propuesta | Heurística o principio | Comprobación requerida |
+|:---|:---|:---:|:---|:---|
+| H01 | Falta de orientación ante una alerta crítica. | 3 | Visibilidad del estado del sistema | Mostrar las acciones siguientes y los responsables asociados. |
+| H02 | Falta de unidades y límites de referencia junto a las mediciones. | 3 | Correspondencia con el mundo real | Verificar la presentación de unidades y umbrales en la interfaz. |
+| H03 | Búsqueda de proyectos mediante identificadores. | 2 | Reconocimiento antes que recuerdo / Arquitectura de información: Findable | Permitir la búsqueda por nombre del proyecto. |
+| H04 | Dificultad para distinguir versiones vigentes y estados de acciones. | 3 | Consistencia y estándares | Identificar visualmente versiones vigentes y estados de acciones. |
+| H05 | Dificultades en la vista previa y confirmación de reportes. | 3 | Prevención de errores | Comprobar la vista previa y el resumen de confirmación. |
+| H06 | Acceso indirecto a evidencias y documentos relacionados. | 2 | Arquitectura de información: Findable | Facilitar y comprobar la navegación hacia registros de respaldo. |
+
+##### Mejoras técnicas relacionadas
+
+La refactorización de vistas documentales y de reportes mejora su mantenibilidad, mientras que las pruebas de umbrales verifican reglas del backend. Estas actividades no acreditan la resolución de los hallazgos H01–H06.
+
+En autenticación se implementó la diferenciación de mensajes según el estado HTTP y la etapa del acceso, relacionada con el reconocimiento, diagnóstico y recuperación de errores. Se verificó el comportamiento mediante 14 pruebas de AuthStore y 11 pruebas de AuthHttpAdapter. La comprensión de los mensajes y el acceso de extremo a extremo requieren validación funcional.
+
+##### Diseño inclusivo y aceptación
+
+Se propone comprobar la identificación de estados mediante texto e iconografía complementaria al color, el contraste, la navegación mediante teclado y la comprensión de mensajes de error. Las severidades propuestas y las mejoras pendientes se revisarán con el equipo y se contrastarán mediante pruebas de aceptación y nuevas sesiones de validación.
+
 ### 5.4. Video About-the-Product
 
-Como parte de la entrega AV2, el equipo de **VíaNexo** elaboró el video *About-the-Product* de **RoadWatch OS**, cuyo propósito es presentar la propuesta de valor de la plataforma y comunicar sus principales funcionalidades a los segmentos objetivo: empresas constructoras viales y empresas supervisoras y consultoras ambientales.
+Para AV2, el equipo de **VíaNexo** elaboró una versión del video *About-the-Product* de **RoadWatch OS**, cuyo propósito es presentar la propuesta de valor de la plataforma y comunicar sus principales funcionalidades a los segmentos objetivo: empresas constructoras viales y empresas supervisoras y consultoras ambientales.
 
 RoadWatch OS propone una solución digital para centralizar la gestión de proyectos viales, el monitoreo ambiental, el seguimiento de alertas e incidencias, la administración de evidencias y documentos normativos, y la generación de reportes de cumplimiento.
 
@@ -1036,6 +1350,6 @@ El video está dirigido a potenciales usuarios y clientes, utilizando un lenguaj
 | **Microsoft Stream** | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJycmFsTW9kZSI6IldlYiIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=AB0p8t) |
 | **YouTube** | [Ver video en YouTube](https://youtu.be/-9enNXuyJ3s) |
 
-El material audiovisual constituye una evidencia de la comunicación de la propuesta de solución de RoadWatch OS y complementa la documentación técnica y funcional desarrollada durante el proyecto.
+Esta grabación y su captura corresponden a AV2 y se conservan como antecedente. Para presentarla como versión final de TB2 falta incorporar el enlace y la evidencia de la grabación final, comprobar su duración de 1 a 3 minutos, sus publicaciones en Microsoft Stream y YouTube y su inserción en la Landing Page. La versión AV2 de 05:00 no acredita ese requisito de TB2.
 
 ---

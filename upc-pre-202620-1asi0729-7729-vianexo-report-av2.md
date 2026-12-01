@@ -40,7 +40,7 @@ Proyecto<br>
 
 <div style="page-break-after: always;"></div>
 
-## Registro de Versiones del Informe
+# Registro de versiones del informe
 
 | Versión | Fecha | Autores | Descripción de modificación |
 | :--- | :--- | :--- | :--- |
@@ -52,129 +52,127 @@ Proyecto<br>
 
 <div style="page-break-after: always;"></div>
 
-# Project Report Collaboration Insights
+# Tabla de contenidos
 
-# Tabla de Contenidos
+## Capítulo I: Introducción
 
-## [Capítulo I: Introducción](#introduccion)
-
-- [1.1. Startup Profile](#1-1-startup-profile)
-  - [1.1.1. Descripción de la Startup](#1-1-1-descripcion-de-la-startup)
-  - [1.1.2. Perfiles de integrantes del equipo](#1-1-2-perfiles-de-los-miembros-del-equipo)
-- [1.2. Solution Profile](#1-2-solution-profile)
-  - [1.2.1. Antecedentes y problemática](#1-2-1-antecedentes-y-problematica)
-  - [1.2.2. Lean UX Process](#1-2-2-lean-ux-process)
-    - [1.2.2.1. Lean UX Problem Statements](#1-2-2-1-lean-ux-problem-statements)
-    - [1.2.2.2. Lean UX Assumptions](#1-2-2-2-lean-ux-assumptions)
-    - [1.2.2.3. Lean UX Hypothesis Statements](#1-2-2-3-lean-ux-hypothesis-statements)
-    - [1.2.2.4. Lean UX Canvas](#1-2-2-4-lean-ux-canvas)
-- [1.3. Segmentos objetivo](#1-3-segmentos-objetivos)
+- 1.1. Startup Profile
+  - 1.1.1. Descripción de la Startup
+  - 1.1.2. Perfiles de integrantes del equipo
+- 1.2. Solution Profile
+  - 1.2.1. Antecedentes y problemática
+  - 1.2.2. Lean UX Process
+    - 1.2.2.1. Lean UX Problem Statements
+    - 1.2.2.2. Lean UX Assumptions
+    - 1.2.2.3. Lean UX Hypothesis Statements
+    - 1.2.2.4. Lean UX Canvas
+- 1.3. Segmentos objetivo
 
 ---
 
-## [Capítulo II: Requirements Elicitation & Analysis](#2-requirements-elicitation-analysis)
+## Capítulo II: Requirements Elicitation & Analysis
 
-- [2.1. Competidores](#2-1-competidores)
-  - [2.1.1. Análisis competitivo](#2-1-1-analisis-competitivo)
-  - [2.1.2. Estrategias y tácticas frente a competidores](#2-1-2-estrategias-y-tacticas-frente-a-competidores)
-- [2.2. Entrevistas](#2-2-entrevistas)
-  - [2.2.1. Diseño de entrevistas](#2-2-1-diseno-de-entrevistas)
-  - [2.2.2. Registro de entrevistas](#2-2-2-registro-de-entrevistas)
-  - [2.2.3. Análisis de entrevistas](#2-2-3-analisis-de-entrevistas)
-- [2.3. Needfinding](#2-3-needfinding)
-  - [2.3.1. User Personas](#2-3-1-user-personas)
-  - [2.3.2. User Task Matrix](#2-3-2-user-task-matrix)
-  - [2.3.3. User Journey Mapping](#2-3-3-user-journey-mapping)
-  - [2.3.4. Empathy Mapping](#2-3-4-empathy-mapping)
-- [2.4. Big Picture Event Storming](#2-4-big-picture-eventstorming)
-- [2.5. Ubiquitous Language](#2-5-ubiquitous-language)
-
----
-
-## [Capítulo III: Requirements Specification](#3-requirements-specification)
-
-- [3.1. User Stories](#3-1-user-stories)
-- [3.2. Impact Mapping](#3-2-impact-mapping)
-- [3.3. Product Backlog](#3-3-product-backlog)
+- 2.1. Competidores
+  - 2.1.1. Análisis competitivo
+  - 2.1.2. Estrategias y tácticas frente a competidores
+- 2.2. Entrevistas
+  - 2.2.1. Diseño de entrevistas
+  - 2.2.2. Registro de entrevistas
+  - 2.2.3. Análisis de entrevistas
+- 2.3. Needfinding
+  - 2.3.1. User Personas
+  - 2.3.2. User Task Matrix
+  - 2.3.3. User Journey Mapping
+  - 2.3.4. Empathy Mapping
+- 2.4. Big Picture Event Storming
+- 2.5. Ubiquitous Language
 
 ---
 
-## [Capítulo IV: Product Design](#4-product-design)
+## Capítulo III: Requirements Specification
 
-- [4.1. Style Guidelines](#4-1-style-guidelines)
-  - [4.1.1. General Style Guidelines](#4-1-1-general-style-guidelines)
-  - [4.1.2. Web Style Guidelines](#4-1-2-web-style-guidelines)
-- [4.2. Information Architecture](#4-2-information-architecture)
-  - [4.2.1. Organization Systems](#4-2-1-organization-systems)
-  - [4.2.2. Labeling Systems](#4-2-2-labeling-systems)
-  - [4.2.3. SEO Tags and Meta Tags](#4-2-3-seo-tags-meta-tags)
-  - [4.2.4. Searching Systems](#4-2-4-searching-systems)
-  - [4.2.5. Navigation Systems](#4-2-5-navigation-systems)
-- [4.3. Landing Page UI Design](#4-3-landing-page-ui-design)
-  - [4.3.1. Landing Page Wireframe](#4-3-1-landing-page-wireframe)
-  - [4.3.2. Landing Page Mock-up](#4-3-2-landing-page-mock-up)
-- [4.4. Web Applications UX/UI Design](#4-4-web-applications-ux-ui-design)
-  - [4.4.1. Web Applications Wireframes](#4-4-1-web-applications-wireframes)
-  - [4.4.2. Web Applications Wireflow Diagrams](#4-4-2-web-applications-wireflow-diagrams)
-  - [4.4.3. Web Applications Mock-ups](#4-4-3-web-applications-mock-ups)
-  - [4.4.4. Web Applications User Flow Diagrams](#4-4-4-web-applications-user-flow-diagrams)
-- [4.5. Web Applications Prototyping](#4-5-web-applications-prototyping)
-- [4.6. Domain-Driven Software Architecture](#4-6-domain-driven-software-architecture)
-  - [4.6.1. Design-Level Event Storming.](#4-6-1-design-level-eventstorming)
-  - [4.6.2. Software Architecture Context Diagram](#4-6-2-software-architecture-context-diagram)
-  - [4.6.3. Software Architecture Container Diagrams](#4-6-3-software-architecture-container-diagrams)
-  - [4.6.4. Software Architecture Components Diagrams](#4-6-4-software-architecture-components-diagrams)
-- [4.7. Software Object-Oriented Design](#4-7-software-object-oriented-design)
-  - [4.7.1. Class Diagrams](#4-7-1-class-diagrams)
-- [4.8. Database Design](#4-8-database-design)
-  - [4.8.1. Database Diagram](#4-8-1-database-diagrams)
+- 3.1. User Stories
+- 3.2. Impact Mapping
+- 3.3. Product Backlog
 
 ---
 
-## [Capítulo V: Product Implementation, Validation & Deployment](#product-implementation-validation-deployment)
+## Capítulo IV: Product Design
 
-- [5.1. Software Configuration Management](#5-1-software-configuration-management)
-  - [5.1.1. Software Development Environment Configuration](#5-1-1-software-development-environment-configuration)
-  - [5.1.2. Source Code Management](#5-1-2-source-code-management)
-  - [5.1.3. Source Code Style Guide & Conventions](#5-1-3-source-code-style-guide-conventions)
-  - [5.1.4. Software Deployment Configuration](#5-1-4-software-deployment-configuration)
-- [5.2. Landing Page, Services & Applications Implementation](#5-2-landing-page-services-applications-implementation)
-  - [5.2.1. Sprint 1](#5-2-1-sprint-1)
-    - [5.2.1.1. Sprint Planning 1](#5-2-1-1-sprint-planning-1)
-    - [5.2.1.2. Aspect Leaders and Collaborators](#5-2-1-2-aspect-leaders-and-collaborators)
-    - [5.2.1.3. Sprint Backlog 1](#5-2-1-3-sprint-backlog-1)
-    - [5.2.1.4. Development Evidence for Sprint Review](#5-2-1-4-development-evidence-for-sprint-review)
-    - [5.2.1.5. Execution Evidence for Sprint Review](#5-2-1-5-execution-evidence-for-sprint-review)
-    - [5.2.1.6. Services Documentation Evidence for Sprint Review](#5-2-1-6-services-documentation-evidence-for-sprint-review)
-    - [5.2.1.7. Software Deployment Evidence for Sprint Review](#5-2-1-7-software-deployment-evidence-for-sprint-review)
-    - [5.2.1.8. Team Collaboration Insights during Sprint](#5-2-1-8-team-collaboration-insights-during-sprint)
-  - [5.2.2. Sprint 2](#5-2-2-sprint-2)
-    - [5.2.2.1. Sprint Planning 2](#5-2-2-1-sprint-planning-2)
-    - [5.2.2.2. Aspect Leaders and Collaborators](#5-2-2-2-aspect-leaders-and-collaborators)
-    - [5.2.2.3. Sprint Backlog 2](#5-2-2-3-sprint-backlog-2)
-    - [5.2.2.4. Development Evidence for Sprint Review](#5-2-2-4-development-evidence-for-sprint-review)
-    - [5.2.2.5. Execution Evidence for Sprint Review](#5-2-2-5-execution-evidence-for-sprint-review)
-    - [5.2.2.6. Services Documentation Evidence for Sprint Review](#5-2-2-6-services-documentation-evidence-for-sprint-review)
-    - [5.2.2.7. Software Deployment Evidence for Sprint Review](#5-2-2-7-software-deployment-evidence-for-sprint-review)
-    - [5.2.2.8. Team Collaboration Insights during Sprint](#5-2-2-8-team-collaboration-insights-during-sprint)
-  - [5.2.3. Sprint 3](#5-2-3-sprint-3)
-    - [5.2.3.1. Sprint Planning 3](#5-2-3-1-sprint-planning-3)
-    - [5.2.3.2. Aspect Leaders and Collaborators](#5-2-3-2-aspect-leaders-and-collaborators)
-    - [5.2.3.3. Sprint Backlog 3](#5-2-3-3-sprint-backlog-3)
-    - [5.2.3.4. Development Evidence for Sprint Review](#5-2-3-4-development-evidence-for-sprint-review)
-    - [5.2.3.5. Execution Evidence for Sprint Review](#5-2-3-5-execution-evidence-for-sprint-review)
-    - [5.2.3.6. Services Documentation Evidence for Sprint Review](#5-2-3-6-services-documentation-evidence-for-sprint-review)
-    - [5.2.3.7. Software Deployment Evidence for Sprint Review](#5-2-3-7-software-deployment-evidence-for-sprint-review)
-    - [5.2.3.8. Team Collaboration Insights during Sprint](#5-2-3-8-team-collaboration-insights-during-sprint)
-- [5.3. Validation Interviews](#5-3-validation-interviews)
-  - [5.3.1. Diseño de Entrevistas](#5-3-1-diseno-de-entrevistas)
-  - [5.3.2. Registro de Entrevistas](#5-3-2-registro-de-entrevistas)
-  - [5.3.3. Evaluaciones según heurísticas](#5-3-3-evaluaciones-segun-heuristicas)
-- [5.4. Video About-the-Product](#5-4-video-about-the-product)
+- 4.1. Style Guidelines
+  - 4.1.1. General Style Guidelines
+  - 4.1.2. Web Style Guidelines
+- 4.2. Information Architecture
+  - 4.2.1. Organization Systems
+  - 4.2.2. Labeling Systems
+  - 4.2.3. SEO Tags and Meta Tags
+  - 4.2.4. Searching Systems
+  - 4.2.5. Navigation Systems
+- 4.3. Landing Page UI Design
+  - 4.3.1. Landing Page Wireframe
+  - 4.3.2. Landing Page Mock-up
+- 4.4. Web Applications UX/UI Design
+  - 4.4.1. Web Applications Wireframes
+  - 4.4.2. Web Applications Wireflow Diagrams
+  - 4.4.3. Web Applications Mock-ups
+  - 4.4.4. Web Applications User Flow Diagrams
+- 4.5. Web Applications Prototyping
+- 4.6. Domain-Driven Software Architecture
+  - 4.6.1. Design-Level Event Storming.
+  - 4.6.2. Software Architecture Context Diagram
+  - 4.6.3. Software Architecture Container Diagrams
+  - 4.6.4. Software Architecture Components Diagrams
+- 4.7. Software Object-Oriented Design
+  - 4.7.1. Class Diagrams
+- 4.8. Database Design
+  - 4.8.1. Database Diagram
 
 ---
 
-## [Conclusiones](#conclusiones)
+## Capítulo V: Product Implementation, Validation & Deployment
+
+- 5.1. Software Configuration Management
+  - 5.1.1. Software Development Environment Configuration
+  - 5.1.2. Source Code Management
+  - 5.1.3. Source Code Style Guide & Conventions
+  - 5.1.4. Software Deployment Configuration
+- 5.2. Landing Page, Services & Applications Implementation
+  - 5.2.1. Sprint 1
+    - 5.2.1.1. Sprint Planning 1
+    - 5.2.1.2. Aspect Leaders and Collaborators
+    - 5.2.1.3. Sprint Backlog 1
+    - 5.2.1.4. Development Evidence for Sprint Review
+    - 5.2.1.5. Execution Evidence for Sprint Review
+    - 5.2.1.6. Services Documentation Evidence for Sprint Review
+    - 5.2.1.7. Software Deployment Evidence for Sprint Review
+    - 5.2.1.8. Team Collaboration Insights during Sprint
+  - 5.2.2. Sprint 2
+    - 5.2.2.1. Sprint Planning 2
+    - 5.2.2.2. Aspect Leaders and Collaborators
+    - 5.2.2.3. Sprint Backlog 2
+    - 5.2.2.4. Development Evidence for Sprint Review
+    - 5.2.2.5. Execution Evidence for Sprint Review
+    - 5.2.2.6. Services Documentation Evidence for Sprint Review
+    - 5.2.2.7. Software Deployment Evidence for Sprint Review
+    - 5.2.2.8. Team Collaboration Insights during Sprint
+  - 5.2.3. Sprint 3
+    - 5.2.3.1. Sprint Planning 3
+    - 5.2.3.2. Aspect Leaders and Collaborators
+    - 5.2.3.3. Sprint Backlog 3
+    - 5.2.3.4. Development Evidence for Sprint Review
+    - 5.2.3.5. Execution Evidence for Sprint Review
+    - 5.2.3.6. Services Documentation Evidence for Sprint Review
+    - 5.2.3.7. Software Deployment Evidence for Sprint Review
+    - 5.2.3.8. Team Collaboration Insights during Sprint
+- 5.3. Validation Interviews
+  - 5.3.1. Diseño de Entrevistas
+  - 5.3.2. Registro de Entrevistas
+  - 5.3.3. Evaluaciones según heurísticas
+- 5.4. Video About-the-Product
+
+---
+
+## Conclusiones
 <a id="conclusiones"></a>
 
 ### Conclusiones
@@ -199,7 +197,7 @@ Proyecto<br>
 
 ---
 
-## [Bibliografía](#bibliografia)
+## Bibliografía
 <a id="bibliografia"></a>
 
 Brown, S. (s. f.). *Structurizr - Embedding diagrams*. Structurizr. https://docs.structurizr.com/cloud/embed
@@ -246,15 +244,15 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 
 
 
-## [Anexos](#anexos)
+## Anexos
 <a id="anexos"></a>
 
-- [Anexo A: Prototipos y Diseño](#anexo-a-prototipos-y-diseno)
-- [Anexo B: Gestión del Proyecto](#anexo-b-gestion-del-proyecto)
-- [Anexo C: Videos de Exposiciones](#anexo-c-videos-de-exposiciones)
-- [Anexo D: Repositorios y Despliegues](#anexo-d-repositorios-y-despliegues)
-- [Anexo E: Videos de Validación y Presentación del Producto](#anexo-e-videos-de-validacion-y-presentacion)
-- [ABET – EAC - Student Outcome 3](#abet-eac-student-outcome-3)
+- Anexo A: Prototipos y Diseño
+- Anexo B: Gestión del Proyecto
+- Anexo C: Videos de Exposiciones
+- Anexo D: Repositorios y Despliegues
+- Anexo E: Videos de Validación y Presentación del Producto
+- ABET – EAC - Student Outcome 3
 
 <div style="text-align: left; max-width: 900px; margin: 0 auto;">
 
@@ -290,7 +288,7 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Entrega | Título | Enlace |
 |---|---|---|
 | AV1 | Exposición AV1 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQD_LnHNx-HqRqv-HFAjJ1qpAS--FQJu5dsHsXaKySKqQjY?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=UE0Qfp |
-| TB1 | Exposición TB1 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQBv2exzNrqBSrXMzGM1jBgYASk-nrAZWRl3pYsNgxF8844?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=66IAzR|
+| TB1 | Exposición TB1 — RoadWatch OS | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQBv2exzNrqBSrXMzGM1jBgYASk-nrAZWRl3pYsNgxF8844?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=66IAzR |
 | AV2 | Exposición AV2 — RoadWatch OS |https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQCAPsJLPwHNSIhicDCn7uTPAWiXR4MqPgD5Hb1yZJUiOuQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=5q0Y8a https://youtu.be/7SikAQk__qM |
 | TB2 | Exposición TB2 — RoadWatch OS | |
 
@@ -323,7 +321,7 @@ UXPressia. (s. f.). *User vs. Buyer Persona: Differences and free template*. htt
 | Video de validación — Segmento 2, Angie Cuya | https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCNFffK_lqoTZJj9FQ2qr8gATUKWnJMGmx5yxSGesEvLCU?e=ZQPETb |
 | Video About-the-Product (YouTube) | https://youtu.be/-9enNXuyJ3s |
 | Video About-the-Product (Microsoft Stream) | https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXcifX0%3D&e=AB0p8t |
-| Video About-the-Team | https://upcedupe-my.sharepoint.com/personal/u202410421_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410421%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0729%2D7729%2Droadwatch%2Dos%2Dabout%2Dthe%2Dteam%2Dsprint%2D3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0=&ga=1|
+| Video About-the-Team | https://upcedupe-my.sharepoint.com/personal/u202410421_upc_edu_pe/_layouts/15/stream.aspx?id=%2Fpersonal%2Fu202410421%5Fupc%5Fedu%5Fpe%2FDocuments%2Fupc%2Dpre%2D202620%2D1asi0729%2D7729%2Droadwatch%2Dos%2Dabout%2Dthe%2Dteam%2Dsprint%2D3%2Emp4&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0=&ga=1 |
 
 </div>
 
@@ -686,7 +684,7 @@ El principal beneficio para este segmento es disponer de una visión organizada 
 
 ---
 
-# Requirements Elicitation & Analysis
+# Capítulo II: Requirements Elicitation & Analysis
 <a id="2-requirements-elicitation-analysis"></a>
 
 ## 2.1 Competidores
@@ -945,7 +943,7 @@ Los participantes de este segmento corresponden a profesionales involucrados en 
 | Cargo | Lider de gestión de proyectos viales |
 | Años de experiencia | 10 |
 | Evidencia |<img src="assets/images/chapter2/EnvidenciaAlfonso.jpeg" alt="Evidencia entrevista Luis Alfonso" width="400">  |
-| Enlace de video | [Ver Grabación del Video (SharePoint/OneDrive)](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQC5hE5D4yYbSoeDSpUqJJhtAVSoS5G6YbZyQICU7nfboMs?e=oIDYf7) |
+| Enlace de video | Ver Grabación del Video (SharePoint/OneDrive) — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQC5hE5D4yYbSoeDSpUqJJhtAVSoS5G6YbZyQICU7nfboMs?e=oIDYf7 |
 | Inicio de entrevista | 0:00|
 | Duración | 17:54 |
 | Resumen | Alfonso es un ingeniero industrial que lleva trabajando 10 años en el puesto de Líder de gestión de proyectos viales. Esto comprende la construcción de proyectos viales tanto terrestres como de vía férrea, donde su principal función es asegurarse con su equipo de que los proyectos en ejecución cumplan con las normativas y compromisos aplicables. Comenta que lo máximo que suele administrar simultáneamente son poco más de 3 proyectos, de los cuales la prioridad se enfoca en aquel que se encuentre en un momento crítico o requiera atención inmediata. En cuanto a la comunicación, utiliza el correo electrónico para gestiones formales y WhatsApp para consultas rápidas de información. Para su trabajo emplea principalmente dispositivos portátiles (celular y laptop) para mantenerse al tanto de las situaciones en los distintos proyectos. Nos comenta que mantener organizado el proyecto en general —tomando en cuenta fotografías, mediciones e información— demanda tiempo adicional al emplear herramientas separadas como MS Project y Primavera. Lo que más tiempo le consume en la realización de estos proyectos es la planificación y consolidación de información previa para prevenir problemas de gestión o ambientales, ya que cualquier incumplimiento implicaría pérdidas de presupuesto, tiempo y reputación. |
@@ -961,7 +959,7 @@ Los participantes de este segmento corresponden a profesionales involucrados en 
 | Cargo | Jefe de SSOMA |
 | Años de experiencia | 12 años |
 | Evidencia |![Entrevista Alex Quintanilla](assets/images/chapter2/EntrevistaAlexQuintanilla.png)  |
-| Enlace de video | [Ver video](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e356_upc_edu_pe/IQDOHhvGbnQpQYQcNzJf3safAW7v3ItfV2NOiFdIGRSiGZc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7eKvFx) |
+| Enlace de video | Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241e356_upc_edu_pe/IQDOHhvGbnQpQYQcNzJf3safAW7v3ItfV2NOiFdIGRSiGZc?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=7eKvFx |
 | Duración | 0:00 - 3:16 |
 | Resumen | Alex Dante Quintanilla Pérez es Jefe de SSOMA con 12 años de experiencia en construcción vial. Actualmente gestiona 3 proyectos simultáneos con múltiples frentes de obra, lo que le obliga a delegar constantemente en supervisores de campo al no poder estar presente en todos los puntos a la vez. El registro de mediciones ambientales se realiza de forma manual mediante formatos físicos que luego se trasladan a hojas de cálculo Excel, y las evidencias fotográficas se comparten por WhatsApp o Messenger, reconociendo que no es el método ideal pero es el disponible actualmente. Ante una incidencia reciente de niveles de ruido elevados cerca de una zona residencial, la coordinación se realizó por llamadas telefónicas y la documentación se gestionó en un archivo Word, sin un sistema centralizado de seguimiento formal. Su mayor dificultad es la pérdida de tiempo al buscar registros históricos dispersos en múltiples archivos y grupos de WhatsApp, pudiendo tomar hasta media hora localizar información de un mes específico. Señala además que toda notificación depende de que alguien recuerde avisar manualmente, sin ningún tipo de alerta automática. Las consecuencias de no detectar un incumplimiento a tiempo incluyen multas, paralización de obra y pérdida del contrato en proyectos públicos. Como mejora principal, identifica la necesidad de un panel centralizado con visibilidad en tiempo real del estado de todos sus puntos de monitoreo y alertas automáticas ante sobrepasos de límites normativos, sin depender de terceros para enterarse de una desviación.|
 
@@ -1004,7 +1002,7 @@ Los participantes de este segmento corresponden a profesionales involucrados en 
   </tr>
   <tr>
     <td>Link</td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCMhQ7MolsyRKtp8PIvyZf8AYI-jf1wqdwDhOm84XWl-X8" target="_blank">Ver video</a></td>
+    <td>Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCMhQ7MolsyRKtp8PIvyZf8AYI-jf1wqdwDhOm84XWl-X8</td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1060,7 +1058,7 @@ Los participantes de este segmento corresponden a profesionales responsables de 
   </tr>
   <tr>
     <td>Link</td>
-    <td><a href="https://1drv.ms/v/c/113B281D1AF386CE/IQDGziSKN-XBRKO401eqvDWJARuiheeZ5hj3WNWlq3t0GE8?e=MV9WvJ" target="_blank">Ver video</a></td>
+    <td>Ver video — https://1drv.ms/v/c/113B281D1AF386CE/IQDGziSKN-XBRKO401eqvDWJARuiheeZ5hj3WNWlq3t0GE8?e=MV9WvJ</td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1113,7 +1111,7 @@ Los participantes de este segmento corresponden a profesionales responsables de 
   </tr>
   <tr>
     <td>Link</td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQAzGWBr_180TaX5r2Ce2iHmAa0uzBUXWMWKYnJheWzFmdM?e=lzPTKe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJWaWV3IiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" target="_blank">Ver video</a></td>
+    <td>Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQAzGWBr_180TaX5r2Ce2iHmAa0uzBUXWMWKYnJheWzFmdM?e=lzPTKe&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJWaWV3IiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1165,7 +1163,7 @@ Los participantes de este segmento corresponden a profesionales responsables de 
   </tr>
   <tr>
     <td>Link</td>
-    <td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQDGfGytNgvfQ4rcVobTw5pWAZyAVgsiLJHVdPOQr6odWDw" target="_blank">Ver video</a></td>
+    <td>Ver video — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQDGfGytNgvfQ4rcVobTw5pWAZyAVgsiLJHVdPOQr6odWDw</td>
   </tr>
   <tr>
     <td>Duración</td>
@@ -1518,7 +1516,7 @@ Los términos se presentan en inglés, acompañados por su equivalente en españ
 
 ---
 
-# Requirements Specification
+# Capítulo III: Requirements Specification
 <a id="3-requirements-specification"></a>
 
 ## 3.1. User Stories
@@ -1713,7 +1711,7 @@ A continuación, se presenta el **Product Backlog** priorizado de **RoadWatch OS
 
 ---
 
-# Product Design
+# Capítulo IV: Product Design
 <a id="4-product-design"></a>
 
 ## 4.1. Style Guidelines.
@@ -2652,7 +2650,7 @@ A continuación se presentan los Class Diagrams correspondientes a los siete Bou
 Modela el registro de usuarios, el control de acceso basado en roles (*RBAC*) y la autenticación mediante sesiones JWT. El agregado raíz `User` administra su estado (`UserStatus`: `ACTIVE`, `INACTIVE`, `PENDING`) y se asocia con `Role` (`RoleType`: `ADMIN`, `MANAGER`, `ENVIRONMENTAL_OFFICER`, `AUDITOR`), el cual compone (`◆`) los permisos granulares (`Permission`) que determinan qué comandos puede ejecutar cada actor (*Access Control Policy*). `AuthenticationService` verifica credenciales apoyándose en `PasswordEncoder` y emite instancias de `AuthToken` a través de `JwtTokenProvider`. Por su parte, `UserService` y `RoleService` gestionan el ciclo de vida de usuarios, roles y permisos mediante `UserRepository`, `RoleRepository` y `PermissionRepository`.
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (9).png" alt="Class Diagram - Identity and Access">
+  <img src="assets/images/plantuml-diagram (9).png" alt="Class Diagram - Identity and Access">
   <br><sub><em>Figura 12. Bounded Context 1 – Identity & Access Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2661,7 +2659,7 @@ Modela el registro de usuarios, el control de acceso basado en roles (*RBAC*) y 
 Representa el catálogo comercial de planes y el control de cuotas operativas por cuenta (`accountId`). El agregado raíz `Subscription` controla la vigencia y estado de la suscripción (`SubscriptionStatus`: `ACTIVE`, `INACTIVE`, `CANCELLED`) y referencia al `Plan` contratado (`PlanType`: `BASE`, `PROFESSIONAL`, `ENTERPRISE`), donde se establecen los topes `maxProjects` y `maxUsers`. `SubscriptionService` procesa la selección, activación, cambio y cancelación de planes, además de exponer los métodos `validateUserQuota` y `validateProjectQuota` requeridos síncronamente por las políticas *User Quota Policy* y *Project Quota Policy*.
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (12).png" alt="Class Diagram - Subscription Management">
+  <img src="assets/images/plantuml-diagram (12).png" alt="Class Diagram - Subscription Management">
   <br><sub><em>Figura 13. Bounded Context 2 – Subscription Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2670,7 +2668,7 @@ Representa el catálogo comercial de planes y el control de cuotas operativas po
 Gestiona el ciclo de vida de los proyectos viales (`ProjectStatus`: `ACTIVE`, `ARCHIVED`), la asignación del usuario responsable (`responsibleUserId`) y los puntos de monitoreo ambiental. El agregado raíz `Project` compone (`1` a `0..*`) las entidades `MonitoringPoint`, cada una de las cuales almacena sus coordenadas (`latitude`, `longitude`) y la referencia por identificador `normativeThresholdId` hacia el umbral normativo correspondiente. `ProjectService` y `MonitoringPointService` dirigen los comandos del contexto apoyándose en `ProjectRepository`, `MonitoringPointRepository` y `GeolocationClientAdapter`, el cual valida las coordenadas geográficas con el *Servicio de Mapas y Geolocalización* externo (*Geo-validation Policy*).
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (13).png" alt="Class Diagram - Project Management">
+  <img src="assets/images/plantuml-diagram (13).png" alt="Class Diagram - Project Management">
   <br><sub><em>Figura 14. Bounded Context 3 – Project Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2679,7 +2677,7 @@ Gestiona el ciclo de vida de los proyectos viales (`ProjectStatus`: `ACTIVE`, `A
 Encapsula el registro manual de mediciones ambientales (`IndicatorType`: `AIR`, `NOISE`, `WATER`), su evaluación frente a parámetros regulatorios y la gestión de alertas. Al registrarse una medición en `MeasurementService` vinculada a un `monitoringPointId`, `ThresholdEvaluationService` aplica la *Threshold Evaluation Policy* comparando el valor de `EnvironmentalMeasurement` contra los límites `warningLimit` y `maximumLimit` de `NormativeThreshold`, asignando el estado `COMPLIANT`, `WARNING` o `NON_COMPLIANT`. Cuando el resultado es preventivo o crítico, `AlertService` ejecuta la *Alert Generation Policy* creando una `EnvironmentalAlert` (`0..1`), la cual puede ser posteriormente reconocida (`acknowledgeAlert`).
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (14).png" alt="Class Diagram - Environmental Monitoring">
+  <img src="assets/images/plantuml-diagram (14).png" alt="Class Diagram - Environmental Monitoring">
   <br><sub><em>Figura 15. Bounded Context 4 – Environmental Monitoring: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2688,7 +2686,7 @@ Encapsula el registro manual de mediciones ambientales (`IndicatorType`: `AIR`, 
 Gobierna el ciclo de vida de las incidencias ambientales originadas automáticamente a partir de alertas críticas (*Auto-Incident Generation Policy*) o registradas durante la supervisión. El agregado raíz `EnvironmentalIncident` controla la severidad (`IncidentSeverity`: `LOW`, `MEDIUM`, `HIGH`, `CRITICAL`) y el estado en el flujo Kanban (`IncidentStatus`: `OPEN`, `IN_PROGRESS`, `RESOLVED`, `CLOSED`, `OVERDUE`), componiendo (`◆`) las acciones correctivas (`MitigationAction`), los comentarios de seguimiento (`IncidentComment`) y el registro auditable de transiciones (`IncidentStatusHistory`). `IncidentService` gestiona los cambios de estado —verificando previamente la *Evidence Required Policy*— y marca como vencidas las incidencias que superan su plazo de atención (*Overdue Check Policy*).
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (15).png" alt="Class Diagram - Incident and Mitigation">
+  <img src="assets/images/plantuml-diagram (15).png" alt="Class Diagram - Incident and Mitigation">
   <br><sub><em>Figura 16. Bounded Context 5 – Incident & Mitigation Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2697,7 +2695,7 @@ Gobierna el ciclo de vida de las incidencias ambientales originadas automáticam
 Administra las evidencias operativas de campo y el repositorio de documentos normativos por proyecto. El agregado `Evidence` asocia archivos fotográficos o documentales a mediciones (`measurementId`) o incidencias (`incidentId`), permitiendo a `EvidenceService` validar la existencia de respaldo probatorio (`hasEvidenceForIncident`) antes del cierre de una incidencia. Por su parte, el agregado raíz `NormativeDocument` controla su estado (`DocumentStatus`: `REQUIRED`, `UPLOADED`, `MISSING`) y compone su historial inmutable de versiones (`DocumentVersion` de `1` a `1..*`), mientras que `RequiredDocument` y `RequiredDocumentService` definen y verifican los documentos obligatorios por hito de auditoría.
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (16).png" alt="Class Diagram - Document and Evidence">
+  <img src="assets/images/plantuml-diagram (16).png" alt="Class Diagram - Document and Evidence">
   <br><sub><em>Figura 17. Bounded Context 6 – Document & Evidence Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2706,7 +2704,7 @@ Administra las evidencias operativas de campo y el repositorio de documentos nor
 Consolida los indicadores ambientales, el resumen de cumplimiento y los reportes de auditoría sin duplicar la lógica operativa de los demás módulos. `KpiService` y `ComplianceService` implementan la *KPI Projection Policy* y la *Compliance Projection Policy*, recalculando los agregados `EnvironmentalKpi` y `ComplianceSummary` por proyecto (`projectId`). Finalmente, `ReportService` gestiona la solicitud y generación de `AuditReport` (`ReportStatus`: `REQUESTED`, `GENERATED`, `FAILED`) aplicando la *Data Aggregation Policy* y delegando en `PdfExportService` la exportación del expediente en formato PDF.
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (17).png" alt="Class Diagram - Reports and Compliance">
+  <img src="assets/images/plantuml-diagram (17).png" alt="Class Diagram - Reports and Compliance">
   <br><sub><em>Figura 18. Bounded Context 7 – Reports & Compliance Management: diagrama de clases de dominio, servicios y repositorios.</em></sub>
 </div>
 
@@ -2787,7 +2785,7 @@ Estructura los proyectos viales en la tabla `projects` y sus ubicaciones de cont
 Contiene la tabla `normative_thresholds` para los límites regulatorios por tipo de indicador (`warning_limit`, `maximum_limit`, `unit`), la tabla `environmental_measurements` para las lecturas registradas en cada punto (`monitoring_point_id`, `value`, `measured_at`, `status`) y la tabla `environmental_alerts`, vinculada a la medición que originó la alerta mediante `measurement_id «FK, NOT NULL»`.
 
 <div align="center">
-  <img src="..\assets\images\plantuml-diagram (8).png" alt="Database Diagram - Environmental Monitoring">
+  <img src="assets/images/plantuml-diagram (8).png" alt="Database Diagram - Environmental Monitoring">
   <br><sub><em>Figura 22. Bounded Context 4 – Environmental Monitoring: diagrama de base de datos.</em></sub>
 </div>
 
@@ -2916,7 +2914,7 @@ https://github.com/DA-Open-Source-1ASI0729-2620-7729
 |:---|:---|
 | Landing Page | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-LandingPage |
 | Frontend Web Application | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Frontend.git |
-| Web Services (RESTful API) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend.git|
+| Web Services (RESTful API) | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Backend.git |
 | Project Report | https://github.com/DA-Open-Source-1ASI0729-2620-7729/RoadWatch-OS-Report |
 #### GitFlow Workflow
 
@@ -3283,10 +3281,10 @@ Durante el Sprint 2, el equipo trabajó sobre el repositorio de la Frontend Web 
 
 Al finalizar el Sprint 2, la Web Application cuenta con la estructura funcional de los **7 Bounded Contexts** definidos en la arquitectura. Los usuarios pueden iniciar sesión según su segmento (Empresa Constructora Vial o Empresa Supervisora / Consultora Ambiental), gestionar sus planes de suscripción, visualizar su portafolio de proyectos y puntos de monitoreo, registrar y consultar mediciones y alertas ambientales, gestionar incidencias y acciones de mitigación mediante un tablero Kanban interactivo, adjuntar evidencias y documentos normativos, y generar reportes consolidados de cumplimiento.
 
-![Evidencia del Front](/assets/images/chapter5/FrontEvidence.jpeg)
+![Evidencia del Front](assets/images/chapter5/FrontEvidence.jpeg)
 **Video de navegación de la Web Application (Sprint 2):**  
 
-[Ver video de demostración del Sprint 2](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQCFRFdP6q8ZRJBC7Daji-IfAVr9wVVrikD0aTOqE_KlONk?e=uweOJY)
+Ver video de demostración del Sprint 2 — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202418029_upc_edu_pe/IQCFRFdP6q8ZRJBC7Daji-IfAVr9wVVrikD0aTOqE_KlONk?e=uweOJY
 
 ---
 
@@ -3333,7 +3331,7 @@ La primera versión funcional de la Frontend Web Application fue integrada y des
 
 URL de la Web Application desplegada (QA):  
 
-[*(Enlace al entorno de QA de VíaNexo / RoadWatch OS)*](https://road-watch-os-frontend.vercel.app/auth/login)
+*(Enlace al entorno de QA de VíaNexo / RoadWatch OS)* — https://road-watch-os-frontend.vercel.app/auth/login
 
 ---
 
@@ -3796,8 +3794,8 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Aplicaciones o herramientas usadas</b></td><td>MS Project y Primavera para planificar y organizar proyectos; correo electrónico para gestiones formales y WhatsApp para consultas rápidas, según la entrevista del capítulo 2.</td></tr>
 <tr><td><b>Motivación</b></td><td>Valora acceder rápidamente al estado de los proyectos, mediciones, alertas e incidencias. Durante la validación destacó la claridad del portafolio, la posibilidad de comparar proyectos en vista de lista o revisar uno en tarjetas, la lectura por colores de los estados ambientales y el acceso a evidencias e historial.</td></tr>
 <tr><td><b>Frustración</b></td><td>Pidió que cada incidencia muestre una causa u origen y una reseña breve antes de abrir todo el detalle o la evidencia. Señaló que los tipos de medición podrían ampliarse según las características de cada proyecto. Durante la demostración, la vista previa del reporte no se cargó; esto fue observado en la sesión y no se atribuye como una evaluación general del participante.</td></tr>
-<tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio <code>Grabación 2026-11-13 105754.mp4</code>. Se revisaron la Landing Page y las pantallas de proyectos, monitoreo, alertas, incidencias, evidencias, historial, documentos normativos, reportes y cumplimiento. Captura de la sesión durante la revisión del dashboard de monitoreo ambiental:<br><img src="assets/images/chapter5/validation-interview-construction-01.png" alt="Entrevista de validación del Segmento 1 durante la revisión del monitoreo ambiental" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td><a href="https://1drv.ms/v/c/113B281D1AF386CE/IQCB0f8yxgWfQL5eUdYlqZ4UAQ2dNnxRUecP-YCOKLZu3Yk?e=eRa2tx">Ver grabación en OneDrive</a>.</td></tr>
+<tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio <code>Grabación 2026-11-13 105754.mp4</code>. Se revisaron la Landing Page y las pantallas de proyectos, monitoreo, alertas, incidencias, evidencias, historial, documentos normativos, reportes y cumplimiento. Captura de la sesión durante la revisión del portafolio de proyectos:<br><img src="assets/images/chapter5/validation-interview-construction-01.png" alt="Entrevista de validación del Segmento 1 durante la revisión del portafolio de proyectos" width="700"></td></tr>
+<tr><td><b>Enlace al video</b></td><td>Ver grabación en OneDrive — https://1drv.ms/v/c/113B281D1AF386CE/IQCB0f8yxgWfQL5eUdYlqZ4UAQ2dNnxRUecP-YCOKLZu3Yk?e=eRa2tx.</td></tr>
 <tr><td><b>Duración</b></td><td>23 min 48 s (duración del archivo).</td></tr>
 <tr><td><b>Resumen</b></td><td>El participante consideró clara la propuesta de la Landing Page y localizó el acceso a la aplicación. Priorizó las mediciones ambientales y las incidencias como funciones relevantes para su trabajo. En el portafolio valoró la información de estado, alertas e incidentes, así como las dos vistas para comparar o profundizar en proyectos. Encontró comprensibles los indicadores y filtros del monitoreo y las alertas, y útiles las evidencias descargables y el historial de mediciones. Como mejora concreta, recomendó mostrar el origen y una descripción breve de cada incidencia y permitir mediciones adicionales cuando el proyecto lo requiera. Al cierre describió la interfaz como clara y fácil de usar, y manifestó disposición a utilizarla.</td></tr>
 </table>
@@ -3813,7 +3811,7 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Motivación</b></td><td>Valora tener la información ambiental centralizada en un solo lugar. Destacó la utilidad de la vista de lista para comparar proyectos rápidamente, el uso de filtros en el Centro de alertas para priorizar situaciones críticas y la vista de tablero (Kanban) para entender de un vistazo la etapa y estado de cada incidencia.</td></tr>
 <tr><td><b>Frustración / Oportunidad de mejora</b></td><td>Señaló que, además de mostrar el estado general o crítico, la plataforma debería indicar de forma más visible qué acción o siguientes pasos debe realizar el responsable tras detectar una alerta o una incidencia crítica.</td></tr>
 <tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio de la evaluación. Se revisaron la Landing Page, portafolio de proyectos, monitoreo ambiental, centro de alertas, incidencias, y evidencias y documentos.<br><br><img src="assets/images/chapter5/alexandraojeda.PNG" alt="Entrevista de validación con Alexandra Ojeda" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQBwKceYtUksQYnne1fwPT9AAdl9I2SEgCI_u-6XKf7DCCg?e=HSHvhS">Ver grabación en SharePoint</a>.</td></tr>
+<tr><td><b>Enlace al video</b></td><td>Ver grabación en SharePoint — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQBwKceYtUksQYnne1fwPT9AAdl9I2SEgCI_u-6XKf7DCCg?e=HSHvhS.</td></tr>
 <tr><td><b>Duración</b></td><td>Aprox. 3 a 5 minutos (tiempo objetivo establecido en la sesión).</td></tr>
 <tr><td><b>Resumen</b></td><td>La participante comprendió rápidamente el propósito de la Landing Page y el público objetivo. Durante la navegación, interactuó fluidamente con el portafolio, indicando su preferencia por la vista de lista para comparar datos. Identificó con éxito los estados de las mediciones y utilizó los filtros del Centro de alertas para aislar los casos críticos. Encontró muy clara la organización por columnas de las incidencias. Como mejora principal, propuso incluir recomendaciones de acción concretas frente a alertas de prioridad alta. Concluyó que RoadWatch OS es muy útil porque centraliza información que típicamente se encuentra dispersa entre reportes y encargados, facilitando enormemente el seguimiento y la toma de decisiones.</td></tr>
 </table>
@@ -3832,7 +3830,7 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Motivación</b></td><td>Consideró útil centralizar información ambiental para revisar varios proyectos y preparar auditorías. Valoró la búsqueda del portafolio, la separación del historial por componente ambiental, la organización de documentos por hito de auditoría y el resumen de cumplimiento para decidir dónde concentrar la revisión.</td></tr>
 <tr><td><b>Frustración</b></td><td>Pidió mostrar unidades y límites de referencia junto a las mediciones; un historial de acciones de incidencias con fechas, responsables y distinción entre medidas propuestas y ejecutadas; la versión vigente y las observaciones de cada documento; un resumen previo al generar el expediente; y accesos desde los indicadores de cumplimiento hasta los pendientes y documentos que explican cada resultado.</td></tr>
 <tr><td><b>Evidencia de la entrevista</b></td><td>Video <code>Video Project 1.mp4</code> y captura proporcionada de la sesión durante la revisión del portafolio de proyectos. Captura de la revisión del portafolio:<br><img src="assets/images/chapter5/validation-interview-segment2-01.png" alt="Entrevista de validación del Segmento 2 durante la revisión del portafolio de proyectos" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td><a href="https://1drv.ms/v/c/113B281D1AF386CE/IQBDCHbWA_ctTLGyzkoQZ6cQAQfKLGio0Fs2fa5OnTfZ1lA?e=ZDMWNZ">Ver grabación en OneDrive</a>.</td></tr>
+<tr><td><b>Enlace al video</b></td><td>Ver grabación en OneDrive — https://1drv.ms/v/c/113B281D1AF386CE/IQBDCHbWA_ctTLGyzkoQZ6cQAQfKLGio0Fs2fa5OnTfZ1lA?e=ZDMWNZ.</td></tr>
 <tr><td><b>Duración</b></td><td>4 min 49 s (duración del archivo).</td></tr>
 <tr><td><b>Resumen</b></td><td>El participante identificó el acceso desde la Landing Page y distinguió las áreas dirigidas a constructoras y a supervisión. En el portafolio usaría la búsqueda, el estado y las alertas antes de abrir un proyecto. En el historial de mediciones revisaría agua, fechas y puntos para identificar variaciones; pidió contexto de unidades y límites. Para incidencias críticas priorizó gravedad, estado, fecha, acciones, responsables y evidencias. Encontró comprensible organizar documentos por hitos y configurar el reporte por proyecto, periodo y secciones, aunque recomendó destacar versiones vigentes y verificar la selección antes de generar el expediente. Valoró el resumen de cumplimiento, pero pidió navegación directa hacia las observaciones y sus respaldos. Consideró que RoadWatch OS podría reducir el tiempo de reunir información y facilitar el seguimiento, siempre que los registros estén actualizados y sea posible rastrear el origen de cada dato.</td></tr>
 </table>
@@ -3849,7 +3847,7 @@ La primera ficha del Segmento 1 se completó con la grabación de validación de
 <tr><td><b>Frustración / Oportunidad de mejora</b></td><td>Sugirió mejorar la conexión visual entre las incidencias críticas y sus evidencias o documentos vinculados para un acceso más rápido. En el módulo de reportes, recomendó agregar un buscador o ayuda visual para seleccionar el proyecto, evitando tener que recordar o ingresar manualmente su identificador.</td></tr>
 <tr><td><b>Evidencia de la entrevista</b></td><td>Grabación de pantalla y audio de la evaluación. Se revisaron la Landing Page, portafolio de proyectos, historial de mediciones, incidencias críticas, documentos normativos y reportes de auditoría.<br><br>
 <img src="assets/images/chapter5/angiecuya.PNG" alt="Entrevista de validación con Angie Cuya" width="700"></td></tr>
-<tr><td><b>Enlace al video</b></td><td><a href="https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCNFffK_lqoTZJj9FQ2qr8gATUKWnJMGmx5yxSGesEvLCU?e=ZQPETb">Ver grabación en SharePoint</a>.</td></tr>
+<tr><td><b>Enlace al video</b></td><td>Ver grabación en SharePoint — https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241g031_upc_edu_pe/IQCNFffK_lqoTZJj9FQ2qr8gATUKWnJMGmx5yxSGesEvLCU?e=ZQPETb.</td></tr>
 <tr><td><b>Duración</b></td><td>Aprox. 3 a 5 minutos (tiempo objetivo establecido en la sesión).</td></tr>
 <tr><td><b>Resumen</b></td><td>La participante comprendió la propuesta de valor para el perfil de auditoría y fiscalización. Navegó fluidamente por el portafolio y el historial de mediciones, resaltando la practicidad de los filtros y las gráficas de evolución temporal. Localizó rápidamente las incidencias críticas, aunque sugirió que el acceso a sus respectivas evidencias sea más directo. Valoró la separación entre documentos normativos y evidencias operativas. En la generación de reportes, encontró muy lógico el flujo de pasos, pero propuso incluir un buscador de proyectos por nombre. Finalizó destacando que la herramienta facilita enormemente la labor de supervisión al centralizar alertas, mediciones y documentos de soporte en un solo entorno organizado.</td></tr>
 </table>
@@ -3894,8 +3892,8 @@ El video está dirigido a potenciales usuarios y clientes, utilizando un lenguaj
 | **Startup** | VíaNexo |
 | **Duración** | 05:00 minutos |
 | **Entrega** | AV2 |
-| **Microsoft Stream** | [Ver video en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJycmFsTW9kZSI6IldlYiIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=AB0p8t) |
-| **YouTube** | [Ver video en YouTube](https://youtu.be/-9enNXuyJ3s) |
+| **Microsoft Stream** | Ver video en Microsoft Stream — https://upcedupe-my.sharepoint.com/:v:/g/personal/u202410421_upc_edu_pe/IQDrL1dLRqU-SKn2kd0TEq0JAYzZsyz2tN2wUUkIwW8EH7k?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJycmFsTW9kZSI6IldlYiIsInJlZmVycmFsQXBwUGxhdGZvcm0iOiJXZWIiLCJyZWZlcnJhbE1vZGUiOiJ2aWV3In19&e=AB0p8t |
+| **YouTube** | Ver video en YouTube — https://youtu.be/-9enNXuyJ3s |
 
 El material audiovisual constituye una evidencia de la comunicación de la propuesta de solución de RoadWatch OS y complementa la documentación técnica y funcional desarrollada durante el proyecto.
 
